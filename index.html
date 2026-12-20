@@ -2,7 +2,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<title>3-2-1 Futbol</title>
+<title>Futbol Oyunları</title>
  
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -11,7 +11,7 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script src="firebase-config.js"></script>
-<meta name="apple-mobile-web-app-title" content="3-2-1 Futbol">
+<meta name="apple-mobile-web-app-title" content="Futbol Oyunları">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <style>
 :root{--bg:#f4f7f2;--card:#fff;--tx:#14210f;--mut:#5d6b57;--ac:#1f9d4c;--ac2:#fff;--bad:#d33;--bd:#d6dfd1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -67,11 +67,34 @@ input{border-radius:14px}input:focus{outline:2px solid var(--ac);border-color:tr
 @keyframes spin{to{transform:rotate(360deg)}}
 @keyframes splashout{0%,72%{opacity:1}100%{opacity:0;visibility:hidden}}
 @media (prefers-reduced-motion:reduce){#splash{display:none}}
+
+body[data-g="2"]{--bg:#0d1226;--card:#161d3a;--tx:#eef1ff;--mut:#a3aedb;--ac:#ffb81c;--ac2:#1a1200;--bd:#2c3766;background:radial-gradient(circle at 85% -5%,rgba(255,184,28,.2),transparent 50%),repeating-linear-gradient(90deg,transparent 0 46px,rgba(255,255,255,.035) 46px 47px),#0d1226}
+body[data-g="2"] .appbar{background:linear-gradient(135deg,#141c46,#34459f)}
+body[data-g="2"] #board{background:#0a0f26;border-color:#2c3766}body[data-g="2"] #board>b{color:#ffd24a}
+.gcard{display:flex;align-items:center;gap:14px;text-align:left;padding:18px;margin:0 0 12px;border-radius:20px;color:#fff;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.gcard b{display:block;font-size:19px}.gcard small{display:block;font-weight:400;opacity:.92;font-size:13px;margin-top:3px}.gcard .gi{font-size:44px;animation:float 2.4s ease-in-out infinite}
+.gcard.g1{background:linear-gradient(135deg,#0c6e32,#25ad57)}.gcard.g2{background:linear-gradient(135deg,#141c46,#3b4fc4)}
+.hero2{position:relative;height:200px;border-radius:16px;overflow:hidden;margin-bottom:12px;background:linear-gradient(160deg,#10183d,#2b3a8a);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+.hero2::before{content:"";position:absolute;left:10%;right:10%;top:44%;height:3px;background:rgba(255,184,28,.45)}
+.hero2::after{content:"";position:absolute;top:0;bottom:0;width:70px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.13),transparent);animation:scan 3.2s linear infinite}
+.trk{display:flex;gap:16px;position:relative;z-index:1}.trk i{width:36px;height:36px;border-radius:50%;background:#ffb81c;color:#1a1200;display:grid;place-items:center;font-style:normal;font-weight:800;animation:node 3.5s infinite}.trk i::after{content:"?"}
+.trk i:nth-child(2){animation-delay:.4s}.trk i:nth-child(3){animation-delay:.8s}.trk i:nth-child(4){animation-delay:1.2s}.trk i:nth-child(5){animation-delay:1.6s}
+.tag2{position:relative;z-index:1;margin:0;color:#fff;font-weight:700;font-size:18px;text-shadow:0 2px 8px rgba(0,0,0,.4)}
+.path{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.stop{display:flex;gap:10px;align-items:center;padding:6px 10px;border-radius:14px;border:1px dashed var(--bd);opacity:.75}
+.stop i{font-style:normal;display:grid;place-items:center;width:28px;height:28px;flex:none;border-radius:50%;background:var(--bd);font-weight:700;font-size:13px}
+.stop.open{border:1px solid var(--ac);background:var(--bg);opacity:1;animation:flip .45s}.stop.open i{background:var(--ac);color:var(--ac2)}
+.stop b{display:block;font-size:15px}.stop small{color:var(--mut)}
+.rnd{color:var(--mut);font-size:13px;text-align:center}
+.seg{display:flex;gap:8px;margin-bottom:6px}.seg button{margin:0}.seg button:not(.on){background:transparent;color:var(--tx);border:1px solid var(--bd);box-shadow:none}
+@keyframes float{50%{transform:translateY(-6px) rotate(8deg)}}@keyframes scan{from{left:-70px}to{left:100%}}
+@keyframes node{0%,100%{transform:scale(.75);opacity:.55}20%{transform:scale(1.25);opacity:1}40%{transform:scale(1)}}
+@keyframes flip{from{transform:rotateX(90deg);opacity:0}}
 </style>
 </head>
 <body><div id="splash"><span>⚽</span><b>3-2-1 Futbol</b></div>
 <main>
-<header class="appbar"><span class="logo">⚽</span><b>3-2-1 Futbol</b><small>Kulübü yaz, futbolcuyu bul</small></header><div id="bar" hidden></div>
+<header class="appbar"><span class="logo" id="lg">⚽</span><b id="ttl">Futbol Oyunları</b><small id="sub">Bir oyun seç</small></header><div id="bar" hidden></div>
 <div id="app"><div class="card mut">Yükleniyor…</div></div>
 <div id="board" class="card" hidden></div>
 </main>
@@ -28625,7 +28648,7 @@ const common=(a,b)=>{const x=IX.get(a),y=IX.get(b);if(!x||!y)return[];const[s,l]
 function pickPair(texts,uc,up,pl){pl=pl||CL;const fr=(a,b)=>common(a,b).filter(p=>!up.includes(p.n));const cs=[...new Set(texts.map(club).filter(c=>c&&!uc.includes(c)))];
  for(let i=0;i<cs.length;i++)for(let j=i+1;j<cs.length;j++)if(fr(cs[i],cs[j]).length)return{a:cs[i],b:cs[j],note:""};
  if(cs.length){const an=cs[Math.floor(Math.random()*cs.length)];let o=pl.filter(c=>c!==an&&!uc.includes(c)&&fr(an,c).length>=2);if(!o.length)o=pl.filter(c=>c!==an&&!uc.includes(c)&&fr(an,c).length>=1);if(!o.length)o=CL.filter(c=>c!==an&&!uc.includes(c)&&fr(an,c).length>=1);if(o.length)return{a:an,b:o[Math.floor(Math.random()*o.length)],note:cs.length>1?"Yazılan kulüplerin ortak oyuncusu olmadığı için biri korundu, ikincisi rastgele seçildi.":"Diğer oyuncu kulüp yazmadığı için ikinci kulüp rastgele seçildi."}}
- const pr=(L,m)=>{const o=[];for(let i=0;i<L.length;i++)for(let j=i+1;j<L.length;j++)if(fr(L[i],L[j]).length>=m)o.push([L[i],L[j]]);return o};const FL=pl.filter(c=>!uc.includes(c));let pairs=pr(FL,2);if(!pairs.length)pairs=pr(FL,1);if(!pairs.length)pairs=pr(CL,1);
+ const pr=(L,m)=>{const o=[];if(L.length<2)return o;for(let t=0;t<900&&o.length<30;t++){const a=L[Math.floor(Math.random()*L.length)],b=L[Math.floor(Math.random()*L.length)];if(a!==b&&fr(a,b).length>=m)o.push([a,b])}return o};const FL=pl.filter(c=>!uc.includes(c));let pairs=pr(FL,2);if(!pairs.length)pairs=pr(FL,1);if(!pairs.length)pairs=pr(CL,1);
  const r=pairs[Math.floor(Math.random()*pairs.length)];
  return{a:r[0],b:r[1],note:"Geçerli kulüp yazılmadığı için iki kulüp de rastgele seçildi."}}
 const $=id=>document.getElementById(id);
@@ -28636,25 +28659,34 @@ function clearTimer(){if(timerId){clearInterval(timerId);timerId=null}}
 function countdown(sec,el,done){clearTimer();let s=sec;el.textContent=s;timerId=setInterval(()=>{s--;if(s<=0){clearInterval(timerId);timerId=null;el.textContent="0";done&&done()}else el.textContent=s},1000)}
 function showBar(){bar.hidden=false;bar.innerHTML='<button id="lb" class="alt" style="width:auto;padding:8px 14px;margin:0 0 10px">← Ana menü</button>';$("lb").onclick=askLeave}
 function askLeave(){if(!G||G.phase==="lobby"||G.phase==="closed")return leave();bar.innerHTML='<span>Oyundan çıkılsın mı?</span> <button id="ly" style="width:auto;padding:8px 14px;margin:0 6px">Evet</button><button id="ln" class="alt" style="width:auto;padding:8px 14px;margin:0">Hayır</button>';$("ly").onclick=leave;$("ln").onclick=showBar}
-async function leave(){clearTimer();hostTimers.forEach(clearTimeout);hostTimers=[];unsubs.forEach(u=>{try{u&&u()}catch(e){}});unsubs=[];const c=code,h=G&&G.host===me.id,solo=G&&G.solo;code="";G=null;PL=[];stageKey="";board.hidden=true;bar.hidden=true;lobby();try{if(c&&h&&!solo)await db.doc("games/"+c).update({phase:"closed"});if(c&&!h)await db.doc("games/"+c+"/players/"+me.id).delete()}catch(e){}}
-function lobby(msg){app.innerHTML=`<div class="hero"><div class="ball"><i>⚽</i></div><div class="cnt"><span>3</span><span>2</span><span>1</span></div><p class="tag">Kulübü yaz, ortak futbolcuyu bul!</p></div><div class="card rise"><p class="mut">Adını yaz, oda kur veya arkadaşının oda kodunu gir.</p>
-<input id="nm" placeholder="Adın" maxlength="16" autocomplete="off"><p id="er" class="bad" style="margin:4px 0"></p>
+async function leave(){clearTimer();hostTimers.forEach(clearTimeout);hostTimers=[];unsubs.forEach(u=>{try{u&&u()}catch(e){}});unsubs=[];const c=code,h=G&&G.host===me.id,solo=G&&G.solo;code="";G=null;PL=[];stageKey="";board.hidden=true;bar.hidden=true;picker();try{if(c&&h&&!solo)await db.doc("games/"+c).update({phase:"closed"});if(c&&!h)await db.doc("games/"+c+"/players/"+me.id).delete()}catch(e){}}
+let curTheme=-1;
+function theme(g){document.body.dataset.g=g;curTheme=g;const t=[["⚽","Futbol Oyunları","Bir oyun seç"],["⚽","3-2-1 Futbol","Kulübü yaz, futbolcuyu bul"],["🧭","Kariyer Yolu","Kulüplerden futbolcuyu bul"]][g];$("lg").textContent=t[0];$("ttl").textContent=t[1];$("sub").textContent=t[2]}
+const savedName=()=>{try{return localStorage.getItem("name")}catch(e){return""}};
+function home(){theme(0);bar.hidden=true;board.hidden=true;app.innerHTML=`<div class="hero"><div class="ball"><i>⚽</i></div><div class="cnt"><span>3</span><span>2</span><span>1</span></div><p class="tag">Kulübü yaz, ortak futbolcuyu bul!</p></div><div class="card rise"><p class="mut">Adını yaz ve oyununu seç.</p><input id="nm" placeholder="Adın" maxlength="16" autocomplete="off"><p id="er" class="bad" style="margin:4px 0"></p><button id="go0">Devam</button></div>`;
+ $("nm").value=me.name||savedName()||"";const go=()=>{const n=$("nm").value.trim();if(!n)return $("er").textContent="Önce adını yaz.";me.name=n;try{localStorage.setItem("name",n)}catch(e){}picker()};$("go0").onclick=go;$("nm").onkeydown=e=>{if(e.key==="Enter")go()};fbDb().catch(()=>{})}
+function picker(){theme(0);bar.hidden=true;board.hidden=true;app.innerHTML=`<p class="mut" style="margin:4px 4px 12px">Merhaba <b>${esc(me.name)}</b>, hangi oyun?</p><button class="gcard g1 rise" id="p1"><span class="gi">⚽</span><span><b>3-2-1 Futbol</b><small>Kulüp yaz, iki kulübün ortak futbolcusunu ilk bulan kazanır</small></span></button><button class="gcard g2 rise" id="p2" style="animation-delay:.15s"><span class="gi">🧭</span><span><b>Kariyer Yolu</b><small>Kulüplerden futbolcuyu tahmin et, ipucu al</small></span></button><button class="alt" id="chn">Adı değiştir</button>`;
+ $("p1").onclick=()=>lobby1();$("p2").onclick=()=>lobby2();$("chn").onclick=()=>home()}
+function lobby1(msg){theme(1);app.innerHTML=`<div class="hero"><div class="ball"><i>⚽</i></div><div class="cnt"><span>3</span><span>2</span><span>1</span></div><p class="tag">Kulübü yaz, ortak futbolcuyu bul!</p></div><div class="card rise"><p class="mut">Oda kur ya da arkadaşının oda kodunu gir.</p><input id="nm" hidden><p id="er" class="bad" style="margin:4px 0"></p>
 <button id="mk">Oda kur</button><button id="sl" class="alt">Tek kişilik oyna (bota karşı)</button><div id="lv" hidden><p class="mut">Zorluk seç:</p><button id="lv_easy" class="alt">🟢 Kolay <small class="mut">— top 5 lig ve ülkelerin en ünlü kulüpleri</small></button><button id="lv_mid" class="alt">🟡 Orta <small class="mut">— top 5 ligin tüm kulüpleri + daha geniş liste</small></button><button id="lv_hard" class="alt">🔴 Zor <small class="mut">— az bilinen kulüpler, hızlı bot</small></button></div>
-<input id="cd" placeholder="Oda kodu" maxlength="4" autocapitalize="characters" autocomplete="off">
-<button id="jn" class="alt">Odaya katıl</button></div>`;
- $("er").textContent=msg||"";$("nm").value=me.name||(()=>{try{return localStorage.getItem("name")}catch(e){return""}})()||"";
- $("mk").onclick=()=>enter(true);$("sl").onclick=()=>{if(!$("nm").value.trim())return enter(true,true);$("lv").hidden=false;$("lv").scrollIntoView({block:"nearest"})};["easy","mid","hard"].forEach(l=>$("lv_"+l).onclick=()=>enter(true,true,l));$("jn").onclick=()=>enter(false)}
-async function enter(create,solo,lvl){
- const name=$("nm").value.trim();if(!name){$("er").textContent="Önce adını yaz.";$("nm").focus();$("nm").scrollIntoView({block:"center"});return}
+<input id="cd" placeholder="Oda kodu" maxlength="4" autocapitalize="characters" autocomplete="off"><button id="jn">Odaya katıl</button><button id="bk0" class="alt">← Oyunlar</button></div>`;
+ $("er").textContent=msg||"";$("nm").value=me.name;$("mk").onclick=()=>enter(true);$("sl").onclick=()=>{$("lv").hidden=false;$("lv").scrollIntoView({block:"nearest"})};["easy","mid","hard"].forEach(l=>$("lv_"+l).onclick=()=>enter(true,true,l));$("jn").onclick=()=>enter(false);$("bk0").onclick=picker}
+function lobby2(msg){theme(2);let lv="easy";app.innerHTML=`<div class="hero2"><div class="trk"><i></i><i></i><i></i><i></i><i></i></div><p class="tag2">Kim bu futbolcu?</p></div><div class="card rise"><p class="mut">Kariyerindeki kulüplerden futbolcuyu bul. 3 oyuncu, her turu ilk bilen 1 puan alır.</p><div class="seg"><button id="l_e" class="on">🟢 Kolay</button><button id="l_m">🟡 Orta</button></div><p id="er" class="bad" style="margin:4px 0"></p>
+<button id="c_sl">Tek kişilik oyna (bota karşı)</button><button id="c_mk" class="alt">Oda kur (2 kişi)</button><input id="cd" placeholder="Oda kodu" maxlength="4" autocapitalize="characters" autocomplete="off"><button id="c_jn">Odaya katıl</button><button id="bk0" class="alt">← Oyunlar</button></div>`;
+ $("er").textContent=msg||"";const sel=l=>{lv=l;$("l_e").className=l==="easy"?"on":"";$("l_m").className=l==="mid"?"on":""};$("l_e").onclick=()=>sel("easy");$("l_m").onclick=()=>sel("mid");
+ $("c_sl").onclick=()=>enter(true,true,lv,"career");$("c_mk").onclick=()=>enter(true,false,lv,"career");$("c_jn").onclick=()=>enter(false);$("bk0").onclick=picker}
+async function enter(create,solo,lvl,kind){
+ const name=($("nm")?$("nm").value.trim():"")||me.name;if(!name){$("er").textContent="Önce adını yaz.";return}
  me.name=name;try{localStorage.setItem("name",name)}catch(e){}
- try{await setupDb(solo);
+ try{await setupDb(solo);let gp=null;
   if(create){code=Array.from({length:4},()=>"ABCDEFGHJKLMNPRSTUYZ"[Math.floor(Math.random()*20)]).join("");
-   await gref().set({host:me.id,phase:"lobby",round:0,gid:Date.now(),solo:!!solo,level:lvl||"mid",usedC:[],usedP:[]})}
-  else{code=$("cd").value.trim().toUpperCase();const s=await gref().get();if(!s.exists)return $("er").textContent="Bu kodda oda yok."}
-  await pcol().doc(me.id).set({name,club:"",score:0,skip:false});if(solo&&create)await pcol().doc("bot").set({name:"🤖 Bot",club:"",score:0,bot:true,skip:false});
-  unsubs.push(gref().onSnapshot(s=>{if(!code)return;G=s.data();render()}));
+   gp=gref().set({host:me.id,phase:"lobby",round:0,gid:Date.now(),solo:!!solo,level:lvl||"mid",kind:kind||"club",usedC:[],usedP:[]})}
+  else{const c0=$("cd").value.trim().toUpperCase();const s=await db.doc("games/"+c0).get();if(!s.exists)return $("er").textContent="Bu kodda oda yok.";code=c0}
+  const w=[gp,pcol().doc(me.id).set({name,club:"",score:0,skip:false})];if(solo&&create)w.push(pcol().doc("bot").set({name:"🤖 Bot",club:"",score:0,bot:true,skip:false}));
+  unsubs.push(gref().onSnapshot(s=>{if(!code)return;G=s.data();const k=G&&G.kind==="career"?2:1;if(G&&curTheme!==k)theme(k);(k===2?render2:render)()}));
   unsubs.push(pcol().onSnapshot(s=>{if(!code)return;PL=s.docs.map(d=>({id:d.id,...d.data()}));drawBoard()}));
- }catch(e){$("er").textContent="Bağlantı hatası: "+(e.message||e.code)}}
+  await Promise.all(w.filter(Boolean))
+ }catch(e){code="";$("er").textContent="Bağlantı hatası: "+(e.message||e.code)}}
 const isHost=()=>G&&G.host===me.id;let tried=new Set();let gStart=0;const TARGET=10;
 function sugg(el,items,pick){el.textContent="";items.forEach(it=>{const b=document.createElement("button");b.className="sg"+(it.off?" off":"");b.textContent=it.t;if(it.s){const s=document.createElement("small");s.textContent="  "+it.s;b.appendChild(s)}b.onclick=()=>pick(it);el.appendChild(b)})}
 function pf(q){const g=norm(q);if(g.length<2)return[];const up=G.usedP||[];return P.map(p=>({p,s:p.k.startsWith(g)?0:p.k.includes(" "+g)?1:9})).filter(x=>x.s<9).sort((a,b)=>a.s-b.s||b.p.c.length-a.p.c.length).slice(0,6).map(x=>({t:x.p.n,s:x.p.c.slice(0,3).join(", "),off:up.includes(x.p.n)}))}
@@ -28672,8 +28704,8 @@ function render(){
  else if(G.phase==="closed"){app.innerHTML='<div class="card"><p>Host oyundan ayrıldı.</p><button id="bk">Ana menü</button></div>';$("bk").onclick=leave}
  else if(G.phase==="countdown"){app.innerHTML=`<div class="card"><p class="mut" style="text-align:center">Hazır ol!</p><div class="big" id="t"></div></div>`;countdown(3,$("t"))}
  else if(G.phase==="club"){app.innerHTML=`<div class="card"><p>Bir futbol kulübü yaz!</p>${G.solo?"":'<div class="timer" id="t"></div>'}<input id="cl" placeholder="Örn. Barcelona" autocomplete="off"><div id="sg"></div><p id="fb" class="mut"></p>${G.solo?'<button id="cs">Gönder</button>':""}</div>`;
-  if(!G.solo)countdown(10,$("t"),()=>{$("cl").disabled=true});let tm;const inp=$("cl");inp.focus();
-  inp.oninput=()=>{const c=club(inp.value),u=c&&(G.usedC||[]).includes(c);$("fb").textContent=c?(u?"✗ "+c+" bu oyunda zaten kullanıldı":"✓ "+c):"";$("fb").className=c&&!u?"ok":"mut";clearTimeout(tm);tm=setTimeout(()=>pcol().doc(me.id).update({club:inp.value}).catch(()=>{}),200)};const oi=inp.oninput;inp.oninput=()=>{oi();sugg($("sg"),cf(inp.value),it=>{inp.value=it.t;$("sg").textContent="";oi()})};if(G.solo){const go=async()=>{$("cs").disabled=true;clearTimeout(tm);try{await pcol().doc(me.id).update({club:inp.value});await toGuess(G.round)}catch(e){$("cs").disabled=false}};$("cs").onclick=go;inp.onkeydown=e=>{if(e.key==="Enter")go()}}}
+  if(!G.solo)countdown(10,$("t"),()=>{$("cl").disabled=true;clearTimeout(tm);pcol().doc(me.id).update({club:inp.value}).catch(()=>{})});let tm;const inp=$("cl");inp.focus();
+  inp.oninput=()=>{const c=club(inp.value),u=c&&(G.usedC||[]).includes(c);$("fb").textContent=c?(u?"✗ "+c+" bu oyunda zaten kullanıldı":"✓ "+c):"";$("fb").className=c&&!u?"ok":"mut";clearTimeout(tm);tm=setTimeout(()=>pcol().doc(me.id).update({club:inp.value}).catch(()=>{}),200)};const oi=inp.oninput;inp.oninput=()=>{oi();sugg($("sg"),cf(inp.value),it=>{inp.value=it.t;$("sg").textContent="";oi()})};if(G.solo){const go=async()=>{$("cs").disabled=true;clearTimeout(tm);try{pcol().doc(me.id).update({club:inp.value}).catch(()=>{});await toGuess(G.round,inp.value)}catch(e){$("cs").disabled=false}};$("cs").onclick=go;inp.onkeydown=e=>{if(e.key==="Enter")go()}}}
  else if(G.phase==="guess"){app.innerHTML=`<div class="card"><div class="clubs"><b>${esc(G.a)}</b><span>＋</span><b>${esc(G.b)}</b></div><p class="mut">${esc(G.note)}</p><p>İkisinde de oynamış bir futbolcu yaz. İlk bulan kazanır!</p><div class="timer" id="t"></div><input id="gs" placeholder="Futbolcu adı" autocomplete="off"><div id="sg"></div><button id="sb">Gönder</button><button id="sk" class="alt">Turu geç</button><p id="fb" class="bad"></p></div>`;
   countdown(30,$("t"));gStart=Date.now();tried=new Set();const inp=$("gs");inp.focus();
   const send=async()=>{const g=norm(inp.value);if(!g)return;if(tried.has(g)){$("fb").textContent="Bunu zaten denedin!";inp.value="";return}tried.add(g);$("sg").textContent="";const el=(Date.now()-gStart)/1000,pts=el<=8?3:el<=18?2:1;
@@ -28689,18 +28721,137 @@ function render(){
   if(isHost())$("nx").onclick=ov?newGame:startRound}}
 const T=(f,ms)=>hostTimers.push(setTimeout(f,ms));
 function botGuess(r,a,b){const lv=G.level==="easy"?[.45,8000,18000]:G.level==="hard"?[.1,3000,12000]:[.25,5000,17000];if(Math.random()<lv[0])return;const d=lv[1]+Math.random()*lv[2],pts=d<=8000?3:d<=18000?2:1;T(async()=>{try{const s=await gref().get(),x=s.data();if(!x||x.phase!=="guess"||x.round!==r)return;const c=common(a,b).filter(p=>!(x.usedP||[]).includes(p.n));if(!c.length)return;const hit=c[Math.floor(Math.random()*c.length)];const w=await db.doc(`games/${code}/wins/g${x.gid}r${r}`).acquire({holder:"bot",ttlMs:3600000,data:{name:"Bot"}});if(w.acquired){const bs=(PL.find(p=>p.id==="bot")?.score|0)+pts;await pcol().doc("bot").update({score:bs});await gref().update({phase:bs>=TARGET?"over":"result",winner:"🤖 Bot",answer:hit.n,pts,usedP:[...(x.usedP||[]),hit.n]})}}catch(e){}},d)}
-async function newGame(){hostTimers.forEach(clearTimeout);hostTimers=[];try{for(const p of PL)await pcol().doc(p.id).update({score:0,club:"",skip:false});await gref().set({host:me.id,phase:"lobby",round:0,gid:Date.now(),solo:!!G.solo,level:G.level||"mid",usedC:[],usedP:[]})}catch(e){}}
-async function toGuess(r){try{const gs=await gref().get(),d0=gs.data();if(!d0||d0.phase!=="club"||d0.round!==r)return;const s=await pcol().get();const pair=pickPair(s.docs.filter(x=>!x.data().bot).map(x=>x.data().club||""),G.usedC||[],G.usedP||[],tierPool(G.solo?G.level:""));await gref().update({phase:"guess",a:pair.a,b:pair.b,note:G.solo&&pair.note.startsWith("Diğer")?"Botun kulübü rastgele seçildi.":pair.note,usedC:[...(G.usedC||[]),pair.a,pair.b]});if(G.solo)botGuess(r,pair.a,pair.b);T(async()=>{const x=(await gref().get()).data();if(x&&x.phase==="guess"&&x.round===r)await gref().update({phase:"result",winner:"",answer:""})},30500)}catch(e){}}
+async function newGame(){hostTimers.forEach(clearTimeout);hostTimers=[];try{await Promise.all(PL.map(p=>pcol().doc(p.id).update({score:0,club:"",skip:false})));await gref().set({host:me.id,phase:"lobby",round:0,gid:Date.now(),solo:!!G.solo,level:G.level||"mid",usedC:[],usedP:[]})}catch(e){}}
+async function toGuess(r,ov){try{if(!G||G.phase!=="club"||G.round!==r)return;const pair=pickPair(PL.filter(x=>!x.bot).map(x=>x.id===me.id&&ov!==undefined?ov:(x.club||"")),G.usedC||[],G.usedP||[],tierPool(G.solo?G.level:""));await gref().update({phase:"guess",a:pair.a,b:pair.b,note:G.solo&&pair.note.startsWith("Diğer")?"Botun kulübü rastgele seçildi.":pair.note,usedC:[...(G.usedC||[]),pair.a,pair.b]});if(G.solo)botGuess(r,pair.a,pair.b);T(()=>{if(G&&G.phase==="guess"&&G.round===r)gref().update({phase:"result",winner:"",answer:""})},30500)}catch(e){}}
 async function startRound(){
  hostTimers.forEach(clearTimeout);hostTimers=[];const r=(G.round|0)+1;
- try{for(const p of PL)await pcol().doc(p.id).update({club:"",skip:false});
+ try{await Promise.all(PL.map(p=>pcol().doc(p.id).update({club:"",skip:false})));
   await gref().set({host:me.id,phase:"countdown",round:r,gid:G.gid,solo:!!G.solo,level:G.level||"mid",usedC:G.usedC||[],usedP:G.usedP||[]});
   T(()=>gref().update({phase:"club"}),3000);
   
-  if(!G.solo)T(()=>toGuess(r),13900);
+  if(!G.solo)T(()=>toGuess(r),13600);
   
  }catch(e){app.insertAdjacentText("beforeend","Hata: "+(e.message||e.code))}}
 
+const CRD=`E|Cristiano Ronaldo|Sporting CP:2002-2003;Manchester United:2003-2009, 2021-2022;Real Madrid:2009-2018;Juventus:2018-2021;Al Nassr:2023-
+E|Lionel Messi|Barcelona:2004-2021;PSG:2021-2023;Inter Miami:2023-
+E|Neymar|Santos:2009-2013;Barcelona:2013-2017;PSG:2017-2023;Al Hilal:2023-2025
+E|Zlatan Ibrahimović|Malmö:1999-2001;Ajax:2001-2004;Juventus:2004-2006;Inter:2006-2009;Barcelona:2009-2010;Milan:2010-2012, 2020-2023;PSG:2012-2016;Manchester United:2016-2018;LA Galaxy:2018-2019
+E|Thierry Henry|Monaco:1994-1999;Juventus:1999;Arsenal:1999-2007, 2012;Barcelona:2007-2010;New York Red Bulls:2010-2014
+E|Didier Drogba|Marseille:2003-2004;Chelsea:2004-2012, 2014-2015;Shanghai Shenhua:2012-2013;Galatasaray:2013-2014;Montreal Impact:2015-2016
+E|Wesley Sneijder|Ajax:2002-2007;Real Madrid:2007-2009;Inter:2009-2013;Galatasaray:2013-2017;Nice:2017-2018;Al-Gharafa:2018-2019
+E|Mesut Özil|Schalke:2006-2008;Werder Bremen:2008-2010;Real Madrid:2010-2013;Arsenal:2013-2021;Fenerbahçe:2021-2023
+E|Arjen Robben|Groningen:2000-2002;PSV:2002-2004;Chelsea:2004-2007;Real Madrid:2007-2009;Bayern Munich:2009-2019
+E|Luis Suárez|Nacional:2005-2006;Groningen:2006-2007;Ajax:2007-2011;Liverpool:2011-2014;Barcelona:2014-2020;Atlético Madrid:2020-2022;Inter Miami:2024-
+E|Mohamed Salah|Basel:2012-2014;Chelsea:2014-2016;Fiorentina:2015;Roma:2015-2017;Liverpool:2017-
+E|Kevin De Bruyne|Genk:2008-2012;Chelsea:2012-2014;Wolfsburg:2014-2015;Manchester City:2015-2025;Napoli:2025-
+E|Eden Hazard|Lille:2007-2012;Chelsea:2012-2019;Real Madrid:2019-2023
+E|Gareth Bale|Southampton:2006-2007;Tottenham:2007-2013;Real Madrid:2013-2022;LAFC:2022-2023
+E|Luka Modrić|Dinamo Zagreb:2003-2008;Tottenham:2008-2012;Real Madrid:2012-2025;Milan:2025-
+E|Ángel Di María|Rosario Central:2005-2007;Benfica:2007-2010;Real Madrid:2010-2014;Manchester United:2014-2015;PSG:2015-2022;Juventus:2022-2023
+E|Robert Lewandowski|Lech Poznań:2008-2010;Borussia Dortmund:2010-2014;Bayern Munich:2014-2022;Barcelona:2022-
+E|Erling Haaland|Molde:2018-2019;Red Bull Salzburg:2019-2020;Borussia Dortmund:2020-2022;Manchester City:2022-
+E|Kylian Mbappé|Monaco:2015-2017;PSG:2017-2024;Real Madrid:2024-
+E|Karim Benzema|Lyon:2004-2009;Real Madrid:2009-2023;Al-Ittihad:2023-
+E|Sergio Ramos|Sevilla:2003-2005;Real Madrid:2005-2021;PSG:2021-2023;Sevilla:2023-2024
+E|Zinedine Zidane|Cannes:1989-1992;Bordeaux:1992-1996;Juventus:1996-2001;Real Madrid:2001-2006
+E|David Beckham|Manchester United:1992-2003;Real Madrid:2003-2007;LA Galaxy:2007-2012;Milan:2009-2010;PSG:2013
+E|Andrea Pirlo|Brescia:1995-1998;Inter:1998-2001;Milan:2001-2011;Juventus:2011-2015;New York City:2015-2017
+E|Gianluigi Buffon|Parma:1995-2001;Juventus:2001-2018;PSG:2018-2019
+E|Fernando Torres|Atlético Madrid:2001-2007, 2015-2018;Liverpool:2007-2011;Chelsea:2011-2015;Milan:2014-2015;Sagan Tosu:2018-2019
+E|Cesc Fàbregas|Arsenal:2003-2011;Barcelona:2011-2014;Chelsea:2014-2019;Monaco:2019-2022;Como:2022-2023
+E|Paul Pogba|Manchester United:2011-2012, 2016-2022;Juventus:2012-2016, 2022-2024;Monaco:2025-
+E|Romelu Lukaku|Anderlecht:2009-2011;Chelsea:2011-2014, 2021-2022;Everton:2013-2017;Manchester United:2017-2019;Inter:2019-2021;Roma:2023-2024;Napoli:2024-
+E|Alexis Sánchez|Udinese:2008-2011;Barcelona:2011-2014;Arsenal:2014-2018;Manchester United:2018-2019;Inter:2019-2022;Marseille:2022-2023
+E|Radamel Falcao|River Plate:2005-2009;Porto:2009-2011;Atlético Madrid:2011-2013;Monaco:2013-2019;Manchester United:2014-2015;Chelsea:2015-2016;Galatasaray:2019-2021
+E|Edinson Cavani|Danubio:2005-2007;Palermo:2007-2010;Napoli:2010-2013;PSG:2013-2020;Manchester United:2020-2022;Valencia:2022-2023;Boca Juniors:2023-2025
+E|Mauro Icardi|Sampdoria:2011-2013;Inter:2013-2019;PSG:2019-2022;Galatasaray:2022-
+E|Dries Mertens|PSV:2011-2013;Napoli:2013-2022;Galatasaray:2022-2025
+E|Sergio Agüero|Independiente:2003-2006;Atlético Madrid:2006-2011;Manchester City:2011-2021;Barcelona:2021
+E|Robin van Persie|Feyenoord:2002-2004;Arsenal:2004-2012;Manchester United:2012-2015;Fenerbahçe:2015-2016;Feyenoord:2016-2018
+E|Ronaldinho|Grêmio:1998-2001;PSG:2001-2003;Barcelona:2003-2008;Milan:2008-2011;Flamengo:2011-2012
+E|Kaká|São Paulo:2001-2003;Milan:2003-2009, 2013-2014;Real Madrid:2009-2013;Orlando City:2015-2017
+E|Ronaldo Nazário|Cruzeiro:1993-1994;PSV:1994-1996;Barcelona:1996-1997;Inter:1997-2002;Real Madrid:2002-2007;Milan:2007-2008;Corinthians:2009-2011
+E|Roberto Carlos|Palmeiras:1993-1995;Inter:1995-1996;Real Madrid:1996-2007;Fenerbahçe:2007-2009;Corinthians:2010
+E|Wayne Rooney|Everton:2002-2004, 2017-2018;Manchester United:2004-2017;DC United:2018-2019;Derby County:2020
+E|Frank Lampard|West Ham:1995-2001;Chelsea:2001-2014;Manchester City:2014-2015;New York City:2015-2016
+E|Gonzalo Higuaín|River Plate:2005-2006;Real Madrid:2007-2013;Napoli:2013-2016;Juventus:2016-2020;Milan:2018-2019;Chelsea:2019;Inter Miami:2020-2022
+E|Paulo Dybala|Instituto:2011-2012;Palermo:2012-2015;Juventus:2015-2022;Roma:2022-
+E|Antoine Griezmann|Real Sociedad:2009-2014;Atlético Madrid:2014-2019, 2021-2024;Barcelona:2019-2021;Orlando City:2025-
+E|Son Heung-min|Hamburg:2010-2013;Bayer Leverkusen:2013-2015;Tottenham:2015-2025;LAFC:2025-
+E|Arda Turan|Galatasaray:2004-2011;Atlético Madrid:2011-2015;Barcelona:2015-2018;Başakşehir:2018-2020
+E|Hakan Çalhanoğlu|Karlsruhe:2011-2013;Hamburg:2013-2014;Bayer Leverkusen:2014-2017;Milan:2017-2021;Inter:2021-
+E|Hakan Şükür|Galatasaray:1995-2000, 2003-2008;Torino:2000-2001;Inter:2001;Parma:2001-2002;Blackburn:2003
+E|Samuel Eto'o|Mallorca:2000-2004;Barcelona:2004-2009;Inter:2009-2011;Anzhi:2011-2013;Chelsea:2013-2014;Antalyaspor:2015-2017
+E|Mario Balotelli|Inter:2007-2010;Manchester City:2010-2013;Milan:2013-2014;Liverpool:2014-2016;Nice:2016-2018;Marseille:2018-2019
+M|Raúl|Real Madrid:1994-2010;Schalke:2010-2012;Al Sadd:2012-2014;New York Cosmos:2015
+M|Ashley Cole|Arsenal:1999-2006;Chelsea:2006-2014;Roma:2014-2016;LA Galaxy:2016-2019
+M|Petr Čech|Rennes:2002-2004;Chelsea:2004-2015;Arsenal:2015-2019
+M|Carlos Tevez|Boca Juniors:2001-2004, 2015-2016;Corinthians:2005-2006;West Ham:2006-2007;Manchester United:2007-2009;Manchester City:2009-2013;Juventus:2013-2015
+M|Philippe Coutinho|Inter:2010-2013;Liverpool:2013-2018;Barcelona:2018-2023;Bayern Munich:2019-2020;Aston Villa:2022-2023
+M|Raheem Sterling|Liverpool:2012-2015;Manchester City:2015-2022;Chelsea:2022-2025;Arsenal:2024-2025
+M|Çağlar Söyüncü|Freiburg:2016-2018;Leicester:2018-2023;Atlético Madrid:2023-2024;Fenerbahçe:2024-
+M|Orkun Kökçü|Feyenoord:2018-2023;Benfica:2023-2025;Beşiktaş:2025-
+M|Edin Džeko|Teplice:2005-2007;Wolfsburg:2007-2011;Manchester City:2011-2015;Roma:2015-2021;Inter:2021-2022;Fenerbahçe:2022-2024
+M|Miralem Pjanić|Metz:2008-2010;Lyon:2010-2011;Roma:2011-2016;Juventus:2016-2020;Barcelona:2020-2021;Beşiktaş:2021-2023
+M|Mario Gómez|Stuttgart:2003-2009;Bayern Munich:2009-2013;Fiorentina:2013-2015;Beşiktaş:2015-2016;Wolfsburg:2016-2019
+M|Nani|Sporting CP:2005-2007;Manchester United:2007-2015;Fenerbahçe:2015-2016;Valencia:2016-2017;Lazio:2017-2018
+M|Lukas Podolski|Köln:2003-2006;Bayern Munich:2006-2009;Arsenal:2012-2015;Galatasaray:2015-2017;Vissel Kobe:2017-2019
+M|Samir Nasri|Marseille:2004-2008;Arsenal:2008-2011;Manchester City:2011-2016;Sevilla:2016-2017
+M|İlkay Gündoğan|Nürnberg:2009-2011;Borussia Dortmund:2011-2016;Manchester City:2016-2023;Barcelona:2023-2024;Galatasaray:2025-
+M|Leroy Sané|Schalke:2014-2016;Manchester City:2016-2020;Bayern Munich:2020-2025;Galatasaray:2025-
+M|Victor Osimhen|Lille:2019-2020;Napoli:2020-2024;Galatasaray:2024-
+M|Lucas Torreira|Sampdoria:2016-2018;Arsenal:2018-2022;Fiorentina:2021-2022;Galatasaray:2022-
+M|Pierre-Emerick Aubameyang|Saint-Étienne:2011-2013;Borussia Dortmund:2013-2018;Arsenal:2018-2022;Barcelona:2022;Chelsea:2022-2023;Marseille:2023-2024
+M|Henrikh Mkhitaryan|Shakhtar Donetsk:2010-2013;Borussia Dortmund:2013-2016;Manchester United:2016-2018;Arsenal:2018-2019;Roma:2019-2022;Inter:2022-
+M|Christian Pulisic|Borussia Dortmund:2015-2019;Chelsea:2019-2023;Milan:2023-
+M|N'Golo Kanté|Caen:2013-2015;Leicester:2015-2016;Chelsea:2016-2023;Al-Ittihad:2023-2025;Fenerbahçe:2025-
+M|Olivier Giroud|Montpellier:2010-2012;Arsenal:2012-2018;Chelsea:2018-2021;Milan:2021-2024;LAFC:2024-2025;Lille:2025-
+M|Virgil van Dijk|Groningen:2011-2013;Celtic:2013-2015;Southampton:2015-2018;Liverpool:2018-
+M|Sadio Mané|Red Bull Salzburg:2012-2014;Southampton:2014-2016;Liverpool:2016-2022;Bayern Munich:2022-2023;Al Nassr:2023-
+M|Memphis Depay|PSV:2011-2014;Manchester United:2015-2017;Lyon:2017-2021;Barcelona:2021-2023;Atlético Madrid:2023-2024;Corinthians:2024-
+M|Matthijs de Ligt|Ajax:2016-2019;Juventus:2019-2022;Bayern Munich:2022-2024;Manchester United:2024-
+M|Klaas-Jan Huntelaar|Ajax:2006-2008, 2017-2021;Real Madrid:2008-2009;Milan:2009-2010;Schalke:2010-2017
+M|Ruud van Nistelrooy|PSV:1998-2001;Manchester United:2001-2006;Real Madrid:2006-2010;Hamburg:2010-2011;Málaga:2011-2012
+M|Patrick Kluivert|Ajax:1994-1997;Milan:1997-1998;Barcelona:1998-2004;Newcastle:2004-2005;Valencia:2005-2006
+M|Clarence Seedorf|Ajax:1992-1995;Real Madrid:1996-1999;Inter:1999-2002;Milan:2002-2012;Botafogo:2012-2014
+M|Gabriel Batistuta|Boca Juniors:1990-1991;Fiorentina:1991-2000;Roma:2000-2003;Inter:2003
+M|Patrick Vieira|Cannes:1993-1995;Milan:1995-1996;Arsenal:1996-2005;Juventus:2005-2006;Inter:2006-2010;Manchester City:2010-2011
+M|Claude Makélélé|Nantes:1992-1997;Marseille:1997-1998;Celta Vigo:1998-2000;Real Madrid:2000-2003;Chelsea:2003-2008;PSG:2008-2011
+M|Nicolas Anelka|Arsenal:1997-1999;Real Madrid:1999-2000;Manchester City:2002-2005;Fenerbahçe:2005-2006;Chelsea:2008-2012
+M|Deco|Porto:1999-2004;Barcelona:2004-2008;Chelsea:2008-2010;Fluminense:2010-2013
+M|Pepe|Porto:2004-2007, 2019-2024;Real Madrid:2007-2017;Beşiktaş:2017-2019
+M|Thiago Silva|Milan:2009-2012;PSG:2012-2020;Chelsea:2020-2024;Fluminense:2024-
+M|David Luiz|Benfica:2007-2011;Chelsea:2011-2014, 2016-2019;PSG:2014-2016;Arsenal:2019-2021;Flamengo:2021-2022
+M|Xabi Alonso|Real Sociedad:1999-2004;Liverpool:2004-2009;Real Madrid:2009-2014;Bayern Munich:2014-2017
+M|Mario Götze|Borussia Dortmund:2009-2013, 2016-2020;Bayern Munich:2013-2016;PSV:2020-2022;Eintracht Frankfurt:2022-2024
+M|Dani Alves|Sevilla:2002-2008;Barcelona:2008-2016;Juventus:2016-2017;PSG:2017-2019
+M|Emre Can|Bayern Munich:2011-2013;Bayer Leverkusen:2013-2014;Liverpool:2014-2018;Juventus:2018-2020;Borussia Dortmund:2020-`;
+const CR=CRD.split("\n").map(l=>{const[t,n,c]=l.split("|");return{t,n,k:norm(n),c:c.split(";").map(x=>{const i=x.lastIndexOf(":");return{n:x.slice(0,i),y:x.slice(i+1).replace(/-/g,"–")}})}});
+const initShown=n=>{if(n<4)return[Math.floor(Math.random()*n)];const p=[];for(let i=0;i<n;i++)for(let j=i+2;j<n;j++)p.push([i,j]);return p[Math.floor(Math.random()*p.length)]};
+const cur=()=>CR[G.ids[G.round-1]];
+const pickIds=lv=>{const a=CR.map((p,i)=>i).filter(i=>lv==="easy"?CR[i].t==="E":true);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,6)};
+function pathHtml(p,sh,all){return p.c.map((c,i)=>{const o=all||sh.includes(i);return`<div class="stop${o?" open":""}"><i>${i+1}</i><div><b>${o?esc(c.n):"? ? ?"}</b><small>${o?esc(c.y):"Gizli takım"}</small></div></div>`}).join("")}
+function drawPath(){if(!G||!G.ids)return;const e=$("path");if(e)e.innerHTML=pathHtml(cur(),G.shown||[]);const h=$("hn");if(h){const left=cur().c.length-(G.shown||[]).length;h.disabled=left<=0;h.textContent=left>0?`💡 İpucu: bir takım aç (${left})`:"Tüm takımlar açık"}}
+const cOverSt=(r,id,ns)=>{const a=PL.map(p=>({n:p.name,s:p.id===id?ns:(p.score|0)})).sort((x,y)=>y.s-x.s);return{phase:r>=3&&a[0].s>(a[1]?a[1].s:-1)?"over":"result",champ:a[0].n}};
+async function cStart(r,ids){hostTimers.forEach(clearTimeout);hostTimers=[];ids=ids||G.ids;await gref().update({ids,phase:"countdown",round:r,shown:initShown(CR[ids[r-1]].c.length),winner:"",answer:"",champ:""});
+ T(()=>gref().update({phase:"play"}),2000);T(()=>{if(G&&G.phase==="play"&&G.round===r)gref().update({...cOverSt(r,"",0),winner:"",answer:CR[G.ids[r-1]].n})},47000);if(G.solo)cBot(r,2000)}
+function cBot(r,base){const e=G.level==="easy";if(Math.random()<(e?.3:.45))return;const d=base+(e?9000:12000)+Math.random()*(e?18000:22000);T(async()=>{if(!G||G.phase!=="play"||G.round!==r)return;try{const w=await db.doc(`games/${code}/wins/g${G.gid}c${r}`).acquire({holder:"bot",ttlMs:3600000,data:{name:"Bot"}});if(!w.acquired)return;const bs=(PL.find(p=>p.id==="bot")?.score|0)+1;await Promise.all([pcol().doc("bot").update({score:bs}),gref().update({...cOverSt(r,"bot",bs),winner:"🤖 Bot",answer:CR[G.ids[r-1]].n})])}catch(e){}},d)}
+async function cWin(){const r=G.round;try{const w=await db.doc(`games/${code}/wins/g${G.gid}c${r}`).acquire({holder:me.id,ttlMs:3600000,data:{name:me.name}});if(!w.acquired){const f=$("fb");if(f){f.className="bad";f.textContent="Rakip senden önce buldu!"}return}
+ const ns=(PL.find(p=>p.id===me.id)?.score|0)+1,up={...cOverSt(r,me.id,ns),winner:me.name,answer:cur().n};G={...G,...up};render2();await Promise.all([pcol().doc(me.id).update({score:ns}),gref().update(up)])}catch(e){console.error("cWin:"+e.message)}}
+async function cBegin(){await cStart(1,pickIds(G.level))}
+async function cNew(){hostTimers.forEach(clearTimeout);hostTimers=[];await Promise.all(PL.map(p=>pcol().doc(p.id).update({score:0})));await gref().update({phase:"lobby",round:0,gid:Date.now(),winner:"",answer:"",champ:""})}
+function render2(){
+ if(!G||!code)return;if(bar.hidden)showBar();if(G.phase==="play"&&$("path"))drawPath();
+ const key=G.phase+":"+G.round+":"+(G.winner||"");if(key===stageKey)return;stageKey=key;clearTimer();const ph=G.phase,rd=G.round|0;
+ if(ph==="lobby"){app.innerHTML=`<div class="card"><p>Oda kodu: <b style="font-size:28px">${esc(code)}</b></p><p class="mut">${G.solo?"Rakibin bir bot":"Arkadaşına bu kodu ver"} (${G.level==="easy"?"kolay":"orta"}). 3 oyuncu gelecek, her turu ilk bilen 1 puan alır. Başta 2 takım açık, ipucuyla yenisini açarsın.</p>${isHost()?'<button id="go">Oyunu başlat</button>':'<p class="mut">Host’un başlatması bekleniyor…</p>'}</div>`;if(isHost())$("go").onclick=cBegin}
+ else if(ph==="closed"){app.innerHTML='<div class="card"><p>Host oyundan ayrıldı.</p><button id="bk">Ana menü</button></div>';$("bk").onclick=leave}
+ else if(ph==="countdown"){app.innerHTML=`<div class="card"><p class="rnd">Oyuncu ${rd}/3</p><div class="big" style="font-size:72px">🧭</div><p class="mut" style="text-align:center">Hazır ol…</p></div>`}
+ else if(ph==="play"){app.innerHTML=`<div class="card"><div class="rnd">Oyuncu ${rd}/3 · ${G.level==="easy"?"Kolay":"Orta"}</div><div class="timer" id="t">45</div><div id="path" class="path"></div><input id="gs" placeholder="Futbolcu adı" autocomplete="off"><div id="sg"></div><button id="sb">Gönder</button><button id="hn" class="alt"></button><p id="fb" class="bad"></p></div>`;drawPath();countdown(45,$("t"));
+  const inp=$("gs");const send=()=>{const g=norm(inp.value);if(!g)return;$("sg").textContent="";const p=cur(),last=p.k.split(" ").pop();if(g!==p.k&&!(g.length>=4&&g===last)){$("fb").className="bad";$("fb").textContent="Yanlış, tekrar dene!";inp.value="";return}$("fb").className="ok";$("fb").textContent="✓ Doğru!";cWin()};
+  $("sb").onclick=send;inp.onkeydown=e=>{if(e.key==="Enter")send()};inp.oninput=()=>sugg($("sg"),pf(inp.value),it=>{inp.value=it.t;send()});
+  $("hn").onclick=()=>{const sh=G.shown||[],nx=[...Array(cur().c.length).keys()].find(i=>!sh.includes(i));if(nx===undefined)return;G={...G,shown:[...sh,nx]};drawPath();gref().update({shown:G.shown})}}
+ else if(ph==="result"||ph==="over"){const p=cur(),ov=ph==="over";app.innerHTML=`<div class="card"><p class="rnd">Oyuncu ${rd}/3</p>${G.winner?`<p style="font-size:22px">🏆 <b>${esc(G.winner)}</b> bildi! (+1)</p>`:'<p style="font-size:20px">⏱ Süre doldu, kimse bulamadı.</p>'}<p style="font-size:20px">Cevap: <b>${esc(p.n)}</b></p><div class="path">${pathHtml(p,[],true)}</div>${ov?`<p style="font-size:22px">🎉 Oyunu <b>${esc(G.champ||"")}</b> kazandı!</p>`:""}${isHost()?`<button id="nx">${ov?"Yeni oyun":"Sonraki oyuncu"}</button>`:'<p class="mut">Host devam ettirecek…</p>'}</div>`;if(isHost())$("nx").onclick=ov?cNew:()=>cStart(rd+1)}}
 function makeLocalDb(){const S={},subs=[];const par=p=>p.split("/").slice(0,-1).join("/"),cp=o=>JSON.parse(JSON.stringify(o));
  const notify=p=>subs.slice().forEach(s=>{if(s.p===p||s.p===par(p))s.f()});
  const dsnap=p=>({exists:S[p]!==undefined,id:p.split("/").pop(),data:()=>S[p]===undefined?undefined:cp(S[p])});
@@ -28720,7 +28871,7 @@ async function fbDb(){if(FB)return FB;const cfg=window.FIREBASE_CONFIG;
  const doc=p=>({get:async()=>dsnap(await D.get(F(p)),id(p)),set:d=>D.set(F(p),d),update:d=>D.update(F(p),d),delete:()=>D.remove(F(p)),onSnapshot:cb=>D.onValue(F(p),s=>cb(dsnap(s,id(p)))),acquire:async o=>{const r=await D.runTransaction(F(p),cur=>cur===null?{holder:o.holder,...(o.data||{})}:undefined);return{acquired:r.committed}}});
  FB={db:{doc,collection:p=>({doc:i=>doc(p+"/"+i),get:async()=>csnap(await D.get(R(p))),onSnapshot:cb=>D.onValue(R(p),s=>cb(csnap(s)))})},uid:cred.user.uid};return FB}
 async function setupDb(solo){if(solo){db=makeLocalDb();me.id="p1";return}const f=await fbDb();db=f.db;me.id=f.uid}
-lobby();if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+home();if("serviceWorker"in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
 
 </script>
 </body>
