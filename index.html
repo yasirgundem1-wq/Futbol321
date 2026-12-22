@@ -44972,8 +44972,8 @@ function render3(){
   app.innerHTML=`<div class="card"><p class="rnd">Tur ${rd}/3 · ${esc(zn(G.a).n)} ⟷ ${esc(zn(G.b).n)}</p>${G.winner?`<p style="font-size:22px">🏆 <b>${esc(G.winner)}</b> kazandı! (+1) · ${G.wlen} adım</p>`:'<p style="font-size:20px">⏱ Kimse bağlantıyı kuramadı.</p>'}<div>${PL.map(row).join("")}</div><p class="mut" style="margin-top:10px">En kısa bağlantı (${P.length-1} adım):</p><div class="path">${P.map((i,k)=>`<div class="stop open"><i>${k+1}</i><div><b>${esc(zn(i).n)}</b></div></div>`).join("")}</div>${ov?`<p style="font-size:22px">🎉 Oyunu <b>${esc(G.champ||"")}</b> kazandı!</p>`:""}${isHost()?`<button id="nx">${ov?"Yeni oyun":"Sonraki tur"}</button>`:'<p class="mut">Host devam ettirecek…</p>'}</div>`;
   if(isHost())$("nx").onclick=ov?()=>switchTo("chain"):()=>zStart(rd+1);if(ov)overDone(3)}}
 const VN=`Lamine Yamal|Barcelona|Forvet|2007|Spain|200
-Jude Bellingham|Real Madrid|Orta saha|2003|England|180
 Kylian Mbappé|Real Madrid|Forvet|1998|France|180
+Jude Bellingham|Real Madrid|Orta saha|2003|England|180
 Erling Haaland|Manchester City|Forvet|2000|Norway|180
 Vinicius Junior|Real Madrid|Forvet|2000|Brazil|170
 Bukayo Saka|Arsenal|Forvet|2001|England|150
@@ -44981,1160 +44981,1159 @@ Florian Wirtz|Liverpool|Orta saha|2003|Germany|140
 Jamal Musiala|Bayern Munich|Orta saha|2003|Germany|140
 Pedri|Barcelona|Orta saha|2002|Spain|140
 Federico Valverde|Real Madrid|Orta saha|1998|Uruguay|130
-Declan Rice|Arsenal|Orta saha|1999|England|120
-Alexander Isak|Liverpool|Forvet|1999|Sweden|120
 Cole Palmer|Chelsea|Orta saha|2002|England|120
+Alexander Isak|Liverpool|Forvet|1999|Sweden|120
+Declan Rice|Arsenal|Orta saha|1999|England|120
 Rodri|Manchester City|Orta saha|1996|Spain|110
 Julián Alvarez|Atlético de Madrid|Forvet|2000|Argentina|100
 Alexis Mac Allister|Liverpool|Orta saha|1998|Argentina|100
-Michael Olise|Bayern Munich|Forvet|2001|France|100
 Phil Foden|Manchester City|Forvet|2000|England|100
+Michael Olise|Bayern Munich|Forvet|2001|France|100
 Lautaro Martínez|Inter Milan|Forvet|1997|Argentina|95
-Ousmane Dembélé|Paris Saint-Germain|Forvet|1997|France|90
-Rodrygo|Real Madrid|Forvet|2001|Brazil|90
-Raphinha|Barcelona|Forvet|1996|Brazil|90
-Moisés Caicedo|Chelsea|Orta saha|2001|Ecuador|90
 Désiré Doué|Paris Saint-Germain|Forvet|2005|France|90
 Khvicha Kvaratskhelia|Paris Saint-Germain|Forvet|2001|Georgia|90
+Ousmane Dembélé|Paris Saint-Germain|Forvet|1997|France|90
+Rodrygo|Real Madrid|Forvet|2001|Brazil|90
+Moisés Caicedo|Chelsea|Orta saha|2001|Ecuador|90
+Raphinha|Barcelona|Forvet|1996|Brazil|90
 Martin Ødegaard|Arsenal|Orta saha|1998|Norway|85
-Bruno Guimarães|Newcastle United|Orta saha|1997|Brazil|80
-Dominik Szoboszlai|Liverpool|Orta saha|2000|Hungary|80
-Pau Cubarsí|Barcelona|Defans|2007|Spain|80
-Alessandro Bastoni|Inter Milan|Defans|1999|Italy|80
 João Neves|Paris Saint-Germain|Orta saha|2004|Portugal|80
 William Saliba|Arsenal|Defans|2001|France|80
-Achraf Hakimi|Paris Saint-Germain|Defans|1998|Morocco|80
+Pau Cubarsí|Barcelona|Defans|2007|Spain|80
+Dominik Szoboszlai|Liverpool|Orta saha|2000|Hungary|80
+Bruno Guimarães|Newcastle United|Orta saha|1997|Brazil|80
 Vitinha|Paris Saint-Germain|Orta saha|2000|Portugal|80
-Viktor Gyökeres|Arsenal|Forvet|1998|Sweden|75
-Nicolò Barella|Inter Milan|Orta saha|1997|Italy|75
-Marcus Thuram|Inter Milan|Forvet|1997|France|75
-Enzo Fernández|Chelsea|Orta saha|2001|Argentina|75
-Harry Kane|Bayern Munich|Forvet|1993|England|75
-Hugo Ekitiké|Liverpool|Forvet|2002|France|75
-Josko Gvardiol|Manchester City|Defans|2002|Croatia|75
-Ryan Gravenberch|Liverpool|Orta saha|2002|Netherlands|75
-Aurélien Tchouaméni|Real Madrid|Orta saha|2000|France|75
-Gabriel Magalhães|Arsenal|Defans|1997|Brazil|75
+Achraf Hakimi|Paris Saint-Germain|Defans|1998|Morocco|80
+Alessandro Bastoni|Inter Milan|Defans|1999|Italy|80
 Trent Alexander-Arnold|Real Madrid|Defans|1998|England|75
+Gabriel Magalhães|Arsenal|Defans|1997|Brazil|75
+Aurélien Tchouaméni|Real Madrid|Orta saha|2000|France|75
+Harry Kane|Bayern Munich|Forvet|1993|England|75
+Enzo Fernández|Chelsea|Orta saha|2001|Argentina|75
+Hugo Ekitiké|Liverpool|Forvet|2002|France|75
+Viktor Gyökeres|Arsenal|Forvet|1998|Sweden|75
+Ryan Gravenberch|Liverpool|Orta saha|2002|Netherlands|75
+Nicolò Barella|Inter Milan|Orta saha|1997|Italy|75
 Omar Marmoush|Manchester City|Forvet|1999|Egypt|75
-Luis Díaz|Bayern Munich|Forvet|1997|Colombia|70
-Victor Osimhen|Galatasaray|Forvet|1998|Nigeria|70
-Bradley Barcola|Paris Saint-Germain|Forvet|2002|France|70
-Nuno Mendes|Paris Saint-Germain|Defans|2002|Portugal|70
+Josko Gvardiol|Manchester City|Defans|2002|Croatia|75
+Marcus Thuram|Inter Milan|Forvet|1997|France|75
 Benjamin Sesko|Manchester United|Forvet|2003|Slovenia|70
-Xavi Simons|Tottenham Hotspur|Orta saha|2003|Netherlands|70
 Rafael Leão|Milan|Forvet|1999|Portugal|70
-Nico Williams|Athletic Bilbao|Forvet|2002|Spain|70
+Nuno Mendes|Paris Saint-Germain|Defans|2002|Portugal|70
+Bradley Barcola|Paris Saint-Germain|Forvet|2002|France|70
+Victor Osimhen|Galatasaray|Forvet|1998|Nigeria|70
 Cody Gakpo|Liverpool|Forvet|1999|Netherlands|70
+Luis Díaz|Bayern Munich|Forvet|1997|Colombia|70
+Xavi Simons|Tottenham Hotspur|Orta saha|2003|Netherlands|70
+Nico Williams|Athletic Bilbao|Forvet|2002|Spain|70
 Rúben Dias|Manchester City|Defans|1997|Portugal|65
-Willian Pacho|Paris Saint-Germain|Defans|2001|Ecuador|65
 Anthony Gordon|Newcastle United|Forvet|2001|England|65
 Kai Havertz|Arsenal|Forvet|1999|Germany|65
 Jules Koundé|Barcelona|Defans|1998|France|65
+Willian Pacho|Paris Saint-Germain|Defans|2001|Ecuador|65
+Gavi|Barcelona|Orta saha|2004|Spain|60
+Estêvão|Chelsea|Forvet|2007|Brazil|60
+Tijjani Reijnders|Manchester City|Orta saha|1998|Netherlands|60
+Martín Zubimendi|Arsenal|Orta saha|1999|Spain|60
+Dani Olmo|Barcelona|Orta saha|1998|Spain|60
+Matheus Cunha|Manchester United|Forvet|1999|Brazil|60
 Eduardo Camavinga|Real Madrid|Orta saha|2002|France|60
-Oihan Sancet|Athletic Bilbao|Orta saha|2000|Spain|60
+Sandro Tonali|Newcastle United|Orta saha|2000|Italy|60
+Ibrahima Konaté|Liverpool|Defans|1999|France|60
 Alejandro Balde|Barcelona|Defans|2003|Spain|60
 Dean Huijsen|Real Madrid|Defans|2005|Spain|60
-Gavi|Barcelona|Orta saha|2004|Spain|60
-Dani Olmo|Barcelona|Orta saha|1998|Spain|60
-Sandro Tonali|Newcastle United|Orta saha|2000|Italy|60
+Oihan Sancet|Athletic Bilbao|Orta saha|2000|Spain|60
 Ademola Lookman|Atalanta BC|Forvet|1997|Nigeria|60
-Martín Zubimendi|Arsenal|Orta saha|1999|Spain|60
-Tijjani Reijnders|Manchester City|Orta saha|1998|Netherlands|60
-Ibrahima Konaté|Liverpool|Defans|1999|France|60
-Matheus Cunha|Manchester United|Forvet|1999|Brazil|60
-Estêvão|Chelsea|Forvet|2007|Brazil|60
-Murillo|Nottingham Forest|Defans|2002|Brazil|55
-Pablo Barrios|Atlético de Madrid|Orta saha|2003|Spain|55
-Bryan Mbeumo|Manchester United|Forvet|1999|Cameroon|55
-Warren Zaïre-Emery|Paris Saint-Germain|Orta saha|2006|France|55
-Aleksandar Pavlovic|Bayern Munich|Orta saha|2004|Germany|55
-Leny Yoro|Manchester United|Defans|2005|France|55
-Levi Colwill|Chelsea|Defans|2003|England|55
-Ethan Nwaneri|Arsenal|Orta saha|2007|England|55
-Eberechi Eze|Arsenal|Orta saha|1998|England|55
-Morgan Rogers|Aston Villa|Orta saha|2002|England|55
 Jurriën Timber|Arsenal|Defans|2001|Netherlands|55
+Murillo|Nottingham Forest|Defans|2002|Brazil|55
+Eberechi Eze|Arsenal|Orta saha|1998|England|55
+Leny Yoro|Manchester United|Defans|2005|France|55
+Warren Zaïre-Emery|Paris Saint-Germain|Orta saha|2006|France|55
+Levi Colwill|Chelsea|Defans|2003|England|55
 Gabriel Martinelli|Arsenal|Forvet|2001|Brazil|55
-Savinho|Manchester City|Forvet|2004|Brazil|50
-Marcus Rashford|Barcelona|Forvet|1997|England|50
-Dejan Kulusevski|Tottenham Hotspur|Orta saha|2000|Sweden|50
-Bruno Fernandes|Manchester United|Orta saha|1994|Portugal|50
-Piero Hincapié|Arsenal|Defans|2002|Ecuador|50
+Aleksandar Pavlovic|Bayern Munich|Orta saha|2004|Germany|55
+Pablo Barrios|Atlético de Madrid|Orta saha|2003|Spain|55
+Ethan Nwaneri|Arsenal|Orta saha|2007|England|55
+Morgan Rogers|Aston Villa|Orta saha|2002|England|55
+Bryan Mbeumo|Manchester United|Forvet|1999|Cameroon|55
 Micky van de Ven|Tottenham Hotspur|Defans|2001|Netherlands|50
-Bremer|Juventus|Defans|1997|Brazil|50
-Pedro Neto|Chelsea|Forvet|2000|Portugal|50
-Nicolas Jackson|Bayern Munich|Forvet|2001|Senegal|50
-Scott McTominay|Napoli|Orta saha|1996|Scotland|50
-Mohamed Salah|Liverpool|Forvet|1992|Egypt|50
-Samu Aghehowa|Porto|Forvet|2004|Spain|50
-Moise Kean|ACF Fiorentina|Forvet|2000|Italy|50
-Cristian Romero|Tottenham Hotspur|Defans|1998|Argentina|50
-Jarrad Branthwaite|Everton|Defans|2002|England|50
-Alphonso Davies|Bayern Munich|Defans|2000|Canada|50
-Dayot Upamecano|Bayern Munich|Defans|1998|France|50
-Federico Dimarco|Inter Milan|Defans|1997|Italy|50
-Fermín López|Barcelona|Orta saha|2003|Spain|50
-João Pedro|Chelsea|Forvet|2001|Brazil|50
-Jeremie Frimpong|Liverpool|Defans|2000|Netherlands|50
 Alessandro Buongiorno|Napoli|Defans|1999|Italy|50
-Jamie Gittens|Chelsea|Forvet|2004|England|50
-Amadou Onana|Aston Villa|Orta saha|2001|Belgium|50
-Kenan Yıldız|Juventus|Forvet|2005|Türkiye|50
-Kobbie Mainoo|Manchester United|Orta saha|2005|England|50
-Éderson|Atalanta BC|Orta saha|1999|Brazil|50
-Christian Pulisic|Milan|Forvet|1998|United States|50
-Jérémy Doku|Manchester City|Forvet|2002|Belgium|50
-Loïs Openda|Juventus|Forvet|2000|Belgium|50
+Scott McTominay|Napoli|Orta saha|1996|Scotland|50
+Cristian Romero|Tottenham Hotspur|Defans|1998|Argentina|50
 Morten Hjulmand|Sporting CP|Orta saha|1999|Denmark|50
 Morgan Gibbs-White|Nottingham Forest|Orta saha|2000|England|50
-Manuel Ugarte|Manchester United|Orta saha|2001|Uruguay|45
-Mohammed Kudus|Tottenham Hotspur|Forvet|2000|Ghana|45
-Serhou Guirassy|Borussia Dortmund|Forvet|1996|Guinea|45
-Myles Lewis-Skelly|Arsenal|Defans|2006|England|45
-Darwin Núñez|Al-Hilal SFC|Forvet|1999|Uruguay|45
-Amad Diallo|Manchester United|Forvet|2002|Cote d'Ivoire|45
-Rayan Cherki|Manchester City|Forvet|2003|France|45
-Milos Kerkez|Liverpool|Defans|2003|Hungary|45
-Gonçalo Inácio|Sporting CP|Defans|2001|Portugal|45
-Mateo Retegui|Al-Qadsiah|Forvet|1999|Italy|45
-Marc Guéhi|Crystal Palace|Defans|2000|England|45
-Frenkie de Jong|Barcelona|Orta saha|1997|Netherlands|45
-Alejandro Garnacho|Chelsea|Forvet|2004|Argentina|45
-Angelo Stiller|VfB Stuttgart|Orta saha|2001|Germany|45
-Maghnes Akliouche|Monaco|Forvet|2002|France|45
+Federico Dimarco|Inter Milan|Defans|1997|Italy|50
+Bruno Fernandes|Manchester United|Orta saha|1994|Portugal|50
+Jeremie Frimpong|Liverpool|Defans|2000|Netherlands|50
+Moise Kean|ACF Fiorentina|Forvet|2000|Italy|50
+Christian Pulisic|Milan|Forvet|1998|United States|50
+Éderson|Atalanta BC|Orta saha|1999|Brazil|50
+Alphonso Davies|Bayern Munich|Defans|2000|Canada|50
+Kenan Yıldız|Juventus|Forvet|2005|Türkiye|50
+Loïs Openda|Juventus|Forvet|2000|Belgium|50
+Savinho|Manchester City|Forvet|2004|Brazil|50
+Nicolas Jackson|Bayern Munich|Forvet|2001|Senegal|50
+Kobbie Mainoo|Manchester United|Orta saha|2005|England|50
+Mohamed Salah|Liverpool|Forvet|1992|Egypt|50
+João Pedro|Chelsea|Forvet|2001|Brazil|50
+Samu Aghehowa|Porto|Forvet|2004|Spain|50
+Jamie Gittens|Chelsea|Forvet|2004|England|50
+Amadou Onana|Aston Villa|Orta saha|2001|Belgium|50
+Fermín López|Barcelona|Orta saha|2003|Spain|50
+Marcus Rashford|Barcelona|Forvet|1997|England|50
+Pedro Neto|Chelsea|Forvet|2000|Portugal|50
+Jérémy Doku|Manchester City|Forvet|2002|Belgium|50
+Jarrad Branthwaite|Everton|Defans|2002|England|50
+Bremer|Juventus|Defans|1997|Brazil|50
+Dayot Upamecano|Bayern Munich|Defans|1998|France|50
+Dejan Kulusevski|Tottenham Hotspur|Orta saha|2000|Sweden|50
+Piero Hincapié|Arsenal|Defans|2002|Ecuador|50
 Karim Adeyemi|Borussia Dortmund|Forvet|2002|Germany|45
-Arda Güler|Real Madrid|Orta saha|2005|Türkiye|45
-Ben White|Arsenal|Defans|1997|England|45
-Curtis Jones|Liverpool|Orta saha|2001|England|45
-Jonathan David|Juventus|Forvet|2000|Canada|45
+Serhou Guirassy|Borussia Dortmund|Forvet|1996|Guinea|45
 Geovany Quenda|Sporting CP|Forvet|2007|Portugal|45
-Ousmane Diomande|Sporting CP|Defans|2003|Cote d'Ivoire|45
-Joshua Kimmich|Bayern Munich|Orta saha|1995|Germany|45
+Amad Diallo|Manchester United|Forvet|2002|Cote d'Ivoire|45
+Marc Guéhi|Crystal Palace|Defans|2000|England|45
+Manuel Ugarte|Manchester United|Orta saha|2001|Uruguay|45
+Ben White|Arsenal|Defans|1997|England|45
+Arda Güler|Real Madrid|Orta saha|2005|Türkiye|45
+Maghnes Akliouche|Monaco|Forvet|2002|France|45
+Mohammed Kudus|Tottenham Hotspur|Forvet|2000|Ghana|45
+Myles Lewis-Skelly|Arsenal|Defans|2006|England|45
 Adam Wharton|Crystal Palace|Orta saha|2004|England|45
+Mateo Retegui|Al-Qadsiah|Forvet|1999|Italy|45
+Gonçalo Inácio|Sporting CP|Defans|2001|Portugal|45
+Jonathan David|Juventus|Forvet|2000|Canada|45
+Frenkie de Jong|Barcelona|Orta saha|1997|Netherlands|45
+Joshua Kimmich|Bayern Munich|Orta saha|1995|Germany|45
+Angelo Stiller|VfB Stuttgart|Orta saha|2001|Germany|45
+Curtis Jones|Liverpool|Orta saha|2001|England|45
+Darwin Núñez|Al-Hilal SFC|Forvet|1999|Uruguay|45
+Milos Kerkez|Liverpool|Defans|2003|Hungary|45
+Alejandro Garnacho|Chelsea|Forvet|2004|Argentina|45
+Ousmane Diomande|Sporting CP|Defans|2003|Cote d'Ivoire|45
+Rayan Cherki|Manchester City|Forvet|2003|France|45
 James Maddison|Tottenham Hotspur|Orta saha|1996|England|42
-Anthony Elanga|Newcastle United|Forvet|2002|Sweden|42
 Sven Botman|Newcastle United|Defans|2000|Netherlands|42
+Anthony Elanga|Newcastle United|Forvet|2002|Sweden|42
 Ilya Zabarnyi|Paris Saint-Germain|Defans|2002|Ukraine|42
-Nico Schlotterbeck|Borussia Dortmund|Defans|1999|Germany|40
 Castello Lukeba|RB Leipzig|Defans|2002|France|40
-Kaoru Mitoma|Brighton & Hove Albion|Forvet|1997|Japan|40
-Boubacar Kamara|Aston Villa|Orta saha|1999|France|40
-Mason Greenwood|Olympique Marseille|Forvet|2001|England|40
-Victor Boniface|SV Werder Bremen|Forvet|2000|Nigeria|40
-Liam Delap|Chelsea|Forvet|2003|England|40
-Brennan Johnson|Tottenham Hotspur|Forvet|2001|Wales|40
-Lisandro Martínez|Manchester United|Defans|1998|Argentina|40
-Brahim Díaz|Real Madrid|Forvet|1999|Morocco|40
-Destiny Udogie|Tottenham Hotspur|Defans|2002|Italy|40
-Manu Koné|Roma|Orta saha|2001|France|40
-Exequiel Palacios|Bayer 04 Leverkusen|Orta saha|1998|Argentina|40
-Ferran Torres|Barcelona|Forvet|2000|Spain|40
-David Raya|Arsenal|Kaleci|1995|Spain|40
-Khéphren Thuram|Juventus|Orta saha|2001|France|40
-Antoine Semenyo|Bournemouth|Forvet|2000|Ghana|40
 Gonçalo Ramos|Paris Saint-Germain|Forvet|2001|Portugal|40
-Rico Lewis|Manchester City|Defans|2004|England|40
+Destiny Udogie|Tottenham Hotspur|Defans|2002|Italy|40
 Dani Vivian|Athletic Bilbao|Defans|1999|Spain|40
-Tino Livramento|Newcastle United|Defans|2002|England|40
-Fabián Ruiz|Paris Saint-Germain|Orta saha|1996|Spain|40
+Mason Greenwood|Olympique Marseille|Forvet|2001|England|40
 Noni Madueke|Arsenal|Forvet|2002|England|40
-Hugo Larsson|Eintracht Frankfurt|Orta saha|2004|Sweden|40
-Min-jae Kim|Bayern Munich|Defans|1996|Korea, South|40
+Tino Livramento|Newcastle United|Defans|2002|England|40
 Ollie Watkins|Aston Villa|Forvet|1995|England|40
-Dominic Solanke|Tottenham Hotspur|Forvet|1997|England|40
-Nico González|Manchester City|Orta saha|2002|Spain|40
+Lisandro Martínez|Manchester United|Defans|1998|Argentina|40
+Conor Gallagher|Atlético de Madrid|Orta saha|2000|England|40
+Diogo Costa|Porto|Kaleci|1999|Portugal|40
+Victor Boniface|SV Werder Bremen|Forvet|2000|Nigeria|40
+David Raya|Arsenal|Kaleci|1995|Spain|40
+Antoine Semenyo|Bournemouth|Forvet|2000|Ghana|40
+Hugo Larsson|Eintracht Frankfurt|Orta saha|2004|Sweden|40
+Kaoru Mitoma|Brighton & Hove Albion|Forvet|1997|Japan|40
+Ferran Torres|Barcelona|Forvet|2000|Spain|40
+Khéphren Thuram|Juventus|Orta saha|2001|France|40
+Exequiel Palacios|Bayer 04 Leverkusen|Orta saha|1998|Argentina|40
 Gregor Kobel|Borussia Dortmund|Kaleci|1997|Switzerland|40
+João Gomes|Wolverhampton Wanderers|Orta saha|2001|Brazil|40
+Roméo Lavia|Chelsea|Orta saha|2004|Belgium|40
+Brahim Díaz|Real Madrid|Forvet|1999|Morocco|40
+Liam Delap|Chelsea|Forvet|2003|England|40
+Fabián Ruiz|Paris Saint-Germain|Orta saha|1996|Spain|40
+Gianluigi Donnarumma|Manchester City|Kaleci|1999|Italy|40
+Dominic Solanke|Tottenham Hotspur|Forvet|1997|England|40
+Nico Schlotterbeck|Borussia Dortmund|Defans|1999|Germany|40
+Manu Koné|Roma|Orta saha|2001|France|40
+Brennan Johnson|Tottenham Hotspur|Forvet|2001|Wales|40
+Nico González|Manchester City|Orta saha|2002|Spain|40
+Raúl Asencio|Real Madrid|Defans|2003|Spain|40
 Carlos Baleba|Brighton & Hove Albion|Orta saha|2004|Cameroon|40
 Rodrigo Mora|Porto|Orta saha|2007|Portugal|40
-Roméo Lavia|Chelsea|Orta saha|2004|Belgium|40
-João Gomes|Wolverhampton Wanderers|Orta saha|2001|Brazil|40
-Raúl Asencio|Real Madrid|Defans|2003|Spain|40
-Conor Gallagher|Atlético de Madrid|Orta saha|2000|England|40
-Gianluigi Donnarumma|Manchester City|Kaleci|1999|Italy|40
-Diogo Costa|Porto|Kaleci|1999|Portugal|40
-Robin Le Normand|Atlético de Madrid|Defans|1996|Spain|40
-Diogo Jota|---|Forvet|1996|Portugal|40
 Jarrod Bowen|West Ham United|Forvet|1996|England|40
-Youri Tielemans|Aston Villa|Orta saha|1997|Belgium|38
-Pedro Porro|Tottenham Hotspur|Defans|1999|Spain|38
-Matthijs de Ligt|Manchester United|Defans|1999|Netherlands|38
-Bernardo Silva|Manchester City|Orta saha|1994|Portugal|38
+Boubacar Kamara|Aston Villa|Orta saha|1999|France|40
+Rico Lewis|Manchester City|Defans|2004|England|40
+Min-jae Kim|Bayern Munich|Defans|1996|Korea, South|40
+Robin Le Normand|Atlético de Madrid|Defans|1996|Spain|40
 Archie Gray|Tottenham Hotspur|Orta saha|2006|England|38
+Matthijs de Ligt|Manchester United|Defans|1999|Netherlands|38
+Youri Tielemans|Aston Villa|Orta saha|1997|Belgium|38
 Lucas Bergvall|Tottenham Hotspur|Orta saha|2006|Sweden|38
-Malo Gusto|Chelsea|Defans|2003|France|35
-Enzo Millot|Al-Ahli SFC|Orta saha|2002|France|35
-Rayan Aït-Nouri|Manchester City|Defans|2001|Algeria|35
-Matheus Nunes|Manchester City|Orta saha|1998|Portugal|35
-Christopher Nkunku|Milan|Forvet|1997|France|35
+Bernardo Silva|Manchester City|Orta saha|1994|Portugal|38
+Pedro Porro|Tottenham Hotspur|Defans|1999|Spain|38
+Riccardo Calafiori|Arsenal|Defans|2002|Italy|35
+Evanilson|Bournemouth|Forvet|1999|Brazil|35
+Yann Bisseck|Inter Milan|Defans|2000|Germany|35
+Álvaro Carreras|Real Madrid|Defans|2003|Spain|35
+Ronald Araujo|Barcelona|Defans|1999|Uruguay|35
 Andrea Cambiaso|Juventus|Orta saha|2000|Italy|35
 Giuliano Simeone|Atlético de Madrid|Forvet|2002|Argentina|35
+Matheus Nunes|Manchester City|Orta saha|1998|Portugal|35
+Rayan Aït-Nouri|Manchester City|Defans|2001|Algeria|35
+Enzo Millot|Al-Ahli SFC|Orta saha|2002|France|35
+Malo Gusto|Chelsea|Defans|2003|France|35
 Teun Koopmeiners|Juventus|Orta saha|1998|Netherlands|35
 Marquinhos|Paris Saint-Germain|Defans|1994|Brazil|35
-Riccardo Calafiori|Arsenal|Defans|2002|Italy|35
-Ronald Araujo|Barcelona|Defans|1999|Uruguay|35
-Nico Paz|Como 1907|Orta saha|2004|Argentina|35
-Jorrel Hato|Chelsea|Defans|2006|Netherlands|35
-Vangelis Pavlidis|SL Benfica|Forvet|1998|Greece|35
-Nikola Milenković|Nottingham Forest|Defans|1997|Serbia|35
-Davide Frattesi|Inter Milan|Orta saha|1999|Italy|35
-Dan Ndoye|Nottingham Forest|Forvet|2000|Switzerland|35
-Jhon Durán|Fenerbahce|Forvet|2003|Colombia|35
-Marc Cucurella|Chelsea|Defans|1998|Spain|35
-Joelinton|Newcastle United|Orta saha|1996|Brazil|35
-Antony|Real Betis Balompié|Forvet|2000|Brazil|35
-Justin Kluivert|Bournemouth|Orta saha|1999|Netherlands|35
-Jonathan Burkardt|Eintracht Frankfurt|Forvet|2000|Germany|35
-Ezri Konsa|Aston Villa|Defans|1997|England|35
-Antonee Robinson|Fulham|Defans|1997|United States|35
+Santiago Castro|Bologna FC 1909|Forvet|2004|Argentina|35
 Mathys Tel|Tottenham Hotspur|Forvet|2005|France|35
-Endrick|Real Madrid|Forvet|2006|Brazil|35
+Andrey Santos|Chelsea|Orta saha|2004|Brazil|35
+Jhon Durán|Fenerbahce|Forvet|2003|Colombia|35
+Antony|Real Betis Balompié|Forvet|2000|Brazil|35
+Antonee Robinson|Fulham|Defans|1997|United States|35
 Rasmus Højlund|Napoli|Forvet|2003|Denmark|35
 Igor Paixão|Olympique Marseille|Forvet|2000|Brazil|35
+Charles De Ketelaere|Atalanta BC|Orta saha|2001|Belgium|35
+Giorgio Scalvini|Atalanta BC|Defans|2003|Italy|35
 Francisco Trincão|Sporting CP|Forvet|1999|Portugal|35
 Edmond Tapsoba|Bayer 04 Leverkusen|Defans|1999|Burkina Faso|35
-Charles De Ketelaere|Atalanta BC|Orta saha|2001|Belgium|35
 Mikel Merino|Arsenal|Orta saha|1996|Spain|35
-Yann Bisseck|Inter Milan|Defans|2000|Germany|35
-Giorgio Scalvini|Atalanta BC|Defans|2003|Italy|35
-Andrey Santos|Chelsea|Orta saha|2004|Brazil|35
-Santiago Castro|Bologna FC 1909|Forvet|2004|Argentina|35
-Harvey Barnes|Newcastle United|Forvet|1997|England|35
-Dušan Vlahović|Juventus|Forvet|2000|Serbia|35
-Evanilson|Bournemouth|Forvet|1999|Brazil|35
-Abdukodir Khusanov|Manchester City|Defans|2004|Uzbekistan|35
-Álvaro Carreras|Real Madrid|Defans|2003|Spain|35
 Denzel Dumfries|Inter Milan|Defans|1996|Netherlands|35
-Pau Torres|Aston Villa|Defans|1997|Spain|32
+Dan Ndoye|Nottingham Forest|Forvet|2000|Switzerland|35
+Abdukodir Khusanov|Manchester City|Defans|2004|Uzbekistan|35
+Dušan Vlahović|Juventus|Forvet|2000|Serbia|35
+Christopher Nkunku|Milan|Forvet|1997|France|35
+Harvey Barnes|Newcastle United|Forvet|1997|England|35
+Davide Frattesi|Inter Milan|Orta saha|1999|Italy|35
+Justin Kluivert|Bournemouth|Orta saha|1999|Netherlands|35
+Vangelis Pavlidis|SL Benfica|Forvet|1998|Greece|35
+Jonathan Burkardt|Eintracht Frankfurt|Forvet|2000|Germany|35
+Joelinton|Newcastle United|Orta saha|1996|Brazil|35
+Nikola Milenković|Nottingham Forest|Defans|1997|Serbia|35
+Ezri Konsa|Aston Villa|Defans|1997|England|35
+Marc Cucurella|Chelsea|Defans|1998|Spain|35
+Endrick|Real Madrid|Forvet|2006|Brazil|35
+Jorrel Hato|Chelsea|Defans|2006|Netherlands|35
+Nico Paz|Como 1907|Orta saha|2004|Argentina|35
+Malik Tillman|Bayer 04 Leverkusen|Orta saha|2002|United States|32
+Mattéo Guendouzi|SS Lazio|Orta saha|1999|France|32
+Mohamed Amoura|VfL Wolfsburg|Forvet|2000|Algeria|32
+Georginio Rutter|Brighton & Hove Albion|Forvet|2002|France|32
+Pape Matar Sarr|Tottenham Hotspur|Orta saha|2002|Senegal|32
+Tomás Araújo|SL Benfica|Defans|2002|Portugal|32
+Yoane Wissa|Newcastle United|Forvet|1996|DR Congo|32
+Jan Paul van Hecke|Brighton & Hove Albion|Defans|2000|Netherlands|32
+António Silva|SL Benfica|Defans|2003|Portugal|32
+Ardon Jashari|Milan|Orta saha|2002|Switzerland|32
+Georgiy Sudakov|SL Benfica|Orta saha|2002|Ukraine|32
+Elliot Anderson|Nottingham Forest|Orta saha|2002|England|32
 Alan Varela|Porto|Orta saha|2001|Argentina|32
 Guglielmo Vicario|Tottenham Hotspur|Kaleci|1996|Italy|32
-Leroy Sané|Galatasaray|Forvet|1996|Germany|32
-Elliot Anderson|Nottingham Forest|Orta saha|2002|England|32
-Ardon Jashari|Milan|Orta saha|2002|Switzerland|32
-Georginio Rutter|Brighton & Hove Albion|Forvet|2002|France|32
-Lewis Hall|Newcastle United|Defans|2004|England|32
-Pape Matar Sarr|Tottenham Hotspur|Orta saha|2002|Senegal|32
-Georgiy Sudakov|SL Benfica|Orta saha|2002|Ukraine|32
-Mohamed Amoura|VfL Wolfsburg|Forvet|2000|Algeria|32
 Josip Stanisic|Bayern Munich|Defans|2000|Croatia|32
-Malik Tillman|Bayer 04 Leverkusen|Orta saha|2002|United States|32
-Yoane Wissa|Newcastle United|Forvet|1996|DR Congo|32
-António Silva|SL Benfica|Defans|2003|Portugal|32
-Jan Paul van Hecke|Brighton & Hove Albion|Defans|2000|Netherlands|32
-Tomás Araújo|SL Benfica|Defans|2002|Portugal|32
+Leroy Sané|Galatasaray|Forvet|1996|Germany|32
 Gabriel Jesus|Arsenal|Forvet|1997|Brazil|32
-Mattéo Guendouzi|SS Lazio|Orta saha|1999|France|32
+Pau Torres|Aston Villa|Defans|1997|Spain|32
+Lewis Hall|Newcastle United|Defans|2004|England|32
 Jacob Ramsey|Newcastle United|Orta saha|2001|England|32
-Bart Verbruggen|Brighton & Hove Albion|Kaleci|2002|Netherlands|30
-João Palhinha|Tottenham Hotspur|Orta saha|1995|Portugal|30
+Hakan Çalhanoğlu|Inter Milan|Orta saha|1994|Türkiye|30
+Jørgen Strand Larsen|Wolverhampton Wanderers|Forvet|2000|Norway|30
+Diogo Dalot|Manchester United|Defans|1999|Portugal|30
+Orkun Kökçü|Besiktas|Orta saha|2000|Türkiye|30
+Denis Zakaria|Monaco|Orta saha|1996|Switzerland|30
+Youssouf Fofana|Milan|Orta saha|1999|France|30
 Cristhian Mosquera|Arsenal|Defans|2004|Spain|30
+Pervis Estupiñán|Milan|Defans|1998|Ecuador|30
+Tom Bischof|Bayern Munich|Orta saha|2005|Germany|30
+Éder Militão|Real Madrid|Defans|1998|Brazil|30
+Artem Dovbyk|Roma|Forvet|1997|Ukraine|30
+Manuel Locatelli|Juventus|Orta saha|1998|Italy|30
+Matías Soulé|Roma|Forvet|2003|Argentina|30
+Kingsley Coman|Al-Nassr|Forvet|1996|France|30
+Evan Ndicka|Roma|Defans|1999|Cote d'Ivoire|30
+Rodrigo Bentancur|Tottenham Hotspur|Orta saha|1997|Uruguay|30
 Mika Biereth|Monaco|Forvet|2003|Denmark|30
-Moussa Diaby|Al-Ittihad|Forvet|1999|France|30
-Yéremy Pino|Crystal Palace|Forvet|2002|Spain|30
+Bart Verbruggen|Brighton & Hove Albion|Kaleci|2002|Netherlands|30
+Amine Gouiri|Olympique Marseille|Forvet|2000|Algeria|30
+Isak Hien|Atalanta BC|Defans|1999|Sweden|30
+Joshua Zirkzee|Manchester United|Forvet|2001|Netherlands|30
+Quinten Timber|Feyenoord Rotterdam|Orta saha|2001|Netherlands|30
 Harvey Elliott|Aston Villa|Orta saha|2003|England|30
 Malick Fofana|Olympique Lyon|Forvet|2005|Belgium|30
-Jean-Philippe Mateta|Crystal Palace|Forvet|1997|France|30
-Vitor Reis|Girona|Defans|2006|Brazil|30
-Kevin Schade|Brentford|Forvet|2001|Germany|30
-Amine Gouiri|Olympique Marseille|Forvet|2000|Algeria|30
-Hakan Çalhanoğlu|Inter Milan|Orta saha|1994|Türkiye|30
-Jonathan Tah|Bayern Munich|Defans|1996|Germany|30
-Quinten Timber|Feyenoord Rotterdam|Orta saha|2001|Netherlands|30
-Evan Ndicka|Roma|Defans|1999|Cote d'Ivoire|30
-Mikel Jauregizar|Athletic Bilbao|Orta saha|2003|Spain|30
-Kingsley Coman|Al-Nassr|Forvet|1996|France|30
-Dávid Hancko|Atlético de Madrid|Defans|1997|Slovakia|30
-Joshua Zirkzee|Manchester United|Forvet|2001|Netherlands|30
-Takefusa Kubo|Real Sociedad|Forvet|2001|Japan|30
-Manuel Locatelli|Juventus|Orta saha|1998|Italy|30
-Douglas Luiz|Nottingham Forest|Orta saha|1998|Brazil|30
-Lucas Chevalier|Paris Saint-Germain|Kaleci|2001|France|30
-Santiago Gimenez|Milan|Forvet|2001|Mexico|30
-Youssouf Fofana|Milan|Orta saha|1999|France|30
-Johan Bakayoko|RB Leipzig|Forvet|2003|Belgium|30
-Marc Casadó|Barcelona|Orta saha|2003|Spain|30
-Denis Zakaria|Monaco|Orta saha|1996|Switzerland|30
-Diogo Dalot|Manchester United|Defans|1999|Portugal|30
-Pedro Gonçalves|Sporting CP|Forvet|1998|Portugal|30
-Jørgen Strand Larsen|Wolverhampton Wanderers|Forvet|2000|Norway|30
-Samuele Ricci|Milan|Orta saha|2001|Italy|30
-Rodrigo Bentancur|Tottenham Hotspur|Orta saha|1997|Uruguay|30
-David Neres|Napoli|Forvet|1997|Brazil|30
-Mario Gila|SS Lazio|Defans|2000|Spain|30
-Randal Kolo Muani|Tottenham Hotspur|Forvet|1998|France|30
-Tom Bischof|Bayern Munich|Orta saha|2005|Germany|30
-Matías Soulé|Roma|Forvet|2003|Argentina|30
 Giorgi Mamardashvili|Liverpool|Kaleci|2000|Georgia|30
-Conor Bradley|Liverpool|Defans|2003|Northern Ireland|30
-Pervis Estupiñán|Milan|Defans|1998|Ecuador|30
-Artem Dovbyk|Roma|Forvet|1997|Ukraine|30
+Douglas Luiz|Nottingham Forest|Orta saha|1998|Brazil|30
+Mario Gila|SS Lazio|Defans|2000|Spain|30
+Lucas Chevalier|Paris Saint-Germain|Kaleci|2001|France|30
+Jean-Philippe Mateta|Crystal Palace|Forvet|1997|France|30
+Moussa Diaby|Al-Ittihad|Forvet|1999|France|30
+Dávid Hancko|Atlético de Madrid|Defans|1997|Slovakia|30
+Randal Kolo Muani|Tottenham Hotspur|Forvet|1998|France|30
 Emile Smith Rowe|Fulham|Orta saha|2000|England|30
-Éder Militão|Real Madrid|Defans|1998|Brazil|30
-Orkun Kökçü|Besiktas|Orta saha|2000|Türkiye|30
-Alejandro Grimaldo|Bayer 04 Leverkusen|Defans|1995|Spain|30
 Reece James|Chelsea|Defans|1999|England|30
+Vitor Reis|Girona|Defans|2006|Brazil|30
+Johan Bakayoko|RB Leipzig|Forvet|2003|Belgium|30
+Santiago Gimenez|Milan|Forvet|2001|Mexico|30
 Nick Woltemade|Newcastle United|Forvet|2002|Germany|30
-Isak Hien|Atalanta BC|Defans|1999|Sweden|30
-Nicolò Rovella|SS Lazio|Orta saha|2001|Italy|30
-Yankuba Minteh|Brighton & Hove Albion|Forvet|2004|The Gambia|30
-Jesús Rodríguez|Como 1907|Forvet|2005|Spain|30
+Yéremy Pino|Crystal Palace|Forvet|2002|Spain|30
+Marc Casadó|Barcelona|Orta saha|2003|Spain|30
+Pedro Gonçalves|Sporting CP|Forvet|1998|Portugal|30
+Conor Bradley|Liverpool|Defans|2003|Northern Ireland|30
+David Neres|Napoli|Forvet|1997|Brazil|30
+Samuele Ricci|Milan|Orta saha|2001|Italy|30
+João Palhinha|Tottenham Hotspur|Orta saha|1995|Portugal|30
 Assane Diao|Como 1907|Forvet|2005|Senegal|30
-Dango Ouattara|Brentford|Forvet|2002|Burkina Faso|28
-Danilo|Botafogo de Futebol e Regatas|Orta saha|2001|Brazil|28
-Eliesse Ben Seghir|Bayer 04 Leverkusen|Forvet|2005|Morocco|28
-Felix Nmecha|Borussia Dortmund|Orta saha|2000|Germany|28
-Vitaliy Mykolenko|Everton|Defans|1999|Ukraine|28
-Leon Bailey|Roma|Forvet|1997|Jamaica|28
-Toti|Wolverhampton Wanderers|Defans|1999|Portugal|28
-Manuel Akanji|Inter Milan|Defans|1995|Switzerland|28
-André|Wolverhampton Wanderers|Orta saha|2001|Brazil|28
-Lucas Paquetá|West Ham United|Orta saha|1997|Brazil|28
-Alex Iwobi|Fulham|Forvet|1996|Nigeria|28
-Mikkel Damsgaard|Brentford|Orta saha|2000|Denmark|28
-Anatoliy Trubin|SL Benfica|Kaleci|2001|Ukraine|28
-Lewis Ferguson|Bologna FC 1909|Orta saha|1999|Scotland|28
-Simon Adingra|Sunderland|Forvet|2002|Cote d'Ivoire|28
-Antonio Nusa|RB Leipzig|Forvet|2005|Norway|28
-Sam Beukema|Napoli|Defans|1998|Netherlands|28
-Jack Grealish|Everton|Forvet|1995|England|28
+Mikel Jauregizar|Athletic Bilbao|Orta saha|2003|Spain|30
+Alejandro Grimaldo|Bayer 04 Leverkusen|Defans|1995|Spain|30
+Nicolò Rovella|SS Lazio|Orta saha|2001|Italy|30
+Kevin Schade|Brentford|Forvet|2001|Germany|30
+Jesús Rodríguez|Como 1907|Forvet|2005|Spain|30
+Yankuba Minteh|Brighton & Hove Albion|Forvet|2004|The Gambia|30
+Jonathan Tah|Bayern Munich|Defans|1996|Germany|30
+Takefusa Kubo|Real Sociedad|Forvet|2001|Japan|30
 Nathan Collins|Brentford|Defans|2001|Ireland|28
-Kenneth Taylor|Ajax Amsterdam|Orta saha|2002|Netherlands|28
+Leon Bailey|Roma|Forvet|1997|Jamaica|28
+Dango Ouattara|Brentford|Forvet|2002|Burkina Faso|28
 Bilal El Khannouss|VfB Stuttgart|Orta saha|2004|Morocco|28
-Mason Mount|Manchester United|Orta saha|1999|England|28
 Unai Simón|Athletic Bilbao|Kaleci|1997|Spain|28
-Jadon Sancho|Aston Villa|Forvet|2000|England|28
-Pierre Kalulu|Juventus|Defans|2000|France|28
-Jakub Kiwior|Porto|Defans|2000|Poland|28
+Mikkel Damsgaard|Brentford|Orta saha|2000|Denmark|28
+Felix Nmecha|Borussia Dortmund|Orta saha|2000|Germany|28
+Alex Iwobi|Fulham|Forvet|1996|Nigeria|28
+Vitaliy Mykolenko|Everton|Defans|1999|Ukraine|28
 Ian Maatsen|Aston Villa|Defans|2002|Netherlands|28
 Joel Ordóñez|Brugge KV|Defans|2004|Ecuador|28
+Antonio Nusa|RB Leipzig|Forvet|2005|Norway|28
+Sam Beukema|Napoli|Defans|1998|Netherlands|28
+Pierre Kalulu|Juventus|Defans|2000|France|28
+Jakub Kiwior|Porto|Defans|2000|Poland|28
+Danilo|Botafogo de Futebol e Regatas|Orta saha|2001|Brazil|28
+Eliesse Ben Seghir|Bayer 04 Leverkusen|Forvet|2005|Morocco|28
+Jadon Sancho|Aston Villa|Forvet|2000|England|28
+Lewis Ferguson|Bologna FC 1909|Orta saha|1999|Scotland|28
+Kenneth Taylor|Ajax Amsterdam|Orta saha|2002|Netherlands|28
+Lucas Paquetá|West Ham United|Orta saha|1997|Brazil|28
+André|Wolverhampton Wanderers|Orta saha|2001|Brazil|28
 Francisco Conceição|Juventus|Forvet|2002|Portugal|28
+Manuel Akanji|Inter Milan|Defans|1995|Switzerland|28
 Bafodé Diakité|Bournemouth|Defans|2001|France|28
+Mason Mount|Manchester United|Orta saha|1999|England|28
+Jack Grealish|Everton|Forvet|1995|England|28
+Toti|Wolverhampton Wanderers|Defans|1999|Portugal|28
+Simon Adingra|Sunderland|Forvet|2002|Cote d'Ivoire|28
+Anatoliy Trubin|SL Benfica|Kaleci|2001|Ukraine|28
 Frank Anguissa|Napoli|Orta saha|1995|Cameroon|27
 Patrik Schick|Bayer 04 Leverkusen|Forvet|1996|Czech Republic|27
 Joachim Andersen|Fulham|Defans|1996|Denmark|27
 Ismael Saibari|PSV Eindhoven|Orta saha|2001|Morocco|27
 Carlos Augusto|Inter Milan|Defans|1999|Brazil|26
-Giacomo Raspadori|Atlético de Madrid|Forvet|2000|Italy|25
-Yves Bissouma|Tottenham Hotspur|Orta saha|1996|Mali|25
-Renato Veiga|Villarreal|Defans|2003|Portugal|25
-Joey Veerman|PSV Eindhoven|Orta saha|1998|Netherlands|25
-Julian Brandt|Borussia Dortmund|Orta saha|1996|Germany|25
-Thiago Almada|Atlético de Madrid|Forvet|2001|Argentina|25
-Dwight McNeil|Everton|Forvet|1999|England|25
-Riccardo Orsolini|Bologna FC 1909|Forvet|1997|Italy|25
-Luiz Henrique|Zenit St. Petersburg|Forvet|2001|Brazil|25
-Ismaïla Sarr|Crystal Palace|Forvet|1998|Senegal|25
-Luis Henrique|Inter Milan|Orta saha|2001|Brazil|25
-Alexander Sørloth|Atlético de Madrid|Forvet|1995|Norway|25
-Christos Tzolis|Brugge KV|Forvet|2002|Greece|25
-Evan Ferguson|Roma|Forvet|2004|Ireland|25
+Pio Esposito|Inter Milan|Forvet|2005|Italy|25
+Konrad Laimer|Bayern Munich|Defans|1997|Austria|25
+Patrick Dorgu|Manchester United|Defans|2004|Denmark|25
+Stanislav Lobotka|Napoli|Orta saha|1994|Slovakia|25
 Kevin Danso|Tottenham Hotspur|Defans|1998|Austria|25
+Javi Guerra|Valencia|Orta saha|2003|Spain|25
+Trevoh Chalobah|Chelsea|Defans|1999|England|25
+Donyell Malen|Aston Villa|Forvet|1999|Netherlands|25
+Wesley Fofana|Chelsea|Defans|2000|France|25
+Matty Cash|Aston Villa|Defans|1997|Poland|25
+Mats Wieffer|Brighton & Hove Albion|Orta saha|1999|Netherlands|25
+Edson Álvarez|Fenerbahce|Orta saha|1997|Mexico|25
+Radu Drăgușin|Tottenham Hotspur|Defans|2002|Romania|25
+Odilon Kossounou|Atalanta BC|Defans|2001|Cote d'Ivoire|25
+Lucas Beraldo|Paris Saint-Germain|Defans|2003|Brazil|25
+Yves Bissouma|Tottenham Hotspur|Orta saha|1996|Mali|25
+Marcos Llorente|Atlético de Madrid|Defans|1995|Spain|25
+Eduard Spertsyan|Krasnodar|Orta saha|2000|Armenia|25
+Alexander Sørloth|Atlético de Madrid|Forvet|1995|Norway|25
 Maxence Lacroix|Crystal Palace|Defans|2000|France|25
-Ivan Toney|Al-Ahli SFC|Forvet|1996|England|25
+Daniel Muñoz|Crystal Palace|Defans|1996|Colombia|25
+Christos Tzolis|Brugge KV|Forvet|2002|Greece|25
+Mile Svilar|Roma|Kaleci|1999|Serbia|25
+Rúben Neves|Al-Hilal SFC|Orta saha|1997|Portugal|25
+André Onana|Trabzonspor|Kaleci|1996|Cameroon|25
+Riccardo Orsolini|Bologna FC 1909|Forvet|1997|Italy|25
+Joan García|Barcelona|Kaleci|2001|Spain|25
+Sander Berge|Fulham|Orta saha|1998|Norway|25
 Gerson|Zenit St. Petersburg|Orta saha|1997|Brazil|25
 Noa Lang|Napoli|Forvet|1999|Netherlands|25
-Mile Svilar|Roma|Kaleci|1999|Serbia|25
-Hiroki Ito|Bayern Munich|Defans|1999|Japan|25
-Sander Berge|Fulham|Orta saha|1998|Norway|25
-Maximilian Beier|Borussia Dortmund|Forvet|2002|Germany|25
-Callum Hudson-Odoi|Nottingham Forest|Forvet|2000|England|25
-Calvin Bassey|Fulham|Defans|1999|Nigeria|25
-Noussair Mazraoui|Manchester United|Defans|1997|Morocco|25
-Loïc Badé|Bayer 04 Leverkusen|Defans|2000|France|25
-Benjamin Pavard|Olympique Marseille|Defans|1996|France|25
-Rúben Neves|Al-Hilal SFC|Orta saha|1997|Portugal|25
-Wilfried Singo|Galatasaray|Defans|2000|Cote d'Ivoire|25
-Johnny Cardoso|Atlético de Madrid|Orta saha|2001|United States|25
-Jean-Clair Todibo|West Ham United|Defans|1999|France|25
-André Onana|Trabzonspor|Kaleci|1996|Cameroon|25
-Radu Drăgușin|Tottenham Hotspur|Defans|2002|Romania|25
-Emmanuel Emegha|RC Strasbourg Alsace|Forvet|2003|Netherlands|25
-Kang-in Lee|Paris Saint-Germain|Forvet|2001|Korea, South|25
-Odilon Kossounou|Atalanta BC|Defans|2001|Cote d'Ivoire|25
-Cheick Doucouré|Crystal Palace|Orta saha|2000|Mali|25
-Tyler Dibling|Everton|Forvet|2006|England|25
-Ferdi Kadıoğlu|Brighton & Hove Albion|Defans|1999|Türkiye|25
-Edon Zhegrova|Juventus|Forvet|1999|Kosovo|25
-Brajan Gruda|Brighton & Hove Albion|Forvet|2004|Germany|25
+Lucas Hernández|Paris Saint-Germain|Defans|1996|France|25
+Renato Veiga|Villarreal|Defans|2003|Portugal|25
+Marco Carnesecchi|Atalanta BC|Kaleci|2000|Italy|25
+Adrien Rabiot|Milan|Orta saha|1995|France|25
+Joey Veerman|PSV Eindhoven|Orta saha|1998|Netherlands|25
+Tyrick Mitchell|Crystal Palace|Defans|1999|England|25
 Oscar Bobb|Manchester City|Forvet|2003|Norway|25
-Lucas Beraldo|Paris Saint-Germain|Defans|2003|Brazil|25
-Javi Guerra|Valencia|Orta saha|2003|Spain|25
+Alberto Moleiro|Villarreal|Forvet|2003|Spain|25
+Luis Henrique|Inter Milan|Orta saha|2001|Brazil|25
+Ivan Toney|Al-Ahli SFC|Forvet|1996|England|25
+Giacomo Raspadori|Atlético de Madrid|Forvet|2000|Italy|25
+Ismaïla Sarr|Crystal Palace|Forvet|1998|Senegal|25
+John Stones|Manchester City|Defans|1994|England|25
+Mikel Oyarzabal|Real Sociedad|Forvet|1997|Spain|25
+Julian Brandt|Borussia Dortmund|Orta saha|1996|Germany|25
+Cheick Doucouré|Crystal Palace|Orta saha|2000|Mali|25
+Johnny Cardoso|Atlético de Madrid|Orta saha|2001|United States|25
+Calvin Bassey|Fulham|Defans|1999|Nigeria|25
+Evan Ferguson|Roma|Forvet|2004|Ireland|25
+Ferdi Kadıoğlu|Brighton & Hove Albion|Defans|1999|Türkiye|25
+Dwight McNeil|Everton|Forvet|1999|England|25
+Thiago Almada|Atlético de Madrid|Forvet|2001|Argentina|25
+Noussair Mazraoui|Manchester United|Defans|1997|Morocco|25
+Benjamin Pavard|Olympique Marseille|Defans|1996|France|25
+Hiroki Ito|Bayern Munich|Defans|1999|Japan|25
+Nathan Aké|Manchester City|Defans|1995|Netherlands|25
+Nuno Tavares|SS Lazio|Defans|2000|Portugal|25
+Pietro Comuzzo|ACF Fiorentina|Defans|2005|Italy|25
+Facundo Medina|Olympique Marseille|Defans|1999|Argentina|25
+Emmanuel Emegha|RC Strasbourg Alsace|Forvet|2003|Netherlands|25
+Mike Maignan|Milan|Kaleci|1995|France|25
+Dilane Bakwa|Nottingham Forest|Forvet|2002|France|25
+Kang-in Lee|Paris Saint-Germain|Forvet|2001|Korea, South|25
+Luiz Henrique|Zenit St. Petersburg|Forvet|2001|Brazil|25
+Tyler Dibling|Everton|Forvet|2006|England|25
+Wilfried Singo|Galatasaray|Defans|2000|Cote d'Ivoire|25
+Edon Zhegrova|Juventus|Forvet|1999|Kosovo|25
+Callum Hudson-Odoi|Nottingham Forest|Forvet|2000|England|25
+Jean-Clair Todibo|West Ham United|Defans|1999|France|25
+Loïc Badé|Bayer 04 Leverkusen|Defans|2000|France|25
+Maximilian Beier|Borussia Dortmund|Forvet|2002|Germany|25
+Evann Guessand|Aston Villa|Forvet|2001|Cote d'Ivoire|25
+Ritsu Doan|Eintracht Frankfurt|Forvet|1998|Japan|25
 Maximilian Kilman|West Ham United|Defans|1997|England|25
 Taty Castellanos|SS Lazio|Forvet|1998|Argentina|25
-Matty Cash|Aston Villa|Defans|1997|Poland|25
-Marco Carnesecchi|Atalanta BC|Kaleci|2000|Italy|25
-Alberto Moleiro|Villarreal|Forvet|2003|Spain|25
-Tyrick Mitchell|Crystal Palace|Defans|1999|England|25
-Mats Wieffer|Brighton & Hove Albion|Orta saha|1999|Netherlands|25
-Joan García|Barcelona|Kaleci|2001|Spain|25
-Edson Álvarez|Fenerbahce|Orta saha|1997|Mexico|25
-Nuno Tavares|SS Lazio|Defans|2000|Portugal|25
-Dilane Bakwa|Nottingham Forest|Forvet|2002|France|25
-Konrad Laimer|Bayern Munich|Defans|1997|Austria|25
-Donyell Malen|Aston Villa|Forvet|1999|Netherlands|25
-Evann Guessand|Aston Villa|Forvet|2001|Cote d'Ivoire|25
-Patrick Dorgu|Manchester United|Defans|2004|Denmark|25
-Daniel Muñoz|Crystal Palace|Defans|1996|Colombia|25
-Mikel Oyarzabal|Real Sociedad|Forvet|1997|Spain|25
-Ritsu Doan|Eintracht Frankfurt|Forvet|1998|Japan|25
-Wesley Fofana|Chelsea|Defans|2000|France|25
-Stanislav Lobotka|Napoli|Orta saha|1994|Slovakia|25
-Pio Esposito|Inter Milan|Forvet|2005|Italy|25
-Marcos Llorente|Atlético de Madrid|Defans|1995|Spain|25
-Trevoh Chalobah|Chelsea|Defans|1999|England|25
-Mike Maignan|Milan|Kaleci|1995|France|25
-Eduard Spertsyan|Krasnodar|Orta saha|2000|Armenia|25
-Facundo Medina|Olympique Marseille|Defans|1999|Argentina|25
-Pietro Comuzzo|ACF Fiorentina|Defans|2005|Italy|25
-John Stones|Manchester City|Defans|1994|England|25
-Adrien Rabiot|Milan|Orta saha|1995|France|25
-Lucas Hernández|Paris Saint-Germain|Defans|1996|France|25
-Nathan Aké|Manchester City|Defans|1995|Netherlands|25
-Kerem Aktürkoğlu|Fenerbahce|Forvet|1998|Türkiye|24
-Conrad Harder|RB Leipzig|Forvet|2005|Denmark|24
+Brajan Gruda|Brighton & Hove Albion|Forvet|2004|Germany|25
 Arthur Theate|Eintracht Frankfurt|Defans|2000|Belgium|24
-Nico Gonzalez|Atlético de Madrid|Forvet|1998|Argentina|24
 Gianluca Scamacca|Atalanta BC|Forvet|1999|Italy|24
-Federico Gatti|Juventus|Defans|1998|Italy|24
 Aaron Wan-Bissaka|West Ham United|Defans|1997|DR Congo|24
-Paul Nebel|1.FSV Mainz 05|Orta saha|2002|Germany|24
-Youssef En-Nesyri|Fenerbahce|Forvet|1997|Morocco|24
-Ibrahim Sangaré|Nottingham Forest|Orta saha|1997|Cote d'Ivoire|24
+Kerem Aktürkoğlu|Fenerbahce|Forvet|1998|Türkiye|24
 Josip Sutalo|Ajax Amsterdam|Defans|2000|Croatia|24
-Jack Hinshelwood|Brighton & Hove Albion|Orta saha|2005|England|24
-Raoul Bellanova|Atalanta BC|Orta saha|2000|Italy|24
 Galeno|Al-Ahli SFC|Forvet|1997|Brazil|24
 Dodô|ACF Fiorentina|Defans|1998|Brazil|24
+Paul Nebel|1.FSV Mainz 05|Orta saha|2002|Germany|24
+Nico Gonzalez|Atlético de Madrid|Forvet|1998|Argentina|24
+Federico Gatti|Juventus|Defans|1998|Italy|24
+Jack Hinshelwood|Brighton & Hove Albion|Orta saha|2005|England|24
+Conrad Harder|RB Leipzig|Forvet|2005|Denmark|24
+Ibrahim Sangaré|Nottingham Forest|Orta saha|1997|Cote d'Ivoire|24
+Raoul Bellanova|Atalanta BC|Orta saha|2000|Italy|24
+Youssef En-Nesyri|Fenerbahce|Forvet|1997|Morocco|24
 Mohamed Simakan|Al-Nassr|Defans|2000|France|23
 Keane Lewis-Potter|Brentford|Forvet|2001|England|23
 Virgil van Dijk|Liverpool|Defans|1991|Netherlands|23
+Jhon Lucumí|Bologna FC 1909|Defans|1998|Colombia|22
+Gabriel Sara|Galatasaray|Orta saha|1999|Brazil|22
+Crysencio Summerville|West Ham United|Forvet|2001|Netherlands|22
 Omari Hutchinson|Nottingham Forest|Orta saha|2003|England|22
-Roger Fernandes|Al-Ittihad|Forvet|2005|Portugal|22
-Taylor Harwood-Bellis|Southampton|Defans|2002|England|22
-Brian Brobbey|Sunderland|Forvet|2002|Netherlands|22
-Stefanos Tzimas|Brighton & Hove Albion|Forvet|2006|Greece|22
-Nathaniel Brown|Eintracht Frankfurt|Defans|2003|Germany|22
 Wilfried Gnonto|Leeds United|Forvet|2003|Italy|22
-Yasin Ayari|Brighton & Hove Albion|Orta saha|2003|Sweden|22
-Pepê|Porto|Forvet|1997|Brazil|22
-Lamine Camara|Monaco|Orta saha|2004|Senegal|22
-Benoît Badiashile|Chelsea|Defans|2001|France|22
-Lorenzo Lucca|Napoli|Forvet|2000|Italy|22
-Lewis Miley|Newcastle United|Orta saha|2006|England|22
-Sepp van den Berg|Brentford|Defans|2001|Netherlands|22
-Joe Willock|Newcastle United|Orta saha|1999|England|22
-James Trafford|Manchester City|Kaleci|2002|England|22
-Aitor Paredes|Athletic Bilbao|Defans|2000|Spain|22
-Beto|Everton|Forvet|1998|Guinea-Bissau|22
-nan|Olympique Marseille|Orta saha|2000|Denmark|22
-Leon Goretzka|Bayern Munich|Orta saha|1995|Germany|22
-Ola Aina|Nottingham Forest|Defans|1996|Nigeria|22
+Roger Fernandes|Al-Ittihad|Forvet|2005|Portugal|22
+Brian Brobbey|Sunderland|Forvet|2002|Netherlands|22
+Nathaniel Brown|Eintracht Frankfurt|Defans|2003|Germany|22
 Florentino|Burnley|Orta saha|1999|Portugal|22
-Serge Gnabry|Bayern Munich|Forvet|1995|Germany|22
-Axel Disasi|Chelsea|Defans|1998|France|22
-Arnaud Kalimuendo|Nottingham Forest|Forvet|2002|France|22
 Martin Baturina|Como 1907|Orta saha|2003|Croatia|22
-Chrislain Matsima|Augsburg|Defans|2002|France|22
+James Trafford|Manchester City|Kaleci|2002|England|22
+Benoît Badiashile|Chelsea|Defans|2001|France|22
+Brais Méndez|Real Sociedad|Orta saha|1997|Spain|22
+Joe Willock|Newcastle United|Orta saha|1999|England|22
+Lewis Miley|Newcastle United|Orta saha|2006|England|22
+Romelu Lukaku|Napoli|Forvet|1993|Belgium|22
+Leon Goretzka|Bayern Munich|Orta saha|1995|Germany|22
+Malcom|Al-Hilal SFC|Orta saha|1997|Brazil|22
+Yasin Ayari|Brighton & Hove Albion|Orta saha|2003|Sweden|22
+Leandro Trossard|Arsenal|Forvet|1994|Belgium|22
+Jobe Bellingham|Borussia Dortmund|Orta saha|2005|England|22
+Iliman Ndiaye|Everton|Forvet|2000|Senegal|22
+Beto|Everton|Forvet|1998|Guinea-Bissau|22
+Ermedin Demirovic|VfB Stuttgart|Forvet|1998|Bosnia-Herzegovina|22
+Ola Aina|Nottingham Forest|Defans|1996|Nigeria|22
+Fábio Vieira|Hamburger SV|Orta saha|2000|Portugal|22
 Georges Mikautadze|Villarreal|Forvet|2000|Georgia|22
 Samuel Lino|CR Flamengo|Forvet|1999|Brazil|22
-Koni De Winter|Milan|Defans|2002|Belgium|22
-Fábio Vieira|Hamburger SV|Orta saha|2000|Portugal|22
 Julio Enciso|RC Strasbourg Alsace|Orta saha|2004|Paraguay|22
+Pepê|Porto|Forvet|1997|Brazil|22
 Leif Davis|Ipswich Town|Defans|1999|England|22
-Iliman Ndiaye|Everton|Forvet|2000|Senegal|22
-Gabriel Sara|Galatasaray|Orta saha|1999|Brazil|22
-Brais Méndez|Real Sociedad|Orta saha|1997|Spain|22
-Jobe Bellingham|Borussia Dortmund|Orta saha|2005|England|22
-Malcom|Al-Hilal SFC|Orta saha|1997|Brazil|22
-Romelu Lukaku|Napoli|Forvet|1993|Belgium|22
-Arthur Vermeeren|Olympique Marseille|Orta saha|2005|Belgium|22
-Ermedin Demirovic|VfB Stuttgart|Forvet|1998|Bosnia-Herzegovina|22
-Marcos Senesi|Bournemouth|Defans|1997|Argentina|22
-Leandro Trossard|Arsenal|Forvet|1994|Belgium|22
-Yuri Alberto|Sport Club Corinthians Paulista|Forvet|2001|Brazil|22
-Weston McKennie|Juventus|Orta saha|1998|United States|22
-Elye Wahi|Eintracht Frankfurt|Forvet|2003|France|22
-Crysencio Summerville|West Ham United|Forvet|2001|Netherlands|22
+nan|Olympique Marseille|Orta saha|2000|Denmark|22
+Koni De Winter|Milan|Defans|2002|Belgium|22
+Aitor Paredes|Athletic Bilbao|Defans|2000|Spain|22
+Arnaud Kalimuendo|Nottingham Forest|Forvet|2002|France|22
 Jerdy Schouten|PSV Eindhoven|Orta saha|1997|Netherlands|22
-Jhon Lucumí|Bologna FC 1909|Defans|1998|Colombia|22
+Weston McKennie|Juventus|Orta saha|1998|United States|22
+Sepp van den Berg|Brentford|Defans|2001|Netherlands|22
+Axel Disasi|Chelsea|Defans|1998|France|22
+Chrislain Matsima|Augsburg|Defans|2002|France|22
+Lorenzo Lucca|Napoli|Forvet|2000|Italy|22
+Taylor Harwood-Bellis|Southampton|Defans|2002|England|22
+Elye Wahi|Eintracht Frankfurt|Forvet|2003|France|22
+Yuri Alberto|Sport Club Corinthians Paulista|Forvet|2001|Brazil|22
+Marcos Senesi|Bournemouth|Defans|1997|Argentina|22
+Stefanos Tzimas|Brighton & Hove Albion|Forvet|2006|Greece|22
+Lamine Camara|Monaco|Orta saha|2004|Senegal|22
+Arthur Vermeeren|Olympique Marseille|Orta saha|2005|Belgium|22
+Serge Gnabry|Bayern Munich|Forvet|1995|Germany|22
 Barış Alper Yılmaz|Galatasaray|Forvet|2000|Türkiye|21
-Fikayo Tomori|Milan|Defans|1997|England|20
-Jarell Quansah|Bayer 04 Leverkusen|Defans|2003|England|20
-Vitaly Janelt|Brentford|Orta saha|1998|Germany|20
-Angeliño|Roma|Defans|1997|Spain|20
-Guillaume Restes|Toulouse|Kaleci|2005|France|20
-Wesley|Roma|Defans|2003|Brazil|20
-Mattia Zaccagni|SS Lazio|Forvet|1995|Italy|20
-Aleix García|Bayer 04 Leverkusen|Orta saha|1997|Spain|20
-Finn Jeltsch|VfB Stuttgart|Defans|2006|Germany|20
-Emmanuel Agbadou|Wolverhampton Wanderers|Defans|1997|Cote d'Ivoire|20
-Facundo Buonanotte|Chelsea|Orta saha|2004|Argentina|20
-Maximilian Mittelstädt|VfB Stuttgart|Defans|1997|Germany|20
-Emiliano Martínez|Aston Villa|Kaleci|1992|Argentina|20
-Jan Oblak|Atlético de Madrid|Kaleci|1993|Slovenia|20
-Antonio Rüdiger|Real Madrid|Defans|1993|Germany|20
-Rodrigo Muniz|Fulham|Forvet|2001|Brazil|20
-Habib Diarra|Sunderland|Orta saha|2004|Senegal|20
-Konstantinos Karetsas|KRC Genk|Orta saha|2007|Greece|20
-Thibaut Courtois|Real Madrid|Kaleci|1992|Belgium|20
-Sean Longstaff|Leeds United|Orta saha|1997|England|20
-James McAtee|Nottingham Forest|Orta saha|2002|England|20
-Óscar Mingueza|Celta de Vigo|Defans|1999|Spain|20
-Neco Williams|Nottingham Forest|Defans|2001|Wales|20
-Jamie Leweling|VfB Stuttgart|Forvet|2001|Germany|20
-David Raum|RB Leipzig|Defans|1998|Germany|20
-Olivier Boscagli|Brighton & Hove Albion|Defans|1997|France|20
-Sergio Gómez|Real Sociedad|Defans|2000|Spain|20
-Marco Asensio|Fenerbahce|Orta saha|1996|Spain|20
-Tosin Adarabioyo|Chelsea|Defans|1997|England|20
-Morten Frendrup|Genoa CFC|Orta saha|2001|Denmark|20
-Pedro|CR Flamengo|Forvet|1997|Brazil|20
 Djed Spence|Tottenham Hotspur|Defans|2000|England|20
-Lutsharel Geertruida|Sunderland|Defans|2000|Netherlands|20
-Marcin Bulka|NEOM|Kaleci|1999|Poland|20
-Djordje Petrovic|Bournemouth|Kaleci|1999|Serbia|20
-Billy Gilmour|Napoli|Orta saha|2001|Scotland|20
-Enzo Boyomo|CA Osasuna|Defans|2001|Cameroon|20
-Kiernan Dewsbury-Hall|Everton|Orta saha|1998|England|20
-Yan Couto|Borussia Dortmund|Defans|2002|Brazil|20
-Zion Suzuki|Parma Calcio 1913|Kaleci|2002|Japan|20
-Fredrik Aursnes|SL Benfica|Orta saha|1995|Norway|20
-Alisson|Liverpool|Kaleci|1992|Brazil|20
-Thierno Barry|Everton|Forvet|2002|France|20
-Mateo Kovacic|Manchester City|Orta saha|1994|Croatia|20
-Fábio Silva|Borussia Dortmund|Forvet|2002|Portugal|20
-Yunus Musah|Atalanta BC|Orta saha|2002|United States|20
-João Félix|Al-Nassr|Forvet|1999|Portugal|20
-Caoimhín Kelleher|Brentford|Kaleci|1998|Ireland|20
-Kevin De Bruyne|Napoli|Orta saha|1991|Belgium|20
-Dodi Lukébakio|SL Benfica|Forvet|1997|Belgium|20
+Gustav Isaksen|SS Lazio|Forvet|2001|Denmark|20
+Riqui Puig|Los Angeles Galaxy|Orta saha|1999|Spain|20
 Matvey Safonov|Paris Saint-Germain|Kaleci|1999|Russia|20
-Mathías Olivera|Napoli|Defans|1997|Uruguay|20
-Aleksandr Golovin|Monaco|Orta saha|1996|Russia|20
+Marco Asensio|Fenerbahce|Orta saha|1996|Spain|20
+Jan Oblak|Atlético de Madrid|Kaleci|1993|Slovenia|20
+Thibaut Courtois|Real Madrid|Kaleci|1992|Belgium|20
+Antonio Rüdiger|Real Madrid|Defans|1993|Germany|20
+Pedro|CR Flamengo|Forvet|1997|Brazil|20
 Alexsandro|LOSC Lille|Defans|1999|Brazil|20
 Angel Gomes|Olympique Marseille|Orta saha|2000|England|20
-Riqui Puig|Los Angeles Galaxy|Orta saha|1999|Spain|20
-Gustav Isaksen|SS Lazio|Forvet|2001|Denmark|20
+Sergio Gómez|Real Sociedad|Defans|2000|Spain|20
+Fikayo Tomori|Milan|Defans|1997|England|20
+Leonardo Balerdi|Olympique Marseille|Defans|1999|Argentina|20
+Yunus Musah|Atalanta BC|Orta saha|2002|United States|20
+Fábio Silva|Borussia Dortmund|Forvet|2002|Portugal|20
+Aleix García|Bayer 04 Leverkusen|Orta saha|1997|Spain|20
+Wesley|Roma|Defans|2003|Brazil|20
 Robert Sánchez|Chelsea|Kaleci|1997|Spain|20
 Igor Julio|West Ham United|Defans|1998|Brazil|20
-Hamed Traoré|Olympique Marseille|Forvet|2000|Cote d'Ivoire|20
+Sean Longstaff|Leeds United|Orta saha|1997|England|20
+Nahuel Molina|Atlético de Madrid|Defans|1998|Argentina|20
+Zion Suzuki|Parma Calcio 1913|Kaleci|2002|Japan|20
+Tosin Adarabioyo|Chelsea|Defans|1997|England|20
+Joe Gomez|Liverpool|Defans|1997|England|20
+Dean Henderson|Crystal Palace|Kaleci|1997|England|20
+Morten Frendrup|Genoa CFC|Orta saha|2001|Denmark|20
 Vanderson|Monaco|Defans|2001|Brazil|20
+Pierre-Emile Højbjerg|Olympique Marseille|Orta saha|1995|Denmark|20
+Dodi Lukébakio|SL Benfica|Forvet|1997|Belgium|20
+Dário Essugo|Chelsea|Orta saha|2005|Portugal|20
+Fredrik Aursnes|SL Benfica|Orta saha|1995|Norway|20
+Raphael Onyedika|Brugge KV|Orta saha|2001|Nigeria|20
+Vitaly Janelt|Brentford|Orta saha|1998|Germany|20
+Thilo Kehrer|Monaco|Defans|1996|Germany|20
+Richarlison|Tottenham Hotspur|Forvet|1997|Brazil|20
+Aleksandr Golovin|Monaco|Orta saha|1996|Russia|20
+Jarell Quansah|Bayer 04 Leverkusen|Defans|2003|England|20
 Kaishu Sano|1.FSV Mainz 05|Orta saha|2000|Japan|20
+Hamed Traoré|Olympique Marseille|Forvet|2000|Cote d'Ivoire|20
+Angeliño|Roma|Defans|1997|Spain|20
+Julian Ryerson|Borussia Dortmund|Defans|1997|Norway|20
+Mathías Olivera|Napoli|Defans|1997|Uruguay|20
 Davinson Sánchez|Galatasaray|Defans|1996|Colombia|20
 Deniz Undav|VfB Stuttgart|Forvet|1996|Germany|20
+Óscar Mingueza|Celta de Vigo|Defans|1999|Spain|20
+Djordje Petrovic|Bournemouth|Kaleci|1999|Serbia|20
+Marcin Bulka|NEOM|Kaleci|1999|Poland|20
+Billy Gilmour|Napoli|Orta saha|2001|Scotland|20
+James McAtee|Nottingham Forest|Orta saha|2002|England|20
+Jamie Leweling|VfB Stuttgart|Forvet|2001|Germany|20
+Neco Williams|Nottingham Forest|Defans|2001|Wales|20
 Ethan Ampadu|Leeds United|Defans|2000|Wales|20
-Miguel Gutiérrez|Napoli|Defans|2001|Spain|20
-Joe Gomez|Liverpool|Defans|1997|England|20
-Pierre-Emile Højbjerg|Olympique Marseille|Orta saha|1995|Denmark|20
-Dean Henderson|Crystal Palace|Kaleci|1997|England|20
-Julian Ryerson|Borussia Dortmund|Defans|1997|Norway|20
-Raphael Onyedika|Brugge KV|Orta saha|2001|Nigeria|20
-Dário Essugo|Chelsea|Orta saha|2005|Portugal|20
-Richarlison|Tottenham Hotspur|Forvet|1997|Brazil|20
-Thilo Kehrer|Monaco|Defans|1996|Germany|20
-Leonardo Balerdi|Olympique Marseille|Defans|1999|Argentina|20
-Nahuel Molina|Atlético de Madrid|Defans|1998|Argentina|20
+Kiernan Dewsbury-Hall|Everton|Orta saha|1998|England|20
+Oleksandr Zinchenko|Nottingham Forest|Defans|1996|Ukraine|20
 Rodrigo De Paul|Inter Miami|Orta saha|1994|Argentina|20
+Lutsharel Geertruida|Sunderland|Defans|2000|Netherlands|20
+Rodrigo Muniz|Fulham|Forvet|2001|Brazil|20
+Caoimhín Kelleher|Brentford|Kaleci|1998|Ireland|20
+João Félix|Al-Nassr|Forvet|1999|Portugal|20
 Ange-Yoan Bonny|Inter Milan|Forvet|2003|France|20
 Wilson Odobert|Tottenham Hotspur|Forvet|2004|France|20
-Oleksandr Zinchenko|Nottingham Forest|Defans|1996|Ukraine|20
+Enzo Boyomo|CA Osasuna|Defans|2001|Cameroon|20
+Miguel Gutiérrez|Napoli|Defans|2001|Spain|20
+Maximilian Mittelstädt|VfB Stuttgart|Defans|1997|Germany|20
+Mattia Zaccagni|SS Lazio|Forvet|1995|Italy|20
+Alisson|Liverpool|Kaleci|1992|Brazil|20
+Kevin De Bruyne|Napoli|Orta saha|1991|Belgium|20
+Heung-min Son|Los Angeles|Forvet|1992|Korea, South|20
 Mamadou Sarr|RC Strasbourg Alsace|Defans|2005|France|20
+Chris Rigg|Sunderland|Orta saha|2007|England|20
+Thierno Barry|Everton|Forvet|2002|France|20
+Mateo Kovacic|Manchester City|Orta saha|1994|Croatia|20
+Emmanuel Agbadou|Wolverhampton Wanderers|Defans|1997|Cote d'Ivoire|20
+Facundo Buonanotte|Chelsea|Orta saha|2004|Argentina|20
+Finn Jeltsch|VfB Stuttgart|Defans|2006|Germany|20
+Olivier Boscagli|Brighton & Hove Albion|Defans|1997|France|20
+David Raum|RB Leipzig|Defans|1998|Germany|20
+Yan Couto|Borussia Dortmund|Defans|2002|Brazil|20
+Guillaume Restes|Toulouse|Kaleci|2005|France|20
+Konstantinos Karetsas|KRC Genk|Orta saha|2007|Greece|20
+Emiliano Martínez|Aston Villa|Kaleci|1992|Argentina|20
+Nadiem Amiri|1.FSV Mainz 05|Orta saha|1996|Germany|20
 Maxime Estève|Burnley|Defans|2002|France|20
 Alex Scott|Bournemouth|Orta saha|2003|England|20
-Heung-min Son|Los Angeles|Forvet|1992|Korea, South|20
+Habib Diarra|Sunderland|Orta saha|2004|Senegal|20
 Ederson|Fenerbahce|Kaleci|1993|Brazil|20
-Chris Rigg|Sunderland|Orta saha|2007|England|20
 José María Giménez|Atlético de Madrid|Defans|1995|Uruguay|20
-Nadiem Amiri|1.FSV Mainz 05|Orta saha|1996|Germany|20
-Orel Mangala|Olympique Lyon|Orta saha|1998|Belgium|18
-Tomáš Souček|West Ham United|Orta saha|1995|Czech Republic|18
-Fran García|Real Madrid|Defans|1999|Spain|18
-Ludovic Blas|Stade Rennais|Forvet|1997|France|18
-Jacob Greaves|Ipswich Town|Defans|2000|England|18
-Claudio Echeverri|Bayer 04 Leverkusen|Orta saha|2006|Argentina|18
-Mikey Moore|Rangers|Forvet|2007|England|18
-Álex Remiro|Real Sociedad|Kaleci|1995|Spain|18
-Kristoffer Ajer|Brentford|Defans|1998|Norway|18
-Takehiro Tomiyasu|Without|Defans|1998|Japan|18
-Cucho Hernández|Real Betis Balompié|Forvet|1999|Colombia|18
-Eduardo Quaresma|Sporting CP|Defans|2002|Portugal|18
-Folarin Balogun|Monaco|Forvet|2001|United States|18
-Jaka Bijol|Leeds United|Defans|1999|Slovenia|18
-Joël Piroe|Leeds United|Forvet|1999|Netherlands|18
-Anel Ahmedhodzic|Feyenoord Rotterdam|Defans|1999|Bosnia-Herzegovina|18
-Marcus Tavernier|Bournemouth|Orta saha|1999|England|18
-Andriy Lunin|Real Madrid|Kaleci|1999|Ukraine|18
-Andreas Pereira|Sociedade Esportiva Palmeiras|Orta saha|1996|Brazil|18
-Michele Di Gregorio|Juventus|Kaleci|1997|Italy|18
-Albert Gudmundsson|ACF Fiorentina|Forvet|1997|Iceland|18
-Ismaël Doukouré|RC Strasbourg Alsace|Defans|2003|France|18
-Michael Kayode|Brentford|Defans|2004|Italy|18
-Gedson Fernandes|Spartak Moscow|Orta saha|1999|Portugal|18
-Jean-Ricner Bellegarde|Wolverhampton Wanderers|Orta saha|1998|Haiti|18
-Jesper Lindstrøm|VfL Wolfsburg|Forvet|2000|Denmark|18
-Lesley Ugochukwu|Burnley|Orta saha|2004|France|18
-Robin Koch|Eintracht Frankfurt|Defans|1996|Germany|18
-Daniel James|Leeds United|Forvet|1997|Wales|18
-Logan Costa|Villarreal|Defans|2001|Cape Verde|18
-Sacha Boey|Bayern Munich|Defans|2000|France|18
-El Chadaille Bitshiabu|RB Leipzig|Defans|2005|France|18
-Emmanuel Latte Lath|Atlanta United|Forvet|1999|Cote d'Ivoire|18
-Eric García|Barcelona|Defans|2001|Spain|18
-James Garner|Everton|Orta saha|2001|England|18
-Sebastian Nanasi|RC Strasbourg Alsace|Orta saha|2002|Sweden|18
-Nayef Aguerd|Olympique Marseille|Defans|1996|Morocco|18
-Enzo Le Fée|Sunderland|Orta saha|2000|France|18
-Lucas Beltrán|Valencia|Orta saha|2001|Argentina|18
-Nicolás Domínguez|Nottingham Forest|Orta saha|1998|Argentina|18
-Matthis Abline|Nantes|Forvet|2003|France|18
-Beñat Prados|Athletic Bilbao|Orta saha|2001|Spain|18
-Adam Hlozek|TSG 1899 Hoffenheim|Forvet|2002|Czech Republic|18
-Filip Jørgensen|Chelsea|Kaleci|2002|Denmark|18
-Alex Meret|Napoli|Kaleci|1997|Italy|18
-Antoni Milambo|Brentford|Orta saha|2005|Netherlands|18
-Carlos Soler|Real Sociedad|Orta saha|1997|Spain|18
-Noah Atubolu|Freiburg|Kaleci|2002|Germany|18
-Strahinja Pavlović|Milan|Defans|2001|Serbia|18
-Eddie Nketiah|Crystal Palace|Forvet|1999|England|18
-Hákon Arnar Haraldsson|LOSC Lille|Orta saha|2003|Iceland|18
-Oumar Solet|Udinese Calcio|Defans|2000|France|18
-Tyler Adams|Bournemouth|Orta saha|1999|United States|18
-Nicolas Seiwald|RB Leipzig|Orta saha|2001|Austria|18
-Can Uzun|Eintracht Frankfurt|Orta saha|2005|Türkiye|18
-Diego Moreira|RC Strasbourg Alsace|Orta saha|2004|Belgium|18
-Lucas Stassin|Saint-Étienne|Forvet|2004|Belgium|18
-Jordan Pickford|Everton|Kaleci|1994|England|18
 Giovanni Leoni|Liverpool|Defans|2006|Italy|18
-Paul Wanner|PSV Eindhoven|Orta saha|2005|Germany|18
-Lionel Messi|Inter Miami|Forvet|1987|Argentina|18
-Andrew Robertson|Liverpool|Defans|1994|Scotland|18
-Konstantinos Tsimikas|Roma|Defans|1996|Greece|18
-Rodrigo Zalazar|Braga|Orta saha|1999|Uruguay|18
-Antoine Griezmann|Atlético de Madrid|Forvet|1991|France|18
-Aleksandar Mitrović|Al-Rayyan|Forvet|1994|Serbia|18
-El Hadji Malick Diouf|West Ham United|Defans|2004|Senegal|18
-Rayan|Clube de Regatas Vasco da Gama|Forvet|2006|Brazil|18
+Adam Hlozek|TSG 1899 Hoffenheim|Forvet|2002|Czech Republic|18
 Igor Thiago|Brentford|Forvet|2001|Brazil|18
+Aleksandar Mitrović|Al-Rayyan|Forvet|1994|Serbia|18
+Paul Wanner|PSV Eindhoven|Orta saha|2005|Germany|18
+Rayan|Clube de Regatas Vasco da Gama|Forvet|2006|Brazil|18
+El Hadji Malick Diouf|West Ham United|Defans|2004|Senegal|18
+Mikey Moore|Rangers|Forvet|2007|England|18
+Strahinja Pavlović|Milan|Defans|2001|Serbia|18
+El Chadaille Bitshiabu|RB Leipzig|Defans|2005|France|18
+Andriy Lunin|Real Madrid|Kaleci|1999|Ukraine|18
+Ismaël Doukouré|RC Strasbourg Alsace|Defans|2003|France|18
 Waldemar Anton|Borussia Dortmund|Defans|1996|Germany|18
 Gabri Veiga|Porto|Orta saha|2002|Spain|18
+Noah Atubolu|Freiburg|Kaleci|2002|Germany|18
+Filip Jørgensen|Chelsea|Kaleci|2002|Denmark|18
+Alex Meret|Napoli|Kaleci|1997|Italy|18
+Takehiro Tomiyasu|Kulüpsüz|Defans|1998|Japan|18
+Fran García|Real Madrid|Defans|1999|Spain|18
+Lucas Beltrán|Valencia|Orta saha|2001|Argentina|18
+Enzo Le Fée|Sunderland|Orta saha|2000|France|18
+Nicolás Domínguez|Nottingham Forest|Orta saha|1998|Argentina|18
+Sebastian Nanasi|RC Strasbourg Alsace|Orta saha|2002|Sweden|18
+Emmanuel Latte Lath|Atlanta United|Forvet|1999|Cote d'Ivoire|18
+Cucho Hernández|Real Betis Balompié|Forvet|1999|Colombia|18
+Tomáš Souček|West Ham United|Orta saha|1995|Czech Republic|18
+Ludovic Blas|Stade Rennais|Forvet|1997|France|18
+Gedson Fernandes|Spartak Moscow|Orta saha|1999|Portugal|18
+Orel Mangala|Olympique Lyon|Orta saha|1998|Belgium|18
+Lionel Messi|Inter Miami|Forvet|1987|Argentina|18
+Anel Ahmedhodzic|Feyenoord Rotterdam|Defans|1999|Bosnia-Herzegovina|18
+Joël Piroe|Leeds United|Forvet|1999|Netherlands|18
+Konstantinos Tsimikas|Roma|Defans|1996|Greece|18
+Lesley Ugochukwu|Burnley|Orta saha|2004|France|18
 Malick Thiaw|Newcastle United|Defans|2001|Germany|18
-Amine Adli|Bournemouth|Forvet|2000|Morocco|18
-Nicolò Fagioli|ACF Fiorentina|Orta saha|2001|Italy|18
+James Garner|Everton|Orta saha|2001|England|18
+Jean-Ricner Bellegarde|Wolverhampton Wanderers|Orta saha|1998|Haiti|18
+Eric García|Barcelona|Defans|2001|Spain|18
+Nayef Aguerd|Olympique Marseille|Defans|1996|Morocco|18
 Pascal Struijk|Leeds United|Defans|1999|Netherlands|18
-Guéla Doué|RC Strasbourg Alsace|Defans|2002|Cote d'Ivoire|18
-Carney Chukwuemeka|Borussia Dortmund|Orta saha|2003|England|18
+Nicolò Fagioli|ACF Fiorentina|Orta saha|2001|Italy|18
+Hákon Arnar Haraldsson|LOSC Lille|Orta saha|2003|Iceland|18
+Antoni Milambo|Brentford|Orta saha|2005|Netherlands|18
+Albert Gudmundsson|ACF Fiorentina|Forvet|1997|Iceland|18
+Robin Koch|Eintracht Frankfurt|Defans|1996|Germany|18
+Lucas Stassin|Saint-Étienne|Forvet|2004|Belgium|18
 Tolu Arokodare|Wolverhampton Wanderers|Forvet|2000|Nigeria|18
+Guéla Doué|RC Strasbourg Alsace|Defans|2002|Cote d'Ivoire|18
+Andreas Pereira|Sociedade Esportiva Palmeiras|Orta saha|1996|Brazil|18
+Can Uzun|Eintracht Frankfurt|Orta saha|2005|Türkiye|18
+Michael Kayode|Brentford|Defans|2004|Italy|18
+Claudio Echeverri|Bayer 04 Leverkusen|Orta saha|2006|Argentina|18
+Jacob Greaves|Ipswich Town|Defans|2000|England|18
+Matthis Abline|Nantes|Forvet|2003|France|18
+Oumar Solet|Udinese Calcio|Defans|2000|France|18
+Carlos Soler|Real Sociedad|Orta saha|1997|Spain|18
+Eddie Nketiah|Crystal Palace|Forvet|1999|England|18
+Nicolas Seiwald|RB Leipzig|Orta saha|2001|Austria|18
+Antoine Griezmann|Atlético de Madrid|Forvet|1991|France|18
+Tyler Adams|Bournemouth|Orta saha|1999|United States|18
+Álex Remiro|Real Sociedad|Kaleci|1995|Spain|18
+Jordan Pickford|Everton|Kaleci|1994|England|18
+Daniel James|Leeds United|Forvet|1997|Wales|18
+Kristoffer Ajer|Brentford|Defans|1998|Norway|18
+Beñat Prados|Athletic Bilbao|Orta saha|2001|Spain|18
+Logan Costa|Villarreal|Defans|2001|Cape Verde|18
+Sacha Boey|Bayern Munich|Defans|2000|France|18
+Jesper Lindstrøm|VfL Wolfsburg|Forvet|2000|Denmark|18
+Eduardo Quaresma|Sporting CP|Defans|2002|Portugal|18
+Folarin Balogun|Monaco|Forvet|2001|United States|18
+Amine Adli|Bournemouth|Forvet|2000|Morocco|18
 Wendel|Zenit St. Petersburg|Orta saha|1997|Brazil|18
-Sofyan Amrabat|Real Betis Balompié|Orta saha|1996|Morocco|17
-Konstantinos Mavropanos|West Ham United|Defans|1997|Greece|17
-Romano Schmid|SV Werder Bremen|Orta saha|2000|Austria|17
-Jhon Arias|Wolverhampton Wanderers|Forvet|1997|Colombia|17
-Lovro Majer|VfL Wolfsburg|Orta saha|1998|Croatia|17
-Tim Kleindienst|Borussia Mönchengladbach|Forvet|1995|Germany|17
-Martin Terrier|Bayer 04 Leverkusen|Forvet|1997|France|17
-Jean-Mattéo Bahoya|Eintracht Frankfurt|Forvet|2005|France|17
-Malick Yalcouyé|Swansea City|Orta saha|2005|Cote d'Ivoire|17
-Diogo Leite|1.FC Union Berlin|Defans|1999|Portugal|17
-Alexis Saelemaekers|Milan|Forvet|1999|Belgium|17
-Maxi Araújo|Sporting CP|Orta saha|2000|Uruguay|17
+Jaka Bijol|Leeds United|Defans|1999|Slovenia|18
+Marcus Tavernier|Bournemouth|Orta saha|1999|England|18
+Rodrigo Zalazar|Braga|Orta saha|1999|Uruguay|18
+Andrew Robertson|Liverpool|Defans|1994|Scotland|18
+Michele Di Gregorio|Juventus|Kaleci|1997|Italy|18
+Diego Moreira|RC Strasbourg Alsace|Orta saha|2004|Belgium|18
+Carney Chukwuemeka|Borussia Dortmund|Orta saha|2003|England|18
 Lazar Samardžić|Atalanta BC|Orta saha|2002|Serbia|17
+Alexis Saelemaekers|Milan|Forvet|1999|Belgium|17
 Roger Ibañez|Al-Ahli SFC|Defans|1998|Brazil|17
+Lovro Majer|VfL Wolfsburg|Orta saha|1998|Croatia|17
+Martin Terrier|Bayer 04 Leverkusen|Forvet|1997|France|17
+Malick Yalcouyé|Swansea City|Orta saha|2005|Cote d'Ivoire|17
+Jean-Mattéo Bahoya|Eintracht Frankfurt|Forvet|2005|France|17
+Konstantinos Mavropanos|West Ham United|Defans|1997|Greece|17
+Jhon Arias|Wolverhampton Wanderers|Forvet|1997|Colombia|17
+Tim Kleindienst|Borussia Mönchengladbach|Forvet|1995|Germany|17
 Timothy Weah|Olympique Marseille|Forvet|2000|United States|17
-Taiwo Awoniyi|Nottingham Forest|Forvet|1997|Nigeria|16
-Illan Meslier|Leeds United|Kaleci|2000|France|16
-Vanja Milinković-Savić|Napoli|Kaleci|1997|Serbia|16
-Jacob Murphy|Newcastle United|Forvet|1995|England|16
-Ivan Ilić|Torino|Orta saha|2001|Serbia|16
-Gustavo Sá|Famalicão|Orta saha|2004|Portugal|16
-Reiss Nelson|Brentford|Forvet|1999|England|16
-Givairo Read|Feyenoord Rotterdam|Defans|2006|Netherlands|16
-CJ Egan-Riley|Olympique Marseille|Defans|2003|England|16
+Sofyan Amrabat|Real Betis Balompié|Orta saha|1996|Morocco|17
+Diogo Leite|1.FC Union Berlin|Defans|1999|Portugal|17
+Maxi Araújo|Sporting CP|Orta saha|2000|Uruguay|17
+Romano Schmid|SV Werder Bremen|Orta saha|2000|Austria|17
 John McGinn|Aston Villa|Orta saha|1994|Scotland|16
-Jaden Philogene|Ipswich Town|Forvet|2002|England|16
-Ricardo Pepi|PSV Eindhoven|Forvet|2003|United States|16
-Lloyd Kelly|Juventus|Defans|1998|England|16
-Dominic Calvert-Lewin|Leeds United|Forvet|1997|England|16
-Sem Steijn|Feyenoord Rotterdam|Orta saha|2001|Netherlands|16
-Mykola Matvienko|Shakhtar Donetsk|Defans|1996|Ukraine|16
 Richard Ríos|SL Benfica|Orta saha|2000|Colombia|16
-Gustavo Hamer|Sheffield United|Orta saha|1997|Netherlands|16
-Maxence Caqueret|Como 1907|Orta saha|2000|France|16
+Amadou Haidara|RB Leipzig|Orta saha|1998|Mali|16
+Jaden Philogene|Ipswich Town|Forvet|2002|England|16
+Konstantin Tyukavin|Dynamo Moscow|Forvet|2002|Russia|16
+CJ Egan-Riley|Olympique Marseille|Defans|2003|England|16
+Illan Meslier|Leeds United|Kaleci|2000|France|16
+Reiss Nelson|Brentford|Forvet|1999|England|16
+Ricardo Pepi|PSV Eindhoven|Forvet|2003|United States|16
 Aaron Ramsdale|Newcastle United|Kaleci|1998|England|16
 Maxim De Cuyper|Brighton & Hove Albion|Defans|2000|Belgium|16
-Sergiño Dest|PSV Eindhoven|Defans|2000|United States|16
-Josh Sargent|Norwich City|Forvet|2000|United States|16
+Maxence Caqueret|Como 1907|Orta saha|2000|France|16
+Lloyd Kelly|Juventus|Defans|1998|England|16
+Vanja Milinković-Savić|Napoli|Kaleci|1997|Serbia|16
+Ivan Ilić|Torino|Orta saha|2001|Serbia|16
+Gustavo Hamer|Sheffield United|Orta saha|1997|Netherlands|16
+Taiwo Awoniyi|Nottingham Forest|Forvet|1997|Nigeria|16
 Finn Azaz|Southampton|Orta saha|2000|Ireland|16
-Amadou Haidara|RB Leipzig|Orta saha|1998|Mali|16
-Konstantin Tyukavin|Dynamo Moscow|Forvet|2002|Russia|16
-Adrián Bernabé|Parma Calcio 1913|Orta saha|2001|Spain|15
-Mads Hermansen|West Ham United|Kaleci|2000|Denmark|15
-Tammy Abraham|Besiktas|Forvet|1997|England|15
-Callum Doyle|Wrexham|Defans|2003|England|15
-João Cancelo|Al-Hilal SFC|Defans|1994|Portugal|15
-Patrick Wimmer|VfL Wolfsburg|Forvet|2001|Austria|15
-Ansgar Knauff|Eintracht Frankfurt|Forvet|2002|Germany|15
-Rocco Reitz|Borussia Mönchengladbach|Orta saha|2002|Germany|15
-Tuta|Al-Duhail|Defans|1999|Brazil|15
-Igor Jesus|Nottingham Forest|Forvet|2001|Brazil|15
-Andy Diouf|Inter Milan|Orta saha|2003|France|15
-Ilias Akhomach|Villarreal|Forvet|2004|Morocco|15
-Chadi Riad|Crystal Palace|Defans|2003|Morocco|15
-Ismaël Bennacer|GNK Dinamo Zagreb|Orta saha|1997|Algeria|15
-Christantus Uche|Crystal Palace|Forvet|2003|Nigeria|15
-George Ilenikhena|Monaco|Forvet|2006|Nigeria|15
-Nathan Zézé|NEOM|Defans|2005|France|15
-Milan Škriniar|Fenerbahce|Defans|1995|Slovakia|15
-Benjamin Henrichs|RB Leipzig|Defans|1997|Germany|15
-Ernest Nuamah|Olympique Lyon|Forvet|2003|Ghana|15
-Luka Sucic|Real Sociedad|Orta saha|2002|Croatia|15
-Benja Domínguez|Bologna FC 1909|Forvet|2003|Argentina|15
-Francisco Moura|Porto|Defans|1999|Portugal|15
-Juan Foyth|Villarreal|Defans|1998|Argentina|15
-Kyle Walker-Peters|West Ham United|Defans|1997|England|15
-Harry Wilson|Fulham|Forvet|1997|Wales|15
-Ché Adams|Torino|Forvet|1996|Scotland|15
-Juan Miranda|Bologna FC 1909|Defans|2000|Spain|15
-Fabinho|Al-Ittihad|Orta saha|1993|Brazil|15
-Caio Henrique|Monaco|Defans|1997|Brazil|15
-Marshall Munetsi|Wolverhampton Wanderers|Orta saha|1996|Zimbabwe|15
-Sergi Altimira|Real Betis Balompié|Orta saha|2001|Spain|15
-Andrea Pinamonti|US Sassuolo|Forvet|1999|Italy|15
-Facundo Torres|Sociedade Esportiva Palmeiras|Forvet|2000|Uruguay|15
-Luis Sinisterra|Cruzeiro Esporte Clube|Forvet|1999|Colombia|15
-Brenden Aaronson|Leeds United|Orta saha|2000|United States|15
-Ryan Sessegnon|Fulham|Defans|2000|England|15
-Claudinho|Al-Sadd|Orta saha|1997|Brazil|15
-Léo Ortiz|CR Flamengo|Defans|1996|Brazil|15
-Chris Führich|VfB Stuttgart|Forvet|1998|Germany|15
-Nathan Patterson|Everton|Defans|2001|Scotland|15
-Takumi Minamino|Monaco|Forvet|1995|Japan|15
-Rico Henry|Brentford|Defans|1997|England|15
-Nathan Tella|Bayer 04 Leverkusen|Forvet|1999|Nigeria|15
+Dominic Calvert-Lewin|Leeds United|Forvet|1997|England|16
+Josh Sargent|Norwich City|Forvet|2000|United States|16
+Jacob Murphy|Newcastle United|Forvet|1995|England|16
+Sem Steijn|Feyenoord Rotterdam|Orta saha|2001|Netherlands|16
+Mykola Matvienko|Shakhtar Donetsk|Defans|1996|Ukraine|16
+Sergiño Dest|PSV Eindhoven|Defans|2000|United States|16
+Givairo Read|Feyenoord Rotterdam|Defans|2006|Netherlands|16
+Gustavo Sá|Famalicão|Orta saha|2004|Portugal|16
 Mathias Kvistgaarden|Norwich City|Forvet|2002|Denmark|15
-Julen Agirrezabala|Valencia|Kaleci|2000|Spain|15
-Wilfred Ndidi|Besiktas|Orta saha|1996|Nigeria|15
-Ben Chilwell|RC Strasbourg Alsace|Defans|1996|England|15
-Emiliano Buendía|Aston Villa|Orta saha|1996|Argentina|15
-Pape Gueye|Villarreal|Orta saha|1999|Senegal|15
-Nikola Krstović|Atalanta BC|Forvet|2000|Montenegro|15
-Victor Kristiansen|Leicester City|Defans|2002|Denmark|15
-Mohamed-Ali Cho|OGC Nice|Forvet|2004|France|15
-Aimar Oroz|CA Osasuna|Orta saha|2001|Spain|15
-Yáser Asprilla|Girona|Forvet|2003|Colombia|15
-Leandro Barreiro|SL Benfica|Orta saha|2000|Luxembourg|15
-Wout Faes|Leicester City|Defans|1998|Belgium|15
-Yangel Herrera|Real Sociedad|Orta saha|1998|Venezuela|15
-Jota Silva|Nottingham Forest|Forvet|1999|Portugal|15
-Sebastian Szymański|Fenerbahce|Orta saha|1999|Poland|15
-Yegor Yarmolyuk|Brentford|Orta saha|2004|Ukraine|15
-Diego López|Valencia|Forvet|2002|Spain|15
-Daizen Maeda|Celtic|Forvet|1997|Japan|15
-El Bilal Touré|Besiktas|Forvet|2001|Mali|15
-Adrien Truffert|Bournemouth|Defans|2001|France|15
-Rodrigo Gomes|Wolverhampton Wanderers|Defans|2003|Portugal|15
-Orri Óskarsson|Real Sociedad|Forvet|2004|Iceland|15
-Ander Barrenetxea|Real Sociedad|Forvet|2001|Spain|15
-Fotis Ioannidis|Sporting CP|Forvet|2000|Greece|15
-Álex Jiménez|Bournemouth|Defans|2005|Spain|15
-Armand Laurienté|US Sassuolo|Forvet|1998|France|15
-Boulaye Dia|SS Lazio|Forvet|1996|Senegal|15
-Vladyslav Vanat|Girona|Forvet|2002|Ukraine|15
-Vini Souza|VfL Wolfsburg|Orta saha|1999|Brazil|15
-Hicham Boudaoui|OGC Nice|Orta saha|1999|Algeria|15
-Manfred Ugalde|Spartak Moscow|Forvet|2002|Costa Rica|15
-Samú Costa|RCD Mallorca|Orta saha|2000|Portugal|15
-Antonín Kinský|Tottenham Hotspur|Kaleci|2003|Czech Republic|15
-Matías Fernández-Pardo|LOSC Lille|Forvet|2005|Spain|15
-Gianluca Mancini|Roma|Defans|1996|Italy|15
-Lewis Cook|Bournemouth|Orta saha|1997|England|15
-Moussa Niakhaté|Olympique Lyon|Defans|1996|Senegal|15
-Giovani Lo Celso|Real Betis Balompié|Orta saha|1996|Argentina|15
-Cesare Casadei|Torino|Orta saha|2003|Italy|15
-Yeremay Hernández|Deportivo de La Coruña|Forvet|2002|Spain|15
+Brenden Aaronson|Leeds United|Orta saha|2000|United States|15
+Marshall Munetsi|Wolverhampton Wanderers|Orta saha|1996|Zimbabwe|15
+Adrián Bernabé|Parma Calcio 1913|Orta saha|2001|Spain|15
 Terem Moffi|OGC Nice|Forvet|1999|Nigeria|15
-Jon Aramburu|Real Sociedad|Defans|2002|Venezuela|15
-Bryan Gil|Girona|Forvet|2001|Spain|15
 Joaquín Piquerez|Sociedade Esportiva Palmeiras|Defans|1998|Uruguay|15
-Melvin Bard|OGC Nice|Defans|2000|France|15
-Quentin Merlin|Stade Rennais|Defans|2002|France|15
-Jack Clarke|Ipswich Town|Forvet|2000|England|15
+Matías Fernández-Pardo|LOSC Lille|Forvet|2005|Spain|15
 Iñaki Williams|Athletic Bilbao|Forvet|1994|Ghana|15
+Jon Aramburu|Real Sociedad|Defans|2002|Venezuela|15
+Antonín Kinský|Tottenham Hotspur|Kaleci|2003|Czech Republic|15
+Mads Hermansen|West Ham United|Kaleci|2000|Denmark|15
+Kyle Walker-Peters|West Ham United|Defans|1997|England|15
+Hicham Boudaoui|OGC Nice|Orta saha|1999|Algeria|15
+Ché Adams|Torino|Forvet|1996|Scotland|15
+Sebastian Szymański|Fenerbahce|Orta saha|1999|Poland|15
+Otávio|Al-Qadsiah|Orta saha|1995|Portugal|15
 Sverre Nypan|Middlesbrough|Orta saha|2006|Norway|15
 Jeanuël Belocian|Bayer 04 Leverkusen|Defans|2005|France|15
-Luis Guilherme|West Ham United|Forvet|2006|Brazil|15
 Eli Kroupi|Bournemouth|Forvet|2006|France|15
+Christantus Uche|Crystal Palace|Forvet|2003|Nigeria|15
+Luis Guilherme|West Ham United|Forvet|2006|Brazil|15
+Quentin Merlin|Stade Rennais|Defans|2002|France|15
+Milan Škriniar|Fenerbahce|Defans|1995|Slovakia|15
+Benjamin Henrichs|RB Leipzig|Defans|1997|Germany|15
+Fabinho|Al-Ittihad|Orta saha|1993|Brazil|15
+Mateus Fernandes|West Ham United|Orta saha|2004|Portugal|15
+Christian Mawissa|Monaco|Defans|2005|France|15
+Nathan Zézé|NEOM|Defans|2005|France|15
+George Ilenikhena|Monaco|Forvet|2006|Nigeria|15
 Aymeric Laporte|Athletic Bilbao|Defans|1994|Spain|15
 Andreas Schjelderup|SL Benfica|Forvet|2004|Norway|15
-Otávio|Al-Qadsiah|Orta saha|1995|Portugal|15
-Giorgian de Arrascaeta|CR Flamengo|Orta saha|1994|Uruguay|15
-Senny Mayulu|Paris Saint-Germain|Orta saha|2006|France|15
-Neil El Aynaoui|Roma|Orta saha|2001|Morocco|15
-Christian Mawissa|Monaco|Defans|2005|France|15
-Mateus Fernandes|West Ham United|Orta saha|2004|Portugal|15
-Sindre Walle Egeli|Ipswich Town|Forvet|2006|Norway|15
 Omar El Hilali|RCD Espanyol Barcelona|Defans|2003|Morocco|15
-Joane Gadou|Red Bull Salzburg|Defans|2007|France|15
+Nathan Tella|Bayer 04 Leverkusen|Forvet|1999|Nigeria|15
 Javi Rodríguez|Celta de Vigo|Defans|2003|Spain|15
-Petar Sučić|Inter Milan|Orta saha|2003|Croatia|14
-Ferland Mendy|Real Madrid|Defans|1995|France|14
-Paulinho|Sociedade Esportiva Palmeiras|Forvet|2000|Brazil|14
-Esequiel Barco|Spartak Moscow|Orta saha|1999|Argentina|14
-Fábio Carvalho|Brentford|Orta saha|2002|Portugal|14
-Diego Gómez|Brighton & Hove Albion|Orta saha|2003|Paraguay|14
-Alvyn Sanches|BSC Young Boys|Orta saha|2003|Switzerland|14
-Carlos Alcaraz|Everton|Orta saha|2002|Argentina|14
-Samuel Mbangula|SV Werder Bremen|Forvet|2004|Belgium|14
-Mohamed Camara|Al-Sadd|Orta saha|2000|Mali|14
+Harry Wilson|Fulham|Forvet|1997|Wales|15
+Rico Henry|Brentford|Defans|1997|England|15
+Ismaël Bennacer|GNK Dinamo Zagreb|Orta saha|1997|Algeria|15
+Juan Miranda|Bologna FC 1909|Defans|2000|Spain|15
+Patrick Wimmer|VfL Wolfsburg|Forvet|2001|Austria|15
+Tuta|Al-Duhail|Defans|1999|Brazil|15
+Sindre Walle Egeli|Ipswich Town|Forvet|2006|Norway|15
+Francisco Moura|Porto|Defans|1999|Portugal|15
+Joane Gadou|Red Bull Salzburg|Defans|2007|France|15
+Neil El Aynaoui|Roma|Orta saha|2001|Morocco|15
+Senny Mayulu|Paris Saint-Germain|Orta saha|2006|France|15
+El Bilal Touré|Besiktas|Forvet|2001|Mali|15
+Ander Barrenetxea|Real Sociedad|Forvet|2001|Spain|15
+Julen Agirrezabala|Valencia|Kaleci|2000|Spain|15
+Wilfred Ndidi|Besiktas|Orta saha|1996|Nigeria|15
+Rocco Reitz|Borussia Mönchengladbach|Orta saha|2002|Germany|15
+Melvin Bard|OGC Nice|Defans|2000|France|15
+Callum Doyle|Wrexham|Defans|2003|England|15
+João Cancelo|Al-Hilal SFC|Defans|1994|Portugal|15
+Adrien Truffert|Bournemouth|Defans|2001|France|15
+Rodrigo Gomes|Wolverhampton Wanderers|Defans|2003|Portugal|15
+Andrea Pinamonti|US Sassuolo|Forvet|1999|Italy|15
+Mohamed-Ali Cho|OGC Nice|Forvet|2004|France|15
+Orri Óskarsson|Real Sociedad|Forvet|2004|Iceland|15
+Bryan Gil|Girona|Forvet|2001|Spain|15
+Ben Chilwell|RC Strasbourg Alsace|Defans|1996|England|15
+Emiliano Buendía|Aston Villa|Orta saha|1996|Argentina|15
+Giovani Lo Celso|Real Betis Balompié|Orta saha|1996|Argentina|15
+Jack Clarke|Ipswich Town|Forvet|2000|England|15
+Fotis Ioannidis|Sporting CP|Forvet|2000|Greece|15
+Chadi Riad|Crystal Palace|Defans|2003|Morocco|15
+Andy Diouf|Inter Milan|Orta saha|2003|France|15
+Ansgar Knauff|Eintracht Frankfurt|Forvet|2002|Germany|15
+Igor Jesus|Nottingham Forest|Forvet|2001|Brazil|15
+Ilias Akhomach|Villarreal|Forvet|2004|Morocco|15
+Yeremay Hernández|Deportivo de La Coruña|Forvet|2002|Spain|15
+Léo Ortiz|CR Flamengo|Defans|1996|Brazil|15
+Claudinho|Al-Sadd|Orta saha|1997|Brazil|15
+Ryan Sessegnon|Fulham|Defans|2000|England|15
+Moussa Niakhaté|Olympique Lyon|Defans|1996|Senegal|15
+Tammy Abraham|Besiktas|Forvet|1997|England|15
+Lewis Cook|Bournemouth|Orta saha|1997|England|15
+Gianluca Mancini|Roma|Defans|1996|Italy|15
+Álex Jiménez|Bournemouth|Defans|2005|Spain|15
+Takumi Minamino|Monaco|Forvet|1995|Japan|15
+Chris Führich|VfB Stuttgart|Forvet|1998|Germany|15
+Caio Henrique|Monaco|Defans|1997|Brazil|15
+Nathan Patterson|Everton|Defans|2001|Scotland|15
+Samú Costa|RCD Mallorca|Orta saha|2000|Portugal|15
+Ernest Nuamah|Olympique Lyon|Forvet|2003|Ghana|15
+Benja Domínguez|Bologna FC 1909|Forvet|2003|Argentina|15
+Giorgian de Arrascaeta|CR Flamengo|Orta saha|1994|Uruguay|15
+Boulaye Dia|SS Lazio|Forvet|1996|Senegal|15
+Diego López|Valencia|Forvet|2002|Spain|15
+Aimar Oroz|CA Osasuna|Orta saha|2001|Spain|15
+Armand Laurienté|US Sassuolo|Forvet|1998|France|15
+Victor Kristiansen|Leicester City|Defans|2002|Denmark|15
+Jota Silva|Nottingham Forest|Forvet|1999|Portugal|15
+Vini Souza|VfL Wolfsburg|Orta saha|1999|Brazil|15
+Daizen Maeda|Celtic|Forvet|1997|Japan|15
+Yegor Yarmolyuk|Brentford|Orta saha|2004|Ukraine|15
+Vladyslav Vanat|Girona|Forvet|2002|Ukraine|15
+Juan Foyth|Villarreal|Defans|1998|Argentina|15
+Luka Sucic|Real Sociedad|Orta saha|2002|Croatia|15
+Luis Sinisterra|Cruzeiro Esporte Clube|Forvet|1999|Colombia|15
+Facundo Torres|Sociedade Esportiva Palmeiras|Forvet|2000|Uruguay|15
+Sergi Altimira|Real Betis Balompié|Orta saha|2001|Spain|15
+Yangel Herrera|Real Sociedad|Orta saha|1998|Venezuela|15
+Manfred Ugalde|Spartak Moscow|Forvet|2002|Costa Rica|15
+Cesare Casadei|Torino|Orta saha|2003|Italy|15
+Nikola Krstović|Atalanta BC|Forvet|2000|Montenegro|15
+Leandro Barreiro|SL Benfica|Orta saha|2000|Luxembourg|15
+Pape Gueye|Villarreal|Orta saha|1999|Senegal|15
+Wout Faes|Leicester City|Defans|1998|Belgium|15
+Yáser Asprilla|Girona|Forvet|2003|Colombia|15
 Fabio Miretti|Juventus|Orta saha|2003|Italy|14
+Ferland Mendy|Real Madrid|Defans|1995|France|14
 Kévin Denkey|Cincinnati|Forvet|2000|Togo|14
-Eljif Elmas|Napoli|Forvet|1999|North Macedonia|14
-Johan Vásquez|Genoa CFC|Defans|1998|Mexico|14
-Martinelli|Fluminense Football|Orta saha|2001|Brazil|14
-Troy Parrott|AZ Alkmaar|Forvet|2002|Ireland|14
-Thomas Partey|Villarreal|Orta saha|1993|Ghana|14
-Kauã Elias|Shakhtar Donetsk|Forvet|2006|Brazil|14
-Maksim Glushenkov|Zenit St. Petersburg|Forvet|1999|Russia|14
-Steven Bergwijn|Al-Ittihad|Forvet|1997|Netherlands|14
-Anis Hadj Moussa|Feyenoord Rotterdam|Forvet|2002|Algeria|14
-Borja Sainz|Porto|Forvet|2001|Spain|14
-Jens Stage|SV Werder Bremen|Orta saha|1996|Denmark|14
-Josh Brownhill|Al-Shabab|Orta saha|1995|England|14
-Anton Stach|Leeds United|Orta saha|1998|Germany|14
-Manor Solomon|Villarreal|Forvet|1999|Israel|14
-Joakim Mæhle|VfL Wolfsburg|Defans|1997|Denmark|14
-Evander|Cincinnati|Orta saha|1998|Brazil|14
-Morato|Nottingham Forest|Defans|2001|Brazil|14
-Hugo Duro|Valencia|Forvet|1999|Spain|14
-Chris Richards|Crystal Palace|Defans|2000|United States|14
-Ben Doak|Bournemouth|Forvet|2005|Scotland|14
-Yunus Akgün|Galatasaray|Forvet|2000|Türkiye|14
+Paulinho|Sociedade Esportiva Palmeiras|Forvet|2000|Brazil|14
+Mohamed Camara|Al-Sadd|Orta saha|2000|Mali|14
+Fábio Carvalho|Brentford|Orta saha|2002|Portugal|14
 Federico Chiesa|Liverpool|Forvet|1997|Italy|14
-Rasmus Kristensen|Eintracht Frankfurt|Defans|1997|Denmark|14
-Quilindschy Hartman|Burnley|Defans|2001|Netherlands|14
-Simon Banza|Braga|Forvet|1996|DR Congo|14
-Kamil Grabara|VfL Wolfsburg|Kaleci|1999|Poland|14
-Issa Diop|Fulham|Defans|1997|France|14
-Cameron Carter-Vickers|Celtic|Defans|1997|United States|14
-Matteo Gabbia|Milan|Defans|1999|Italy|14
-Saša Lukić|Fulham|Orta saha|1996|Serbia|14
-Franck Kessié|Al-Ahli SFC|Orta saha|1996|Cote d'Ivoire|14
-Anthony Patterson|Sunderland|Kaleci|2000|England|14
-Mathias Jensen|Brentford|Orta saha|1996|Denmark|14
-Jack Harrison|Leeds United|Forvet|1996|England|14
+Alvyn Sanches|BSC Young Boys|Orta saha|2003|Switzerland|14
+Martinelli|Fluminense Football|Orta saha|2001|Brazil|14
+Johan Vásquez|Genoa CFC|Defans|1998|Mexico|14
+Diego Gómez|Brighton & Hove Albion|Orta saha|2003|Paraguay|14
+Carlos Alcaraz|Everton|Orta saha|2002|Argentina|14
+Troy Parrott|AZ Alkmaar|Forvet|2002|Ireland|14
+Samuel Mbangula|SV Werder Bremen|Forvet|2004|Belgium|14
+Petar Sučić|Inter Milan|Orta saha|2003|Croatia|14
 Andreas Skov Olsen|VfL Wolfsburg|Forvet|1999|Denmark|14
-Rodrigo Garro|Sport Club Corinthians Paulista|Orta saha|1998|Argentina|13
-Mattia Zanotti|Lugano|Defans|2003|Italy|13
-Renan Lodi|Al-Hilal SFC|Defans|1998|Brazil|13
-Leopold Querfeld|1.FC Union Berlin|Defans|2003|Austria|13
-Cameron Puertas|SV Werder Bremen|Orta saha|1998|Spain|13
-Niccolò Pisilli|Roma|Orta saha|2004|Italy|13
-Tomás Händel|Red Star Belgrade|Orta saha|2000|Portugal|13
-Jair Cunha|Nottingham Forest|Defans|2005|Brazil|13
-Kenny Tete|Fulham|Defans|1995|Netherlands|13
-Kristjan Asllani|Torino|Orta saha|2002|Albania|13
+Kauã Elias|Shakhtar Donetsk|Forvet|2006|Brazil|14
+Esequiel Barco|Spartak Moscow|Orta saha|1999|Argentina|14
+Thomas Partey|Villarreal|Orta saha|1993|Ghana|14
+Anis Hadj Moussa|Feyenoord Rotterdam|Forvet|2002|Algeria|14
+Josh Brownhill|Al-Shabab|Orta saha|1995|England|14
+Jens Stage|SV Werder Bremen|Orta saha|1996|Denmark|14
+Cameron Carter-Vickers|Celtic|Defans|1997|United States|14
+Morato|Nottingham Forest|Defans|2001|Brazil|14
+Manor Solomon|Villarreal|Forvet|1999|Israel|14
+Saša Lukić|Fulham|Orta saha|1996|Serbia|14
+Anton Stach|Leeds United|Orta saha|1998|Germany|14
+Issa Diop|Fulham|Defans|1997|France|14
+Chris Richards|Crystal Palace|Defans|2000|United States|14
+Borja Sainz|Porto|Forvet|2001|Spain|14
+Ben Doak|Bournemouth|Forvet|2005|Scotland|14
+Evander|Cincinnati|Orta saha|1998|Brazil|14
+Yunus Akgün|Galatasaray|Forvet|2000|Türkiye|14
+Rasmus Kristensen|Eintracht Frankfurt|Defans|1997|Denmark|14
+Maksim Glushenkov|Zenit St. Petersburg|Forvet|1999|Russia|14
+Hugo Duro|Valencia|Forvet|1999|Spain|14
+Simon Banza|Braga|Forvet|1996|DR Congo|14
+Quilindschy Hartman|Burnley|Defans|2001|Netherlands|14
+Kamil Grabara|VfL Wolfsburg|Kaleci|1999|Poland|14
+Mathias Jensen|Brentford|Orta saha|1996|Denmark|14
+Matteo Gabbia|Milan|Defans|1999|Italy|14
+Joakim Mæhle|VfL Wolfsburg|Defans|1997|Denmark|14
+Anthony Patterson|Sunderland|Kaleci|2000|England|14
+Jack Harrison|Leeds United|Forvet|1996|England|14
+Steven Bergwijn|Al-Ittihad|Forvet|1997|Netherlands|14
+Franck Kessié|Al-Ahli SFC|Orta saha|1996|Cote d'Ivoire|14
+Eljif Elmas|Napoli|Forvet|1999|North Macedonia|14
 Franjo Ivanović|SL Benfica|Forvet|2003|Croatia|13
+Rodrigo Garro|Sport Club Corinthians Paulista|Orta saha|1998|Argentina|13
+Kristjan Asllani|Torino|Orta saha|2002|Albania|13
+Renan Lodi|Al-Hilal SFC|Defans|1998|Brazil|13
+Jair Cunha|Nottingham Forest|Defans|2005|Brazil|13
 Harry Maguire|Manchester United|Defans|1993|England|13
-Reo Hatate|Celtic|Orta saha|1997|Japan|13
+Leopold Querfeld|1.FC Union Berlin|Defans|2003|Austria|13
+Merih Demiral|Al-Ahli SFC|Defans|1998|Türkiye|13
+Mattia Zanotti|Lugano|Defans|2003|Italy|13
+Kenny Tete|Fulham|Defans|1995|Netherlands|13
+Matte Smets|KRC Genk|Defans|2004|Belgium|13
+Tomás Händel|Red Star Belgrade|Orta saha|2000|Portugal|13
+James Justin|Leeds United|Defans|1998|England|13
+Nehuén Pérez|Porto|Defans|2000|Argentina|13
 Kasper Dolberg|Ajax Amsterdam|Forvet|1997|Denmark|13
+Flynn Downes|Southampton|Orta saha|1999|England|13
+Timothy Castagne|Fulham|Defans|1995|Belgium|13
+Danilho Doekhi|1.FC Union Berlin|Defans|1998|Netherlands|13
 Noah Okafor|Leeds United|Forvet|2000|Switzerland|13
+Niccolò Pisilli|Roma|Orta saha|2004|Italy|13
 Ezechiel Banzuzi|RB Leipzig|Orta saha|2005|Netherlands|13
 Allan Saint-Maximin|América|Forvet|1997|France|13
-Timothy Castagne|Fulham|Defans|1995|Belgium|13
 Kamaldeen Sulemana|Atalanta BC|Forvet|2002|Ghana|13
-Danilho Doekhi|1.FC Union Berlin|Defans|1998|Netherlands|13
-Matte Smets|KRC Genk|Defans|2004|Belgium|13
-Flynn Downes|Southampton|Orta saha|1999|England|13
-James Justin|Leeds United|Defans|1998|England|13
-Lucas Torreira|Galatasaray|Orta saha|1996|Uruguay|13
 Hidemasa Morita|Sporting CP|Orta saha|1995|Japan|13
+Reo Hatate|Celtic|Orta saha|1997|Japan|13
 Franculino|Midtjylland|Forvet|2004|Guinea-Bissau|13
-Nehuén Pérez|Porto|Defans|2000|Argentina|13
-Merih Demiral|Al-Ahli SFC|Defans|1998|Türkiye|13
-Juanlu Sánchez|Sevilla|Defans|2003|Spain|12
-Jonathan Rowe|Bologna FC 1909|Forvet|2003|England|12
-Jens Odgaard|Bologna FC 1909|Orta saha|1999|Denmark|12
-Boubakary Soumaré|Leicester City|Orta saha|1999|France|12
-Ryan Yates|Nottingham Forest|Orta saha|1997|England|12
-Christoph Baumgartner|RB Leipzig|Orta saha|1999|Austria|12
-Kevin Lomónaco|CA Independiente|Defans|2002|Argentina|12
+Cameron Puertas|SV Werder Bremen|Orta saha|1998|Spain|13
+Lucas Torreira|Galatasaray|Orta saha|1996|Uruguay|13
 Giovanni Fabbian|Bologna FC 1909|Orta saha|2003|Italy|12
-Valentín Carboni|Genoa CFC|Orta saha|2005|Argentina|12
+Albian Hajdari|TSG 1899 Hoffenheim|Defans|2003|Switzerland|12
+Romain Esse|Crystal Palace|Forvet|2005|England|12
+Christoph Baumgartner|RB Leipzig|Orta saha|1999|Austria|12
+Jonathan Rowe|Bologna FC 1909|Forvet|2003|England|12
+Bence Dárdai|VfL Wolfsburg|Orta saha|2006|Hungary|12
 Matheus Pereira|Cruzeiro Esporte Clube|Orta saha|1996|Brazil|12
-Arne Engels|Celtic|Orta saha|2003|Belgium|12
+Valentín Carboni|Genoa CFC|Orta saha|2005|Argentina|12
+Anders Dreyer|San Diego|Forvet|1998|Denmark|12
+Kevin Lomónaco|CA Independiente|Defans|2002|Argentina|12
+Juanlu Sánchez|Sevilla|Defans|2003|Spain|12
+Mohammed Salisu|Monaco|Defans|1999|Ghana|12
+Vitão|Sport Club Internacional|Defans|2000|Brazil|12
+Valentín Barco|RC Strasbourg Alsace|Orta saha|2004|Argentina|12
+Ryan Yates|Nottingham Forest|Orta saha|1997|England|12
 Julián Quiñones|Al-Qadsiah|Forvet|1997|Mexico|12
+Luciano Gondou|Zenit St. Petersburg|Forvet|2001|Argentina|12
+Alexander Nübel|VfB Stuttgart|Kaleci|1996|Germany|12
 Zakaria El Ouahdi|KRC Genk|Defans|2001|Morocco|12
 Mike Penders|RC Strasbourg Alsace|Kaleci|2005|Belgium|12
-Valentín Barco|RC Strasbourg Alsace|Orta saha|2004|Argentina|12
-Nicolò Savona|Nottingham Forest|Defans|2003|Italy|12
-Gabriel Carvalho|Al-Qadsiah|Forvet|2007|Brazil|12
-Mohammed Salisu|Monaco|Defans|1999|Ghana|12
-Jens Cajuste|Ipswich Town|Orta saha|1999|Sweden|12
-Youri Baas|Ajax Amsterdam|Defans|2003|Netherlands|12
-Thijs Dallinga|Bologna FC 1909|Forvet|2000|Netherlands|12
-Luciano Gondou|Zenit St. Petersburg|Forvet|2001|Argentina|12
-Jack Rudoni|Coventry City|Orta saha|2001|England|12
-Romain Esse|Crystal Palace|Forvet|2005|England|12
-Ibrahim Maza|Bayer 04 Leverkusen|Orta saha|2005|Algeria|12
 Ramón Sosa|Sociedade Esportiva Palmeiras|Forvet|1999|Paraguay|12
-Marcus Edwards|Burnley|Forvet|1998|England|12
-Vitão|Sport Club Internacional|Defans|2000|Brazil|12
+Corentin Tolisso|Olympique Lyon|Orta saha|1994|France|12
+Brice Samba|Stade Rennais|Kaleci|1994|France|12
+Thijs Dallinga|Bologna FC 1909|Forvet|2000|Netherlands|12
+Ibrahim Maza|Bayer 04 Leverkusen|Orta saha|2005|Algeria|12
+Jens Cajuste|Ipswich Town|Orta saha|1999|Sweden|12
+Gabriel Carvalho|Al-Qadsiah|Forvet|2007|Brazil|12
+Jens Odgaard|Bologna FC 1909|Orta saha|1999|Denmark|12
+Nicolò Savona|Nottingham Forest|Defans|2003|Italy|12
+Abde Ezzalzouli|Real Betis Balompié|Forvet|2001|Morocco|12
+Boubakary Soumaré|Leicester City|Orta saha|1999|France|12
+Granit Xhaka|Sunderland|Orta saha|1992|Switzerland|12
 Marc-André ter Stegen|Barcelona|Kaleci|1992|Germany|12
 Robert Lewandowski|Barcelona|Forvet|1988|Poland|12
 Cristiano Ronaldo|Al-Nassr|Forvet|1985|Portugal|12
-Granit Xhaka|Sunderland|Orta saha|1992|Switzerland|12
 Tommaso Baldanzi|Roma|Orta saha|2003|Italy|12
-Alexander Nübel|VfB Stuttgart|Kaleci|1996|Germany|12
-Bence Dárdai|VfL Wolfsburg|Orta saha|2006|Hungary|12
-Brice Samba|Stade Rennais|Kaleci|1994|France|12
-Jhon Córdoba|Krasnodar|Forvet|1993|Colombia|12
-Armando Broja|Burnley|Forvet|2001|Albania|12
-Nicola Zalewski|Atalanta BC|Orta saha|2002|Poland|12
-Albian Hajdari|TSG 1899 Hoffenheim|Defans|2003|Switzerland|12
-Hee-chan Hwang|Wolverhampton Wanderers|Forvet|1996|Korea, South|12
-Daichi Kamada|Crystal Palace|Orta saha|1996|Japan|12
 Giovanni Di Lorenzo|Napoli|Defans|1993|Italy|12
-Santiago Hezze|Olympiacos Piraeus|Orta saha|2001|Argentina|12
-Marco Friedl|SV Werder Bremen|Defans|1998|Austria|12
+Armando Broja|Burnley|Forvet|2001|Albania|12
+Jhon Córdoba|Krasnodar|Forvet|1993|Colombia|12
+Volodymyr Brazhko|Dynamo Kyiv|Orta saha|2002|Ukraine|12
+Arne Engels|Celtic|Orta saha|2003|Belgium|12
+Jack Rudoni|Coventry City|Orta saha|2001|England|12
+Youri Baas|Ajax Amsterdam|Defans|2003|Netherlands|12
+Daichi Kamada|Crystal Palace|Orta saha|1996|Japan|12
+Kalvin Phillips|Manchester City|Orta saha|1995|England|12
+Jonas Urbig|Bayern Munich|Kaleci|2003|Germany|12
+José Ángel Carmona|Sevilla|Defans|2002|Spain|12
+Bryan Zaragoza|Celta de Vigo|Forvet|2001|Spain|12
+Dorgeles Nene|Fenerbahce|Forvet|2002|Mali|12
+Noah Sadiki|Sunderland|Orta saha|2004|DR Congo|12
+Cameron Archer|Southampton|Forvet|2001|England|12
 Mandela Keita|Parma Calcio 1913|Orta saha|2002|Belgium|12
 Youssouf Ndayishimiye|OGC Nice|Defans|1998|Burundi|12
-Cameron Archer|Southampton|Forvet|2001|England|12
-Bryan Zaragoza|Celta de Vigo|Forvet|2001|Spain|12
-José Ángel Carmona|Sevilla|Defans|2002|Spain|12
-Nicolò Zaniolo|Udinese Calcio|Orta saha|1999|Italy|12
-Dorgeles Nene|Fenerbahce|Forvet|2002|Mali|12
-Ko Itakura|Ajax Amsterdam|Defans|1997|Japan|12
-Roberto Piccoli|ACF Fiorentina|Forvet|2001|Italy|12
 Jonas Wind|VfL Wolfsburg|Forvet|1999|Denmark|12
-Anders Dreyer|San Diego|Forvet|1998|Denmark|12
-Jakub Moder|Feyenoord Rotterdam|Orta saha|1999|Poland|12
+Roberto Piccoli|ACF Fiorentina|Forvet|2001|Italy|12
+Ko Itakura|Ajax Amsterdam|Defans|1997|Japan|12
 Zeki Amdouni|Burnley|Forvet|2000|Switzerland|12
-Luca Ranieri|ACF Fiorentina|Defans|1999|Italy|12
+Ricardo Horta|Braga|Forvet|1994|Portugal|12
+Mario Stroeykens|RSC Anderlecht|Orta saha|2004|Belgium|12
+Trai Hume|Sunderland|Defans|2002|Northern Ireland|12
+Levi García|Spartak Moscow|Forvet|1997|Trinidad and Tobago|12
+Nicola Zalewski|Atalanta BC|Orta saha|2002|Poland|12
 Equi Fernández|Bayer 04 Leverkusen|Orta saha|2002|Argentina|12
+Luca Ranieri|ACF Fiorentina|Defans|1999|Italy|12
 José Manuel López|Sociedade Esportiva Palmeiras|Forvet|2000|Argentina|12
 Rodrigo Riquelme|Real Betis Balompié|Forvet|2000|Spain|12
-Atakan Karazor|VfB Stuttgart|Orta saha|1996|Türkiye|12
-Levi García|Spartak Moscow|Forvet|1997|Trinidad and Tobago|12
-Franck Honorat|Borussia Mönchengladbach|Forvet|1996|France|12
-Zakaria Aboukhlal|Torino|Forvet|2000|Morocco|12
-Hannibal|Burnley|Orta saha|2003|Tunisia|12
 Tiago Tomás|VfB Stuttgart|Forvet|2002|Portugal|12
-Amar Dedić|SL Benfica|Defans|2002|Bosnia-Herzegovina|12
-Ricardo Horta|Braga|Forvet|1994|Portugal|12
 Luke Shaw|Manchester United|Defans|1995|England|12
+Franck Honorat|Borussia Mönchengladbach|Forvet|1996|France|12
 Andreas Christensen|Barcelona|Defans|1996|Denmark|12
-Jonas Urbig|Bayern Munich|Kaleci|2003|Germany|12
-Merlin Röhl|Everton|Orta saha|2002|Germany|12
-Igor Zubeldia|Real Sociedad|Defans|1997|Spain|12
+Nicolò Zaniolo|Udinese Calcio|Orta saha|1999|Italy|12
+Zakaria Aboukhlal|Torino|Forvet|2000|Morocco|12
 Ainsley Maitland-Niles|Olympique Lyon|Defans|1997|England|12
 Robin Hack|Borussia Mönchengladbach|Forvet|1998|Germany|12
-Trai Hume|Sunderland|Defans|2002|Northern Ireland|12
-Mauricio|Sociedade Esportiva Palmeiras|Orta saha|2001|Brazil|12
-Noah Sadiki|Sunderland|Orta saha|2004|DR Congo|12
-Amir Rrahmani|Napoli|Defans|1994|Kosovo|12
-Gerard Martín|Barcelona|Defans|2002|Spain|12
-Bitello|Dynamo Moscow|Orta saha|2000|Brazil|12
-Moses Simon|Paris|Forvet|1995|Nigeria|12
-Hayden Hackney|Middlesbrough|Orta saha|2002|England|12
-Harrison Burrows|Sheffield United|Defans|2002|England|12
 Daniel Svensson|Borussia Dortmund|Defans|2002|Sweden|12
 Nicolas Kühn|Como 1907|Forvet|2000|Germany|12
+Marco Friedl|SV Werder Bremen|Defans|1998|Austria|12
+Mauricio|Sociedade Esportiva Palmeiras|Orta saha|2001|Brazil|12
+Bitello|Dynamo Moscow|Orta saha|2000|Brazil|12
+Amir Rrahmani|Napoli|Defans|1994|Kosovo|12
+Merlin Röhl|Everton|Orta saha|2002|Germany|12
+Santiago Hezze|Olympiacos Piraeus|Orta saha|2001|Argentina|12
+Gerard Martín|Barcelona|Defans|2002|Spain|12
+Igor Zubeldia|Real Sociedad|Defans|1997|Spain|12
+Hee-chan Hwang|Wolverhampton Wanderers|Forvet|1996|Korea, South|12
+Harrison Burrows|Sheffield United|Defans|2002|England|12
+Hayden Hackney|Middlesbrough|Orta saha|2002|England|12
+Amar Dedić|SL Benfica|Defans|2002|Bosnia-Herzegovina|12
+Moses Simon|Paris|Forvet|1995|Nigeria|12
 Máximo Perrone|Como 1907|Orta saha|2003|Argentina|12
+Hannibal|Burnley|Orta saha|2003|Tunisia|12
+Atakan Karazor|VfB Stuttgart|Orta saha|1996|Türkiye|12
 Raphael Veiga|Sociedade Esportiva Palmeiras|Orta saha|1995|Brazil|12
+Mauro Arambarri|Getafe|Orta saha|1995|Uruguay|12
 Jeff Chabot|VfB Stuttgart|Defans|1998|Germany|12
 Rolando Mandragora|ACF Fiorentina|Orta saha|1997|Italy|12
-Mario Stroeykens|RSC Anderlecht|Orta saha|2004|Belgium|12
 Guus Til|PSV Eindhoven|Orta saha|1997|Netherlands|12
-Kalvin Phillips|Manchester City|Orta saha|1995|England|12
+Jakub Moder|Feyenoord Rotterdam|Orta saha|1999|Poland|12
+Alexis Claude-Maurice|Augsburg|Orta saha|1998|France|12
 Josep Martínez|Inter Milan|Kaleci|1998|Spain|12
 Mattias Svanberg|VfL Wolfsburg|Orta saha|1999|Sweden|12
-Alexis Claude-Maurice|Augsburg|Orta saha|1998|France|12
-Breel Embolo|Stade Rennais|Forvet|1997|Switzerland|12
-Breno Bidon|Sport Club Corinthians Paulista|Orta saha|2005|Brazil|12
-Philipp Lienhart|Freiburg|Defans|1996|Austria|12
-Charalampos Kostoulas|Brighton & Hove Albion|Forvet|2007|Greece|12
-Yehvann Diouf|OGC Nice|Kaleci|1999|Senegal|12
-Mauro Arambarri|Getafe|Orta saha|1995|Uruguay|12
-Abde Ezzalzouli|Real Betis Balompié|Forvet|2001|Morocco|12
-Victor Froholdt|Porto|Orta saha|2006|Denmark|12
-Kevin|Fulham|Forvet|2003|Brazil|12
-Luka Vuskovic|Hamburger SV|Defans|2007|Croatia|12
-Daniel Bragança|Sporting CP|Orta saha|1999|Portugal|12
-Corentin Tolisso|Olympique Lyon|Orta saha|1994|France|12
-Benedict Hollerbach|1.FSV Mainz 05|Forvet|2001|Germany|12
 Martim Fernandes|Porto|Defans|2006|Portugal|12
-Volodymyr Brazhko|Dynamo Kyiv|Orta saha|2002|Ukraine|12
-Andrei Rațiu|Rayo Vallecano|Defans|1998|Romania|12
-Jesús Areso|Athletic Bilbao|Defans|1999|Spain|12
+Yehvann Diouf|OGC Nice|Kaleci|1999|Senegal|12
+Breel Embolo|Stade Rennais|Forvet|1997|Switzerland|12
+Marcus Edwards|Burnley|Forvet|1998|England|12
+Breno Bidon|Sport Club Corinthians Paulista|Orta saha|2005|Brazil|12
+Luka Vuskovic|Hamburger SV|Defans|2007|Croatia|12
+Kevin|Fulham|Forvet|2003|Brazil|12
+Charalampos Kostoulas|Brighton & Hove Albion|Forvet|2007|Greece|12
+Victor Froholdt|Porto|Orta saha|2006|Denmark|12
+Philipp Lienhart|Freiburg|Defans|1996|Austria|12
 Wilson Isidor|Sunderland|Forvet|2000|France|12
+Daniel Bragança|Sporting CP|Orta saha|1999|Portugal|12
+Benedict Hollerbach|1.FSV Mainz 05|Forvet|2001|Germany|12
+Jesús Areso|Athletic Bilbao|Defans|1999|Spain|12
+Andrei Rațiu|Rayo Vallecano|Defans|1998|Romania|12
 Soungoutou Magassa|West Ham United|Orta saha|2003|France|12
-Adam Armstrong|Southampton|Forvet|1997|England|12
 Luca Koleosho|RCD Espanyol Barcelona|Forvet|2004|Italy|12
 Eliezer Mayenda|Sunderland|Forvet|2005|Spain|12
+Adam Armstrong|Southampton|Forvet|1997|England|12
 Adam Webster|Brighton & Hove Albion|Defans|1995|England|11
 Albert Grønbæk|Genoa CFC|Orta saha|2001|Denmark|11
-Bryan Heynen|KRC Genk|Orta saha|1997|Belgium|11
-Koki Machida|TSG 1899 Hoffenheim|Defans|1997|Japan|11
 Álvaro Morata|Como 1907|Forvet|1992|Spain|11
+Igoh Ogbu|Slavia Prague|Defans|2000|Nigeria|11
+Koki Machida|TSG 1899 Hoffenheim|Defans|1997|Japan|11
 Neymar|Santos|Orta saha|1992|Brazil|11
-Nino|Zenit St. Petersburg|Defans|1997|Brazil|11
-İsmail Yüksek|Fenerbahce|Orta saha|1999|Türkiye|11
+Tetê|Panathinaikos|Forvet|2000|Brazil|11
 Jarne Steuckers|KRC Genk|Forvet|2002|Belgium|11
 Aleksandar Stanković|Brugge KV|Orta saha|2005|Serbia|11
+Jay Stansfield|Birmingham City|Forvet|2002|England|11
 Bento|Al-Nassr|Kaleci|1999|Brazil|11
 Yukinari Sugawara|SV Werder Bremen|Defans|2000|Japan|11
 Yacine Adli|Al-Shabab|Orta saha|2000|France|11
+İsmail Yüksek|Fenerbahce|Orta saha|1999|Türkiye|11
 Christos Zafeiris|Slavia Prague|Orta saha|2003|Greece|11
-Igoh Ogbu|Slavia Prague|Defans|2000|Nigeria|11
-Tetê|Panathinaikos|Forvet|2000|Brazil|11
-Martin Vitík|Bologna FC 1909|Defans|2003|Czech Republic|11
-Tariq Lamptey|ACF Fiorentina|Defans|2000|Ghana|11
 Gonçalo Guedes|Real Sociedad|Forvet|1996|Portugal|11
+Tariq Lamptey|ACF Fiorentina|Defans|2000|Ghana|11
+Martin Vitík|Bologna FC 1909|Defans|2003|Czech Republic|11
 Issahaku Fatawu|Leicester City|Forvet|2004|Ghana|11
-Christian Nørgaard|Arsenal|Orta saha|1994|Denmark|11
-Jay Stansfield|Birmingham City|Forvet|2002|England|11
 Rômulo|RB Leipzig|Forvet|2002|Brazil|11
-Héctor Fort|Elche|Defans|2006|Spain|10
-Leo Østigård|Genoa CFC|Defans|1999|Norway|10
-Gift Orban|Hellas Verona|Forvet|2002|Nigeria|10
-Maroan Sannadi|Athletic Bilbao|Forvet|2001|Morocco|10
-Francesco Camarda|US Lecce|Forvet|2008|Italy|10
-Gustavo Nunes|Brentford|Forvet|2005|Brazil|10
+Christian Nørgaard|Arsenal|Orta saha|1994|Denmark|11
+Nino|Zenit St. Petersburg|Defans|1997|Brazil|11
+Bryan Heynen|KRC Genk|Orta saha|1997|Belgium|11
 Ibrahim Osman|AJ Auxerre|Forvet|2004|Ghana|10
-Christos Mandas|SS Lazio|Kaleci|2001|Greece|10
+Gift Orban|Hellas Verona|Forvet|2002|Nigeria|10
+Francesco Camarda|US Lecce|Forvet|2008|Italy|10
+Maroan Sannadi|Athletic Bilbao|Forvet|2001|Morocco|10
+Gustavo Nunes|Brentford|Forvet|2005|Brazil|10
+Héctor Fort|Elche|Defans|2006|Spain|10
 Alexander Bah|SL Benfica|Defans|1997|Denmark|10
-Morgan Whittaker|Middlesbrough|Forvet|2001|England|10
 Lucas Da Cunha|Como 1907|Orta saha|2001|France|10
+Christos Mandas|SS Lazio|Kaleci|2001|Greece|10
 Julián Araujo|Bournemouth|Defans|2001|Mexico|10
-Amir Murillo|Olympique Marseille|Defans|1996|Panama|10
-Mateo Cassierra|Zenit St. Petersburg|Forvet|1997|Colombia|10
-Nordi Mukiele|Sunderland|Defans|1997|France|10
-Maximilian Eggestein|Freiburg|Orta saha|1996|Germany|10
-Rio Ngumoha|Liverpool FC U21|Forvet|2008|England|10
-Moïse Bombito|OGC Nice|Defans|2000|Canada|10
-Valentin Atangana|Al-Ahli SFC|Orta saha|2005|France|10
 Stephen Eustaquio|Porto|Orta saha|1996|Canada|10
-Reda Belahyane|SS Lazio|Orta saha|2004|Morocco|10
+Willem Geubbels|Paris|Forvet|2001|France|10
+Dani Ceballos|Real Madrid|Orta saha|1996|Spain|10
+Caleb Okoli|Leicester City|Defans|2001|Italy|10
+Maximilian Eggestein|Freiburg|Orta saha|1996|Germany|10
+Moïse Bombito|OGC Nice|Defans|2000|Canada|10
 Mathis Amougou|RC Strasbourg Alsace|Orta saha|2006|France|10
-Mario Pasalić|Atalanta BC|Orta saha|1995|Croatia|10
+Rio Ngumoha|Liverpool FC U21|Forvet|2008|England|10
+Morgan Whittaker|Middlesbrough|Forvet|2001|England|10
 Abakar Sylla|RC Strasbourg Alsace|Defans|2002|Cote d'Ivoire|10
+Reda Belahyane|SS Lazio|Orta saha|2004|Morocco|10
+Mario Pasalić|Atalanta BC|Orta saha|1995|Croatia|10
+Valentin Atangana|Al-Ahli SFC|Orta saha|2005|France|10
+Salvatore Esposito|Spezia Calcio|Orta saha|2000|Italy|10
+Carlos Vicente|Deportivo Alavés|Forvet|1999|Spain|10
+Stephy Mavididi|Leicester City|Forvet|1998|England|10
 André Almeida|Valencia|Orta saha|2000|Portugal|10
-Mads Bidstrup|Red Bull Salzburg|Orta saha|2001|Denmark|10
-Pavel Sulc|Olympique Lyon|Orta saha|2000|Czech Republic|10
 Antonio Blanco|Deportivo Alavés|Orta saha|2000|Spain|10
+Pavel Sulc|Olympique Lyon|Orta saha|2000|Czech Republic|10
 Victor Nelsson|Hellas Verona|Defans|1998|Denmark|10
 Zuriko Davitashvili|Saint-Étienne|Forvet|2001|Georgia|10
+Diego Coppola|Brighton & Hove Albion|Defans|2003|Italy|10
+Alistair Johnston|Celtic|Defans|1998|Canada|10
 Saïd Benrahma|NEOM|Forvet|1995|Algeria|10
 David Brooks|Bournemouth|Forvet|1997|Wales|10
 Maurits Kjærgaard|Red Bull Salzburg|Orta saha|2003|Denmark|10
-Enzo Barrenechea|SL Benfica|Orta saha|2001|Argentina|10
-Diego Coppola|Brighton & Hove Albion|Defans|2003|Italy|10
-Alistair Johnston|Celtic|Defans|1998|Canada|10
-Josha Vagnoman|VfB Stuttgart|Defans|2000|Germany|10
 Seko Fofana|Stade Rennais|Orta saha|1995|Cote d'Ivoire|10
 Nasser Djiga|Rangers|Defans|2002|Burkina Faso|10
-Ryan Christie|Bournemouth|Orta saha|1995|Scotland|10
-Kasper Høgh|FK Bodø/Glimt|Forvet|2000|Denmark|10
-Kiliann Sildillia|PSV Eindhoven|Defans|2002|France|10
-Warren Bondo|US Cremonese|Orta saha|2003|France|10
-Arnau Martínez|Girona|Defans|2003|Spain|10
+Josha Vagnoman|VfB Stuttgart|Defans|2000|Germany|10
+Patrick Osterhage|Freiburg|Orta saha|2000|Germany|10
 Bénie Traoré|Basel 1893|Forvet|2002|Cote d'Ivoire|10
-Félix Lemaréchal|RC Strasbourg Alsace|Orta saha|2003|France|10
-Tom Cannon|Sheffield United|Forvet|2002|Ireland|10
-Salvatore Esposito|Spezia Calcio|Orta saha|2000|Italy|10
-Sofiane Diop|OGC Nice|Forvet|2000|Morocco|10
-Devyne Rensch|Roma|Defans|2003|Netherlands|10
-Jérémie Boga|OGC Nice|Forvet|1997|Cote d'Ivoire|10
-Lucas Perri|Leeds United|Kaleci|1997|Brazil|10
-Ayoze Pérez|Villarreal|Forvet|1993|Spain|10
-Enes Ünal|Bournemouth|Forvet|1997|Türkiye|10
-Tommy Doyle|Birmingham City|Orta saha|2001|England|10
+Tom Rothe|1.FC Union Berlin|Defans|2004|Germany|10
+Batista Mendy|Sevilla|Orta saha|2000|France|10
 Matteo Politano|Napoli|Forvet|1993|Italy|10
-Fred|Fenerbahce|Orta saha|1993|Brazil|10
 Piotr Zieliński|Inter Milan|Orta saha|1994|Poland|10
 Javi Puado|RCD Espanyol Barcelona|Forvet|1998|Spain|10
-Batista Mendy|Sevilla|Orta saha|2000|France|10
-Philip Billing|Midtjylland|Orta saha|1996|Denmark|10
-Josh Maja|West Bromwich Albion|Forvet|1998|Nigeria|10
-Ángel Correa|Tigres UANL|Forvet|1995|Argentina|10
-Tom Fellows|Southampton|Forvet|2003|England|10
-Jean Lucas|Esporte Clube Bahia|Orta saha|1998|Brazil|10
-Saúl Coco|Torino|Defans|1999|Equatorial Guinea|10
-Joe Rodon|Leeds United|Defans|1997|Wales|10
-Mika Mármol|UD Las Palmas|Defans|2001|Spain|10
+Fred|Fenerbahce|Orta saha|1993|Brazil|10
+Arnau Martínez|Girona|Defans|2003|Spain|10
+Ernest Muci|Trabzonspor|Orta saha|2001|Albania|10
+Jérémie Boga|OGC Nice|Forvet|1997|Cote d'Ivoire|10
 Miguel Almirón|Atlanta United|Forvet|1994|Paraguay|10
+Tommy Doyle|Birmingham City|Orta saha|2001|England|10
 Jefferson Lerma|Crystal Palace|Orta saha|1994|Colombia|10
-Matheus França|Clube de Regatas Vasco da Gama|Orta saha|2004|Brazil|10
-Hirving Lozano|San Diego|Forvet|1995|Mexico|10
-Artem Bondarenko|Shakhtar Donetsk|Orta saha|2000|Ukraine|10
-Anthony Rouault|Stade Rennais|Defans|2001|France|10
-Zeno Van Den Bosch|Royal Antwerp|Defans|2003|Belgium|10
-Santiago Bueno|Wolverhampton Wanderers|Defans|1998|Uruguay|10
-Jacopo Fazzini|ACF Fiorentina|Orta saha|2003|Italy|10
-Manu Silva|SL Benfica|Orta saha|2001|Portugal|10
-Fabrício Bruno|Cruzeiro Esporte Clube|Defans|1996|Brazil|10
-Tom Rothe|1.FC Union Berlin|Defans|2004|Germany|10
+Josh Maja|West Bromwich Albion|Forvet|1998|Nigeria|10
+Philip Billing|Midtjylland|Orta saha|1996|Denmark|10
 Guido Rodríguez|West Ham United|Orta saha|1994|Argentina|10
 Roland Sallai|Galatasaray|Defans|1997|Hungary|10
-Stephy Mavididi|Leicester City|Forvet|1998|England|10
-Carlos Vicente|Deportivo Alavés|Forvet|1999|Spain|10
+Sofiane Diop|OGC Nice|Forvet|2000|Morocco|10
+Lucas Perri|Leeds United|Kaleci|1997|Brazil|10
+Devyne Rensch|Roma|Defans|2003|Netherlands|10
+Mika Mármol|UD Las Palmas|Defans|2001|Spain|10
+Tom Fellows|Southampton|Forvet|2003|England|10
+Hirving Lozano|San Diego|Forvet|1995|Mexico|10
+Joe Rodon|Leeds United|Defans|1997|Wales|10
+Shea Charles|Southampton|Orta saha|2003|Northern Ireland|10
+Matheus França|Clube de Regatas Vasco da Gama|Orta saha|2004|Brazil|10
+Saúl Coco|Torino|Defans|1999|Equatorial Guinea|10
+Artem Bondarenko|Shakhtar Donetsk|Orta saha|2000|Ukraine|10
+Ángel Correa|Tigres UANL|Forvet|1995|Argentina|10
+Jean Lucas|Esporte Clube Bahia|Orta saha|1998|Brazil|10
+Santiago Bueno|Wolverhampton Wanderers|Defans|1998|Uruguay|10
+Fabrício Bruno|Cruzeiro Esporte Clube|Defans|1996|Brazil|10
+Manu Silva|SL Benfica|Orta saha|2001|Portugal|10
+Anthony Rouault|Stade Rennais|Defans|2001|France|10
+Jacopo Fazzini|ACF Fiorentina|Orta saha|2003|Italy|10
+Gabriel Pec|Los Angeles Galaxy|Forvet|2001|Brazil|10
+Tom Cannon|Sheffield United|Forvet|2002|Ireland|10
+Zeno Van Den Bosch|Royal Antwerp|Defans|2003|Belgium|10
+Kasper Høgh|FK Bodø/Glimt|Forvet|2000|Denmark|10
+Enzo Barrenechea|SL Benfica|Orta saha|2001|Argentina|10
+Kiliann Sildillia|PSV Eindhoven|Defans|2002|France|10
+Félix Lemaréchal|RC Strasbourg Alsace|Orta saha|2003|France|10
+Mads Bidstrup|Red Bull Salzburg|Orta saha|2001|Denmark|10
+Ayoze Pérez|Villarreal|Forvet|1993|Spain|10
+Enes Ünal|Bournemouth|Forvet|1997|Türkiye|10
 Samuel Iling-Junior|West Bromwich Albion|Forvet|2003|England|10
-Ernest Muci|Trabzonspor|Orta saha|2001|Albania|10
-In-beom Hwang|Feyenoord Rotterdam|Orta saha|1996|Korea, South|10
 Peer Koopmeiners|AZ Alkmaar|Orta saha|2000|Netherlands|10
 Marin Pongracic|ACF Fiorentina|Defans|1997|Croatia|10
+Talisca|Fenerbahce|Orta saha|1994|Brazil|10
 Joe Scally|Borussia Mönchengladbach|Defans|2002|United States|10
 Ao Tanaka|Leeds United|Orta saha|1998|Japan|10
 David Carmo|Real Oviedo|Defans|1999|Angola|10
-Gabriel Pec|Los Angeles Galaxy|Forvet|2001|Brazil|10
-Oliver Skipp|Leicester City|Orta saha|2000|England|10
-Dennis Man|PSV Eindhoven|Forvet|1998|Romania|10
-Alexis Vega|Deportivo Toluca|Forvet|1997|Mexico|10
-Aaron Ramsey|Leicester City|Orta saha|2003|England|10
-Konstantinos Tzolakis|Olympiacos Piraeus|Kaleci|2002|Greece|10
-Lilian Brassier|Stade Rennais|Defans|1999|France|10
 Anastasios Douvikas|Como 1907|Forvet|1999|Greece|10
+In-beom Hwang|Feyenoord Rotterdam|Orta saha|1996|Korea, South|10
+Nnamdi Collins|Eintracht Frankfurt|Defans|2004|Germany|10
 Sergi Cardona|Villarreal|Defans|1999|Spain|10
 Marlon Gomes|Shakhtar Donetsk|Orta saha|2003|Brazil|10
-Milan van Ewijk|Coventry City|Defans|2000|Netherlands|10
+Alberto Costa|Porto|Defans|2003|Portugal|10
+Dennis Man|PSV Eindhoven|Forvet|1998|Romania|10
+Oliver Skipp|Leicester City|Orta saha|2000|England|10
+César Tárrega|Valencia|Defans|2002|Spain|10
+Arthur Cabral|Botafogo de Futebol e Regatas|Forvet|1998|Brazil|10
 Hugo Souza|Sport Club Corinthians Paulista|Kaleci|1999|Brazil|10
+Milan van Ewijk|Coventry City|Defans|2000|Netherlands|10
 Aaron Hickey|Brentford|Defans|2002|Scotland|10
 Azzedine Ounahi|Girona|Orta saha|2000|Morocco|10
-Yuito Suzuki|Freiburg|Orta saha|2001|Japan|10
-Kepa Arrizabalaga|Arsenal|Kaleci|1994|Spain|10
 Charlie Cresswell|Toulouse|Defans|2002|England|10
 Loum Tchaouna|Burnley|Forvet|2003|France|10
-Ruben Loftus-Cheek|Milan|Orta saha|1996|England|10
-Shea Charles|Southampton|Orta saha|2003|Northern Ireland|10
-Marcelo Brozović|Al-Nassr|Orta saha|1992|Croatia|10
-Raheem Sterling|Chelsea|Forvet|1994|England|10
-Emerson|Olympique Marseille|Defans|1994|Italy|10
-Tyrique George|Chelsea|Forvet|2006|England|10
-Arthur Cabral|Botafogo de Futebol e Regatas|Forvet|1998|Brazil|10
-Nnamdi Collins|Eintracht Frankfurt|Defans|2004|Germany|10
+Yuito Suzuki|Freiburg|Orta saha|2001|Japan|10
+Kepa Arrizabalaga|Arsenal|Kaleci|1994|Spain|10
 Wouter Goes|AZ Alkmaar|Defans|2004|Netherlands|10
-Xaver Schlager|RB Leipzig|Orta saha|1997|Austria|10
 Leon Avdullahu|TSG 1899 Hoffenheim|Orta saha|2004|Kosovo|10
 Beñat Turrientes|Real Sociedad|Orta saha|2002|Spain|10
-Toni Fruk|HNK Rijeka|Orta saha|2001|Croatia|10
-Talisca|Fenerbahce|Orta saha|1994|Brazil|10
 João Mário|Juventus|Orta saha|2000|Portugal|10
+Xaver Schlager|RB Leipzig|Orta saha|1997|Austria|10
+Aaron Ramsey|Leicester City|Orta saha|2003|England|10
+Warren Bondo|US Cremonese|Orta saha|2003|France|10
+Lilian Brassier|Stade Rennais|Defans|1999|France|10
+Ryan Christie|Bournemouth|Orta saha|1995|Scotland|10
+Emerson|Olympique Marseille|Defans|1994|Italy|10
+Konstantinos Tzolakis|Olympiacos Piraeus|Kaleci|2002|Greece|10
 Daniel Maldini|Atalanta BC|Orta saha|2001|Italy|10
-Patrick Osterhage|Freiburg|Orta saha|2000|Germany|10
-Caleb Okoli|Leicester City|Defans|2001|Italy|10
-Willem Geubbels|Paris|Forvet|2001|France|10
-Youssoufa Moukoko|Copenhagen|Forvet|2004|Germany|10
-Dani Ceballos|Real Madrid|Orta saha|1996|Spain|10
-Alberto Costa|Porto|Defans|2003|Portugal|10
-Samuel Chukwueze|Fulham|Forvet|1999|Nigeria|10
-Nicolas Raskin|Rangers|Orta saha|2001|Belgium|10
-Jefferson Savarino|Botafogo de Futebol e Regatas|Orta saha|1996|Venezuela|10
+Tyrique George|Chelsea|Forvet|2006|England|10
 Sammie Szmodics|Ipswich Town|Orta saha|1995|Ireland|10
+Raheem Sterling|Chelsea|Forvet|1994|England|10
+Ruben Loftus-Cheek|Milan|Orta saha|1996|England|10
 Mika Godts|Ajax Amsterdam|Forvet|2005|Belgium|10
 Kosta Nedeljkovic|RB Leipzig|Defans|2005|Serbia|10
+Luiz Júnior|Villarreal|Kaleci|2001|Brazil|10
+Leo Østigård|Genoa CFC|Defans|1999|Norway|10
+Nordi Mukiele|Sunderland|Defans|1997|France|10
+Amir Murillo|Olympique Marseille|Defans|1996|Panama|10
+Jefferson Savarino|Botafogo de Futebol e Regatas|Orta saha|1996|Venezuela|10
+Marcelo Brozović|Al-Nassr|Orta saha|1992|Croatia|10
+Nicolas Raskin|Rangers|Orta saha|2001|Belgium|10
+Mateo Cassierra|Zenit St. Petersburg|Forvet|1997|Colombia|10
+Alexis Vega|Deportivo Toluca|Forvet|1997|Mexico|10
+Toni Fruk|HNK Rijeka|Orta saha|2001|Croatia|10
 Kurt Zouma|CFR Cluj|Defans|1994|France|10
 Mark Flekken|Bayer 04 Leverkusen|Kaleci|1993|Netherlands|10
-César Tárrega|Valencia|Defans|2002|Spain|10
-Luiz Júnior|Villarreal|Kaleci|2001|Brazil|10
+Youssoufa Moukoko|Copenhagen|Forvet|2004|Germany|10
+Samuel Chukwueze|Fulham|Forvet|1999|Nigeria|10
 Kendry Páez|RC Strasbourg Alsace|Orta saha|2007|Ecuador|10
 Jérémy Jacquet|Stade Rennais|Defans|2005|France|10
 Lucas Digne|Aston Villa|Defans|1993|France|10
@@ -46146,242 +46145,242 @@ Chris Wood|Nottingham Forest|Forvet|1991|New Zealand|10
 Andrea Colpani|Monza|Orta saha|1999|Italy|9.5
 Uğurcan Çakır|Galatasaray|Kaleci|1996|Türkiye|9.5
 Diego Carlos|Como 1907|Defans|1993|Brazil|9.5
-Farès Chaïbi|Eintracht Frankfurt|Orta saha|2002|Algeria|9
+Lorran|Pisa Sporting|Orta saha|2006|Brazil|9
 Alphonse Areola|West Ham United|Kaleci|1993|France|9
 Mauro Icardi|Galatasaray|Forvet|1993|Argentina|9
-Álvaro Fidalgo|América|Orta saha|1997|Spain|9
-Lorran|Pisa Sporting|Orta saha|2006|Brazil|9
-Rafa Silva|Besiktas|Forvet|1993|Portugal|9
 Finn Dahmen|Augsburg|Kaleci|1998|Germany|9
-Natan|Real Betis Balompié|Defans|2001|Brazil|9
-Kieran Tierney|Celtic|Defans|1997|Scotland|9
-Dominik Kotarski|Copenhagen|Kaleci|2000|Croatia|9
-Hugo Cuypers|Chicago Fire|Forvet|1997|Belgium|9
-Valentin Rongier|Stade Rennais|Orta saha|1994|France|9
-Pepelu|Valencia|Orta saha|1998|Spain|9
-Elia Caprile|Cagliari Calcio|Kaleci|2001|Italy|9
-Mahdi Camara|Stade Rennais|Orta saha|1998|France|9
-Mahamadou Doumbia|Al-Ittihad|Orta saha|2004|Mali|9
-Stefan Bajcetic|Liverpool|Orta saha|2004|Spain|9
+Álvaro Fidalgo|América|Orta saha|1997|Spain|9
+Rafa Silva|Besiktas|Forvet|1993|Portugal|9
 José Gayà|Valencia|Defans|1995|Spain|9
+Valentin Rongier|Stade Rennais|Orta saha|1994|France|9
+Hugo Cuypers|Chicago Fire|Forvet|1997|Belgium|9
+Mahamadou Doumbia|Al-Ittihad|Orta saha|2004|Mali|9
+Kieran Tierney|Celtic|Defans|1997|Scotland|9
+Elia Caprile|Cagliari Calcio|Kaleci|2001|Italy|9
+Dominik Kotarski|Copenhagen|Kaleci|2000|Croatia|9
+Natan|Real Betis Balompié|Defans|2001|Brazil|9
+Pepelu|Valencia|Orta saha|1998|Spain|9
+Mahdi Camara|Stade Rennais|Orta saha|1998|France|9
+Stefan Bajcetic|Liverpool|Orta saha|2004|Spain|9
+Farès Chaïbi|Eintracht Frankfurt|Orta saha|2002|Algeria|9
 Bazoumana Touré|TSG 1899 Hoffenheim|Forvet|2006|Cote d'Ivoire|9
-Senne Lynen|SV Werder Bremen|Orta saha|1999|Belgium|9
 Ridle Baku|RB Leipzig|Defans|1998|Germany|9
-Álex Berenguer|Athletic Bilbao|Forvet|1995|Spain|9
-Nélson Semedo|Fenerbahce|Defans|1993|Portugal|9
 Gavin Bazunu|Southampton|Kaleci|2002|Ireland|9
 Tsuyoshi Watanabe|Feyenoord Rotterdam|Defans|1997|Japan|9
+Gorka Guruzeta|Athletic Bilbao|Forvet|1996|Spain|9
 Arsen Zakharyan|Real Sociedad|Orta saha|2003|Russia|9
-Strahinja Erakovic|Zenit St. Petersburg|Defans|2001|Serbia|9
-Marvin Keller|BSC Young Boys|Kaleci|2002|Switzerland|9
-Kyogo Furuhashi|Birmingham City|Forvet|1995|Japan|9
+Nuno Santos|Sporting CP|Defans|1995|Portugal|9
+Jan Bednarek|Porto|Defans|1996|Poland|9
 Jordan Teze|Monaco|Defans|1999|Netherlands|9
 Tommaso Pobega|Bologna FC 1909|Orta saha|1999|Italy|9
-Jan Bednarek|Porto|Defans|1996|Poland|9
+Kyogo Furuhashi|Birmingham City|Forvet|1995|Japan|9
+Marvin Keller|BSC Young Boys|Kaleci|2002|Switzerland|9
+Strahinja Erakovic|Zenit St. Petersburg|Defans|2001|Serbia|9
+Álex Berenguer|Athletic Bilbao|Forvet|1995|Spain|9
+Senne Lynen|SV Werder Bremen|Orta saha|1999|Belgium|9
 Léo Pereira|CR Flamengo|Defans|1996|Brazil|9
-Nuno Santos|Sporting CP|Defans|1995|Portugal|9
-Gorka Guruzeta|Athletic Bilbao|Forvet|1996|Spain|9
-Tim Iroegbunam|Everton|Orta saha|2003|England|9
+Nélson Semedo|Fenerbahce|Defans|1993|Portugal|9
+Patson Daka|Leicester City|Forvet|1998|Zambia|9
 Michael Cooper|Sheffield United|Kaleci|1999|England|9
-Juan Cabal|Juventus|Defans|2001|Colombia|9
-Emerson Royal|CR Flamengo|Defans|1999|Brazil|9
-Sven Mijnans|AZ Alkmaar|Orta saha|2000|Netherlands|9
-Abdallah Sima|RC Lens|Forvet|2001|Senegal|9
 Adama Traoré|Fulham|Forvet|1996|Spain|9
+Emerson Royal|CR Flamengo|Defans|1999|Brazil|9
+Juan Cabal|Juventus|Defans|2001|Colombia|9
+Memphis Depay|Sport Club Corinthians Paulista|Forvet|1994|Netherlands|9
+Mathias Delorge|KAA Gent|Orta saha|2004|Belgium|9
+Abdallah Sima|RC Lens|Forvet|2001|Senegal|9
 Senne Lammens|Manchester United|Kaleci|2002|Belgium|9
 Lorenzo Pellegrini|Roma|Orta saha|1996|Italy|9
 Ivan Oblyakov|CSKA Moscow|Orta saha|1998|Russia|9
 Aleksey Miranchuk|Atlanta United|Orta saha|1995|Russia|9
 Jayden Bogle|Leeds United|Defans|2000|England|9
-Patson Daka|Leicester City|Forvet|1998|Zambia|9
-David Møller Wolfe|Wolverhampton Wanderers|Defans|2002|Norway|9
+Tim Iroegbunam|Everton|Orta saha|2003|England|9
 Jaidon Anthony|Burnley|Forvet|1999|England|9
+David Møller Wolfe|Wolverhampton Wanderers|Defans|2002|Norway|9
 Christian|Cruzeiro Esporte Clube|Orta saha|2000|Brazil|9
 Ben Cabango|Swansea City|Defans|2000|Wales|9
+Bradley Locko|Stade Brestois 29|Defans|2002|France|9
+William Gomes|Porto|Forvet|2006|Brazil|9
+Jhon Jhon|Red Bull Bragantino|Orta saha|2002|Brazil|9
+Robert Andrich|Bayer 04 Leverkusen|Orta saha|1994|Germany|9
 Alidu Seidu|Stade Rennais|Defans|2000|Ghana|9
 Jaouen Hadjam|BSC Young Boys|Defans|2003|Algeria|9
 Kristian Thorstvedt|US Sassuolo|Orta saha|1999|Norway|9
 Souffian El Karouani|Utrecht|Defans|2000|Morocco|9
-Jhon Jhon|Red Bull Bragantino|Orta saha|2002|Brazil|9
-Bradley Locko|Stade Brestois 29|Defans|2002|France|9
-Alexandre Penetra|AZ Alkmaar|Defans|2001|Portugal|9
-Robert Andrich|Bayer 04 Leverkusen|Orta saha|1994|Germany|9
 Armel Bella-Kotchap|Hellas Verona|Defans|2001|Germany|9
-William Gomes|Porto|Forvet|2006|Brazil|9
+Douglas Santos|Zenit St. Petersburg|Defans|1994|Brazil|9
 Nicolò Tresoldi|Brugge KV|Forvet|2004|Germany|9
+Sven Mijnans|AZ Alkmaar|Orta saha|2000|Netherlands|9
 Dominik Livakovic|Girona|Kaleci|1995|Croatia|9
-Memphis Depay|Sport Club Corinthians Paulista|Forvet|1994|Netherlands|9
-Mathias Delorge|KAA Gent|Orta saha|2004|Belgium|9
 Róger Guedes|Al-Rayyan|Forvet|1996|Brazil|9
+Ismaël Koné|US Sassuolo|Orta saha|2002|Canada|9
 James Tarkowski|Everton|Defans|1992|England|9
 Harry Winks|Leicester City|Orta saha|1996|England|9
-Ismaël Koné|US Sassuolo|Orta saha|2002|Canada|9
-Douglas Santos|Zenit St. Petersburg|Defans|1994|Brazil|9
 Lorenz Assignon|VfB Stuttgart|Defans|2000|France|9
+Alexandre Penetra|AZ Alkmaar|Defans|2001|Portugal|9
 Hans Nicolussi Caviglia|ACF Fiorentina|Orta saha|2000|Italy|8.5
-Sebastiano Esposito|Cagliari Calcio|Forvet|2002|Italy|8.5
+Krzysztof Piatek|Al-Duhail|Forvet|1995|Poland|8.5
 Houssem Aouar|Al-Ittihad|Orta saha|1998|Algeria|8.5
 Sandi Lovrić|Udinese Calcio|Orta saha|1998|Slovenia|8.5
-Krzysztof Piatek|Al-Duhail|Forvet|1995|Poland|8.5
+Sebastiano Esposito|Cagliari Calcio|Forvet|2002|Italy|8.5
 Julien Duranville|Borussia Dortmund|Forvet|2006|Belgium|8.5
 Niccolò Fortini|ACF Fiorentina|Defans|2006|Italy|8.5
 Nicolò Cambiaghi|Bologna FC 1909|Forvet|2000|Italy|8.5
 Diego Rossi|Columbus Crew|Orta saha|1998|Uruguay|8.5
 Amir Richardson|ACF Fiorentina|Orta saha|2002|Morocco|8.5
-Keito Nakamura|Stade Reims|Forvet|2000|Japan|8
-Maximilian Wöber|SV Werder Bremen|Defans|1998|Austria|8
-Luis Suárez|Sporting CP|Forvet|1997|Colombia|8
-Alberto Dossena|Como 1907|Defans|1998|Italy|8
-Albert Sambi Lokonga|Hamburger SV|Orta saha|1999|Belgium|8
-Lennon Miller|Udinese Calcio|Orta saha|2006|Scotland|8
-Altay Bayındır|Manchester United|Kaleci|1998|Türkiye|8
-Luis Chávez|Dynamo Moscow|Orta saha|1996|Mexico|8
-Jota|Celtic|Forvet|1999|Portugal|8
-Tyrell Malacia|Manchester United|Defans|1999|Netherlands|8
-Alessandro Circati|Parma Calcio 1913|Defans|2003|Australia|8
-Ruben van Bommel|PSV Eindhoven|Forvet|2004|Netherlands|8
-Junior Firpo|Real Betis Balompié|Defans|1996|Dominican Republic|8
-Darío Osorio|Midtjylland|Forvet|2004|Chile|8
-Pablo Maia|São Paulo Futebol Clube|Orta saha|2002|Brazil|8
-Erick Pulga|Esporte Clube Bahia|Forvet|2000|Brazil|8
-Omar Alderete|Sunderland|Defans|1996|Paraguay|8
-Pablo Rosario|Porto|Orta saha|1997|Dominican Republic|8
-Jon Martín|Real Sociedad|Defans|2006|Spain|8
+Samson Baidoo|RC Lens|Defans|2004|Austria|8
 Saba Goglichidze|Udinese Calcio|Defans|2004|Georgia|8
+Alessandro Circati|Parma Calcio 1913|Defans|2003|Australia|8
+Timi Max Elsnik|Red Star Belgrade|Orta saha|1998|Slovenia|8
+Darío Osorio|Midtjylland|Forvet|2004|Chile|8
+Junior Firpo|Real Betis Balompié|Defans|1996|Dominican Republic|8
+Luis Suárez|Sporting CP|Forvet|1997|Colombia|8
+Omar Alderete|Sunderland|Defans|1996|Paraguay|8
+Agustín Rossi|CR Flamengo|Kaleci|1995|Argentina|8
+Luis Chávez|Dynamo Moscow|Orta saha|1996|Mexico|8
+Tyrell Malacia|Manchester United|Defans|1999|Netherlands|8
 Pablo Marín|Real Sociedad|Orta saha|2003|Spain|8
-Joaquin Seys|Brugge KV|Defans|2005|Belgium|8
+Lennon Miller|Udinese Calcio|Orta saha|2006|Scotland|8
+Maarten Vandevoordt|RB Leipzig|Kaleci|2002|Belgium|8
 Diego Luna|Real Salt Lake City|Orta saha|2003|United States|8
+Jon Martín|Real Sociedad|Defans|2006|Spain|8
+Erick Pulga|Esporte Clube Bahia|Forvet|2000|Brazil|8
+Jota|Celtic|Forvet|1999|Portugal|8
+Pablo Maia|São Paulo Futebol Clube|Orta saha|2002|Brazil|8
+Ruben van Bommel|PSV Eindhoven|Forvet|2004|Netherlands|8
+Pablo Rosario|Porto|Orta saha|1997|Dominican Republic|8
+Joaquin Seys|Brugge KV|Defans|2005|Belgium|8
 Julio Soler|Bournemouth|Defans|2005|Argentina|8
 Moussa Dembélé|Al-Ettifaq|Forvet|1996|France|8
 Kiril Despodov|PAOK Thessaloniki|Forvet|1996|Bulgaria|8
-Josh Acheampong|Chelsea|Defans|2006|England|8
+Paulo Dybala|Roma|Forvet|1993|Argentina|8
 Gabriel Moscardo|Braga|Orta saha|2005|Brazil|8
 Ibrahima Sory Bangoura|KRC Genk|Orta saha|2004|Guinea|8
+Josh Acheampong|Chelsea|Defans|2006|England|8
 Daniel Carvajal|Real Madrid|Defans|1992|Spain|8
-Michal Sadílek|Slavia Prague|Orta saha|1999|Czech Republic|8
-Nikola Vlašić|Torino|Orta saha|1997|Croatia|8
-Viktor Johansson|Stoke City|Kaleci|1998|Sweden|8
-Robin Gosens|ACF Fiorentina|Defans|1994|Germany|8
-Dmitriy Barinov|Lokomotiv Moscow|Orta saha|1996|Russia|8
-Maxwel Cornet|Genoa CFC|Forvet|1996|Cote d'Ivoire|8
-Danil Glebov|Dynamo Moscow|Orta saha|1999|Russia|8
-Lucas Gourna-Douath|Red Bull Salzburg|Orta saha|2003|France|8
-Tyrese Campbell|Sheffield United|Forvet|1999|England|8
-Timi Max Elsnik|Red Star Belgrade|Orta saha|1998|Slovenia|8
-Azor Matusiwa|Ipswich Town|Orta saha|1998|Netherlands|8
-Oleksandr Zubkov|Trabzonspor|Forvet|1996|Ukraine|8
-Diego Costa|Krasnodar|Defans|1999|Brazil|8
-Georgios Vagiannidis|Sporting CP|Defans|2001|Greece|8
+Gabriel Brazão|Santos|Kaleci|2000|Brazil|8
 Sergio Arribas|UD Almería|Orta saha|2001|Spain|8
-Guilherme Arana|Clube Atlético Mineiro|Defans|1997|Brazil|8
-William Bøving|1.FSV Mainz 05|Forvet|2003|Denmark|8
+Georgios Vagiannidis|Sporting CP|Defans|2001|Greece|8
+Diego Costa|Krasnodar|Defans|1999|Brazil|8
+Maxwel Cornet|Genoa CFC|Forvet|1996|Cote d'Ivoire|8
+Dmitriy Barinov|Lokomotiv Moscow|Orta saha|1996|Russia|8
+Robin Gosens|ACF Fiorentina|Defans|1994|Germany|8
+Tyrese Campbell|Sheffield United|Forvet|1999|England|8
+Ferran Jutglà|Celta de Vigo|Forvet|1999|Spain|8
+Oleksandr Zubkov|Trabzonspor|Forvet|1996|Ukraine|8
 Iñaki Peña|Elche|Kaleci|1999|Spain|8
-Amine Harit|Basaksehir FK|Orta saha|1997|Morocco|8
+Lucas Gourna-Douath|Red Bull Salzburg|Orta saha|2003|France|8
+Thomas Beelen|Feyenoord Rotterdam|Defans|2001|Netherlands|8
+William Bøving|1.FSV Mainz 05|Forvet|2003|Denmark|8
 Gaëtan Perrin|Krasnodar|Forvet|1996|France|8
-Ferreirinha|São Paulo Futebol Clube|Forvet|1997|Brazil|8
-Daniil Fomin|Dynamo Moscow|Orta saha|1997|Russia|8
-Maarten Vandevoordt|RB Leipzig|Kaleci|2002|Belgium|8
+Danil Glebov|Dynamo Moscow|Orta saha|1999|Russia|8
+Azor Matusiwa|Ipswich Town|Orta saha|1998|Netherlands|8
+Maximilian Wöber|SV Werder Bremen|Defans|1998|Austria|8
+Fran Beltrán|Celta de Vigo|Orta saha|1999|Spain|8
+Keito Nakamura|Stade Reims|Forvet|2000|Japan|8
+Sikou Niakaté|Braga|Defans|1999|Mali|8
 Felix Agu|SV Werder Bremen|Defans|1999|Nigeria|8
-Igor Diveev|CSKA Moscow|Defans|1999|Russia|8
+Santi Comesaña|Villarreal|Orta saha|1996|Spain|8
 Fisnik Asllani|TSG 1899 Hoffenheim|Forvet|2002|Kosovo|8
-Cyril Ngonge|Torino|Forvet|2000|Belgium|8
+Daniil Fomin|Dynamo Moscow|Orta saha|1997|Russia|8
+Igor Diveev|CSKA Moscow|Defans|1999|Russia|8
 Haji Wright|Coventry City|Forvet|1998|United States|8
+Cyril Ngonge|Torino|Forvet|2000|Belgium|8
+Guilherme Arana|Clube Atlético Mineiro|Defans|1997|Brazil|8
 Santiago Sosa|Racing|Defans|1999|Argentina|8
 Eiran Cashin|Birmingham City|Defans|2001|Ireland|8
-Thomas Beelen|Feyenoord Rotterdam|Defans|2001|Netherlands|8
-Fran Beltrán|Celta de Vigo|Orta saha|1999|Spain|8
-Sikou Niakaté|Braga|Defans|1999|Mali|8
 Soumaïla Coulibaly|RC Strasbourg Alsace|Defans|2003|France|8
-Luciano Juba|Esporte Clube Bahia|Defans|1999|Brazil|8
+Ferreirinha|São Paulo Futebol Clube|Forvet|1997|Brazil|8
 Youssef Chermiti|Rangers|Forvet|2004|Portugal|8
-Samson Baidoo|RC Lens|Defans|2004|Austria|8
+Luciano Juba|Esporte Clube Bahia|Defans|1999|Brazil|8
+Alberto Dossena|Como 1907|Defans|1998|Italy|8
+Albert Sambi Lokonga|Hamburger SV|Orta saha|1999|Belgium|8
+Amine Harit|Basaksehir FK|Orta saha|1997|Morocco|8
 Moatasem Al-Musrati|Hellas Verona|Orta saha|1996|Libya|8
-Santi Comesaña|Villarreal|Orta saha|1996|Spain|8
 Stefan Ortega|Manchester City|Kaleci|1992|Germany|8
 Marcel Sabitzer|Borussia Dortmund|Orta saha|1994|Austria|8
-Agustín Rossi|CR Flamengo|Kaleci|1995|Argentina|8
-Nick Pope|Newcastle United|Kaleci|1992|England|8
-Wataru Endo|Liverpool|Orta saha|1993|Japan|8
-Kévin Danois|AJ Auxerre|Orta saha|2004|France|8
+Altay Bayındır|Manchester United|Kaleci|1998|Türkiye|8
 Niklas Süle|Borussia Dortmund|Defans|1995|Germany|8
-Lukas Klostermann|RB Leipzig|Defans|1996|Germany|8
+Bertrand Traoré|Sunderland|Forvet|1995|Burkina Faso|8
+Yoann Cathline|Utrecht|Forvet|2002|France|8
+Nick Pope|Newcastle United|Kaleci|1992|England|8
+Victor Lindelöf|Aston Villa|Defans|1994|Sweden|8
+Akram Afif|Al-Sadd|Forvet|1996|Qatar|8
 Kevin Castaño|CA River Plate|Orta saha|2000|Colombia|8
 Jackson Tchatchoua|Wolverhampton Wanderers|Defans|2001|Cameroon|8
 Paxten Aaronson|Colorado Rapids|Orta saha|2003|United States|8
-Yoann Cathline|Utrecht|Forvet|2002|France|8
-Chemsdine Talbi|Sunderland|Forvet|2005|Morocco|8
-Victor Lindelöf|Aston Villa|Defans|1994|Sweden|8
-Ferran Jutglà|Celta de Vigo|Forvet|1999|Spain|8
+Kévin Danois|AJ Auxerre|Orta saha|2004|France|8
+Aleksandr Chernikov|Krasnodar|Orta saha|2000|Russia|8
 Eren Dinkçi|Freiburg|Forvet|2001|Türkiye|8
-Bertrand Traoré|Sunderland|Forvet|1995|Burkina Faso|8
+Érik Lira|CD Cruz Azul|Orta saha|2000|Mexico|8
 Denis Bouanga|Los Angeles|Forvet|1994|Gabon|8
 Jacob Ondrejka|Parma Calcio 1913|Forvet|2002|Sweden|8
-Érik Lira|CD Cruz Azul|Orta saha|2000|Mexico|8
-Aleksandr Chernikov|Krasnodar|Orta saha|2000|Russia|8
-Tiago Djaló|Besiktas|Defans|2000|Portugal|8
+Viktor Johansson|Stoke City|Kaleci|1998|Sweden|8
 Mujaid Sadick|KRC Genk|Defans|2000|Spain|8
+Tiago Djaló|Besiktas|Defans|2000|Portugal|8
+Michal Sadílek|Slavia Prague|Orta saha|1999|Czech Republic|8
 Ben Johnson|Ipswich Town|Defans|2000|England|8
+Nikola Vlašić|Torino|Orta saha|1997|Croatia|8
 Andrew Omobamidele|RC Strasbourg Alsace|Defans|2002|Ireland|8
 Max Rosenfelder|Freiburg|Defans|2003|Germany|8
 Gonzalo Plata|CR Flamengo|Forvet|2000|Ecuador|8
 Ayase Ueda|Feyenoord Rotterdam|Forvet|1998|Japan|8
-Stefan Posch|Como 1907|Defans|1997|Austria|8
-Ante Crnac|Norwich City|Forvet|2003|Croatia|8
-James Ward-Prowse|West Ham United|Orta saha|1994|England|8
 Nico Elvedi|Borussia Mönchengladbach|Defans|1996|Switzerland|8
+Ante Crnac|Norwich City|Forvet|2003|Croatia|8
+Domenico Berardi|US Sassuolo|Forvet|1994|Italy|8
+James Ward-Prowse|West Ham United|Orta saha|1994|England|8
 Elias Baum|Eintracht Frankfurt|Defans|2005|Germany|8
 Caleb Wiley|Watford|Defans|2004|United States|8
-Domenico Berardi|US Sassuolo|Forvet|1994|Italy|8
 Wilmar Barrios|Zenit St. Petersburg|Orta saha|1993|Colombia|8
+Jonas Adjetey|Basel 1893|Defans|2003|Ghana|8
 Rodrigo Nestor|Esporte Clube Bahia|Orta saha|2000|Brazil|8
 Marco Brescianini|Atalanta BC|Orta saha|2000|Italy|8
-Artur|Botafogo de Futebol e Regatas|Forvet|1998|Brazil|8
+Lukas Klostermann|RB Leipzig|Defans|1996|Germany|8
 Santiago Ramos Mingo|Esporte Clube Bahia|Defans|2001|Argentina|8
-Akram Afif|Al-Sadd|Forvet|1996|Qatar|8
-Odsonne Édouard|RC Lens|Forvet|1998|France|8
-Jonas Adjetey|Basel 1893|Defans|2003|Ghana|8
-John Victor|Nottingham Forest|Kaleci|1996|Brazil|8
-Gabriel Brazão|Santos|Kaleci|2000|Brazil|8
 Mexx Meerdink|AZ Alkmaar|Forvet|2003|Netherlands|8
-Dennis Cirkin|Sunderland|Defans|2002|England|8
+Odsonne Édouard|RC Lens|Forvet|1998|France|8
+John Victor|Nottingham Forest|Kaleci|1996|Brazil|8
+Artur|Botafogo de Futebol e Regatas|Forvet|1998|Brazil|8
+Chemsdine Talbi|Sunderland|Forvet|2005|Morocco|8
+Wataru Endo|Liverpool|Orta saha|1993|Japan|8
+Djaoui Cissé|Stade Rennais|Orta saha|2004|France|8
+Stefan Posch|Como 1907|Defans|1997|Austria|8
+Eric Dier|Monaco|Defans|1994|England|8
+Riyad Mahrez|Al-Ahli SFC|Forvet|1991|Algeria|8
+Raphaël Guerreiro|Bayern Munich|Defans|1993|Portugal|8
 Johan Manzambi|Freiburg|Orta saha|2005|Switzerland|8
+Arthur Atta|Udinese Calcio|Orta saha|2003|France|8
 Alfie Gilchrist|West Bromwich Albion|Defans|2003|England|8
-Jordan James|Leicester City|Orta saha|2004|Wales|8
-Mohamed Diomandé|Rangers|Orta saha|2001|Cote d'Ivoire|8
-Lucien Agoumé|Sevilla|Orta saha|2002|France|8
-Arouna Sangante|Le Havre|Defans|2002|Senegal|8
-Kike Salas|Sevilla|Defans|2002|Spain|8
-Dan Ballard|Sunderland|Defans|1999|Northern Ireland|8
 Mirlind Daku|Rubin Kazan|Forvet|1998|Albania|8
+Dan Ballard|Sunderland|Defans|1999|Northern Ireland|8
 Marcos Antônio|São Paulo Futebol Clube|Orta saha|2000|Brazil|8
 Yann Gboho|Toulouse|Forvet|2001|France|8
-Sadio Mané|Al-Nassr|Forvet|1992|Senegal|8
-Andrija Zivkovic|PAOK Thessaloniki|Forvet|1996|Serbia|8
+Jordan James|Leicester City|Orta saha|2004|Wales|8
+Mohamed Diomandé|Rangers|Orta saha|2001|Cote d'Ivoire|8
+Dennis Cirkin|Sunderland|Defans|2002|England|8
+Lucien Agoumé|Sevilla|Orta saha|2002|France|8
 Sardar Azmoun|Shabab Al-Ahli|Forvet|1995|Iran|8
-Eric Dier|Monaco|Defans|1994|England|8
-Raphaël Guerreiro|Bayern Munich|Defans|1993|Portugal|8
-Riyad Mahrez|Al-Ahli SFC|Forvet|1991|Algeria|8
-Arthur Atta|Udinese Calcio|Orta saha|2003|France|8
-Djaoui Cissé|Stade Rennais|Orta saha|2004|France|8
+Arouna Sangante|Le Havre|Defans|2002|Senegal|8
+Sadio Mané|Al-Nassr|Forvet|1992|Senegal|8
+Kike Salas|Sevilla|Defans|2002|Spain|8
+Carlos Forbs|Brugge KV|Forvet|2004|Portugal|8
 Facundo Pellistri|Panathinaikos|Forvet|2001|Uruguay|8
-Emil Holm|Bologna FC 1909|Defans|2000|Sweden|8
-Yerson Mosquera|Wolverhampton Wanderers|Defans|2001|Colombia|8
 Hugo Bueno|Wolverhampton Wanderers|Defans|2002|Spain|8
 Anass Zaroury|Panathinaikos|Forvet|2000|Morocco|8
+Emil Holm|Bologna FC 1909|Defans|2000|Sweden|8
 David Strelec|Middlesbrough|Forvet|2001|Slovakia|8
-Gerónimo Rulli|Olympique Marseille|Kaleci|1992|Argentina|8
 Vaclav Cerny|Besiktas|Forvet|1997|Czech Republic|8
-Carlos Forbs|Brugge KV|Forvet|2004|Portugal|8
+Gerónimo Rulli|Olympique Marseille|Kaleci|1992|Argentina|8
 Neal Maupay|Olympique Marseille|Forvet|1996|France|8
+Andrija Zivkovic|PAOK Thessaloniki|Forvet|1996|Serbia|8
+Yerson Mosquera|Wolverhampton Wanderers|Defans|2001|Colombia|8
 Tom Watson|Brighton & Hove Albion|Forvet|2006|England|8
-Gonzalo García|Real Madrid|Forvet|2004|Spain|8
-Oliver Scarles|West Ham United|Defans|2005|England|8
 Aarón Anselmino|Borussia Dortmund|Defans|2005|Argentina|8
+Oliver Scarles|West Ham United|Defans|2005|England|8
 Iván Fresneda|Sporting CP|Defans|2004|Spain|8
 Marc Guiu|Chelsea|Forvet|2006|Spain|8
-Predrag Rajković|Al-Ittihad|Kaleci|1995|Serbia|8
+Gonzalo García|Real Madrid|Forvet|2004|Spain|8
 Gianluca Prestianni|SL Benfica|Forvet|2006|Argentina|8
-Paulo Dybala|Roma|Forvet|1993|Argentina|8
+Predrag Rajković|Al-Ittihad|Kaleci|1995|Serbia|8
 Callum Wilson|West Ham United|Forvet|1992|England|8
 Willi Orbán|RB Leipzig|Defans|1992|Hungary|8
 Koke|Atlético de Madrid|Orta saha|1992|Spain|8`;
